@@ -1,0 +1,271 @@
+[
+ {
+  "id": "dumpstation:osm:node-13859964302",
+  "category": "dumpstation",
+  "name": "ground rock castle",
+  "lat": 35.0925026,
+  "lon": 135.0326164,
+  "prefecture": "兵庫県",
+  "status": "open",
+  "attributes": {
+   "dumpStation": true,
+   "hostKind": "tourism=caravan_site"
+  },
+  "links": {
+   "official": "https://grc.dog/",
+   "detail": "https://www.openstreetmap.org/node/13859964302"
+  },
+  "source": {
+   "name": "OpenStreetMap",
+   "fetchedAt": "2026-11-27"
+  }
+ },
+ {
+  "id": "dumpstation:osm:node-14202153270",
+  "category": "dumpstation",
+  "name": "滝沢牧場",
+  "lat": 35.9642671,
+  "lon": 138.4674561,
+  "prefecture": "長野県",
+  "status": "open",
+  "attributes": {
+   "dumpStation": true,
+   "hostKind": "tourism=camp_site",
+   "operator": "滝沢牧場"
+  },
+  "links": {
+   "official": "http://www.takizawa-bokujo.jp/lodging",
+   "detail": "https://www.openstreetmap.org/node/14202153270"
+  },
+  "source": {
+   "name": "OpenStreetMap",
+   "fetchedAt": "2026-11-27"
+  }
+ },
+ {
+  "id": "dumpstation:osm:node-14281812041",
+  "category": "dumpstation",
+  "name": "キャラバン・RVパーク NOMAD IWAI",
+  "lat": 35.0990384,
+  "lon": 139.8481273,
+  "prefecture": "千葉県",
+  "address": "千葉県南房総市久枝3-6",
+  "status": "closed",
+  "attributes": {
+   "dumpStation": true,
+   "hostKind": "tourism=caravan_site"
+  },
+  "links": {
+   "detail": "https://www.openstreetmap.org/node/14281812041"
+  },
+  "source": {
+   "name": "OpenStreetMap",
+   "fetchedAt": "2026-10-28"
+  }
+ },
+ {
+  "id": "dumpstation:osm:node-4062732276",
+  "category": "dumpstation",
+  "name": "葉山マリーナ",
+  "lat": 35.2824692,
+  "lon": 139.5689306,
+  "prefecture": "神奈川県",
+  "status": "open",
+  "attributes": {
+   "dumpStation": true,
+   "hostKind": "leisure=marina"
+  },
+  "links": {
+   "detail": "https://www.openstreetmap.org/node/4062732276"
+  },
+  "source": {
+   "name": "OpenStreetMap",
+   "fetchedAt": "2026-11-27"
+  }
+ },
+ {
+  "id": "dumpstation:osm:way-409636594",
+  "category": "dumpstation",
+  "name": "神戸市役所環境局 事業部東クリーンセンター",
+  "lat": 34.7058542,
+  "lon": 135.2757408,
+  "prefecture": "兵庫県",
+  "status": "open",
+  "attributes": {
+   "dumpStation": true
+  },
+  "links": {
+   "detail": "https://www.openstreetmap.org/way/409636594"
+  },
+  "source": {
+   "name": "OpenStreetMap",
+   "fetchedAt": "2026-11-27"
+  }
+ },
+ {
+  "id": "dumpstation:osm:way-430525158",
+  "category": "dumpstation",
+  "name": "ダンプステーション",
+  "lat": 33.9569556,
+  "lon": 131.1868338,
+  "prefecture": "山口県",
+  "status": "open",
+  "attributes": {
+   "dumpStation": true
+  },
+  "links": {
+   "detail": "https://www.openstreetmap.org/way/430525158"
+  },
+  "source": {
+   "name": "OpenStreetMap",
+   "fetchedAt": "2026-11-27"
+  }
+ },
+ {
+  "id": "dumpstation:osm:way-430525163",
+  "category": "dumpstation",
+  "name": "ダンプステーション",
+  "lat": 33.9568613,
+  "lon": 131.1868486,
+  "prefecture": "山口県",
+  "status": "open",
+  "attributes": {
+   "dumpStation": true
+  },
+  "links": {
+   "detail": "https://www.openstreetmap.org/way/430525163"
+  },
+  "source": {
+   "name": "OpenStreetMap",
+   "fetchedAt": "2026-11-27"
+  }
+ },
+ {
+  "id": "dumpstation:osm:way-571903210",
+  "category": "dumpstation",
+  "name": "廻り目平キャンプ場",
+  "lat": 35.9079217,
+  "lon": 138.6402954,
+  "prefecture": "長野県",
+  "status": "open",
+  "attributes": {
+   "dumpStation": true,
+   "hostKind": "tourism=camp_site"
+  },
+  "links": {
+   "official": "http://w2.avis.ne.jp/~mawarime/",
+   "detail": "https://www.openstreetmap.org/way/571903210"
+  },
+  "source": {
+   "name": "OpenStreetMap",
+   "fetchedAt": "2026-11-27"
+  }
+ },
+ {
+  "id": "dumpstation:osm:way-597584480",
+  "category": "dumpstation",
+  "name": "roots7",
+  "lat": 34.673214,
+  "lon": 137.4245473,
+  "prefecture": "愛知県",
+  "status": "open",
+  "attributes": {
+   "dumpStation": true,
+   "hostKind": "tourism=camp_site",
+   "access": "customers",
+   "operator": "有限会社Roots7"
+  },
+  "links": {
+   "official": "https://roots-7.co.jp/",
+   "detail": "https://www.openstreetmap.org/way/597584480"
+  },
+  "source": {
+   "name": "OpenStreetMap",
+   "fetchedAt": "2026-11-27"
+  }
+ },
+ {
+  "id": "dumpstation:osm:way-717025542",
+  "category": "dumpstation",
+  "name": "川湯温泉木魂の里(川原サイト)",
+  "lat": 33.8149909,
+  "lon": 135.7811004,
+  "prefecture": "和歌山県",
+  "status": "open",
+  "attributes": {
+   "dumpStation": true,
+   "hostKind": "tourism=caravan_site",
+   "access": "customers",
+   "operator": "JA熊野"
+  },
+  "links": {
+   "detail": "https://www.openstreetmap.org/way/717025542"
+  },
+  "source": {
+   "name": "OpenStreetMap",
+   "fetchedAt": "2026-11-27"
+  }
+ },
+ {
+  "id": "dumpstation:osm:way-775979854",
+  "category": "dumpstation",
+  "name": "飛くずれキャンプ場",
+  "lat": 39.2655664,
+  "lon": 139.9120059,
+  "prefecture": "秋田県",
+  "status": "open",
+  "attributes": {
+   "dumpStation": true,
+   "hostKind": "tourism=camp_site"
+  },
+  "links": {
+   "detail": "https://www.openstreetmap.org/way/775979854"
+  },
+  "source": {
+   "name": "OpenStreetMap",
+   "fetchedAt": "2026-11-27"
+  }
+ },
+ {
+  "id": "dumpstation:osm:way-823099216",
+  "category": "dumpstation",
+  "name": "ダンプステーション",
+  "lat": 33.9757366,
+  "lon": 133.5189846,
+  "prefecture": "愛媛県",
+  "status": "open",
+  "attributes": {
+   "dumpStation": true
+  },
+  "links": {
+   "detail": "https://www.openstreetmap.org/way/823099216"
+  },
+  "source": {
+   "name": "OpenStreetMap",
+   "fetchedAt": "2026-11-27"
+  }
+ },
+ {
+  "id": "dumpstation:osm:way-966116696",
+  "category": "dumpstation",
+  "name": "RVパーク飯田さるくら",
+  "lat": 35.5244631,
+  "lon": 137.789952,
+  "prefecture": "長野県",
+  "municipality": "飯田市",
+  "address": "長野県飯田市大休7462-49",
+  "status": "open",
+  "attributes": {
+   "dumpStation": true,
+   "hostKind": "tourism=caravan_site"
+  },
+  "links": {
+   "official": "https://kazenoyama.jp/rvpark/",
+   "detail": "https://www.openstreetmap.org/way/966116696"
+  },
+  "source": {
+   "name": "OpenStreetMap",
+   "fetchedAt": "2026-11-27"
+  }
+ }
+]

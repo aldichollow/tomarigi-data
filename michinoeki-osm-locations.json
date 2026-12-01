@@ -1,0 +1,7989 @@
+[
+ {
+  "id": "michinoeki:mlit:01-001df4db",
+  "name": "三笠",
+  "lat": 43.2467107,
+  "lon": 141.804602,
+  "osm": "https://www.openstreetmap.org/way/1157286505"
+ },
+ {
+  "id": "michinoeki:mlit:01-00aeeb74",
+  "name": "かみしほろ",
+  "lat": 43.2244977,
+  "lon": 143.291668,
+  "osm": "https://www.openstreetmap.org/way/1112450051"
+ },
+ {
+  "id": "michinoeki:mlit:01-06622e41",
+  "name": "知床・らうす",
+  "lat": 44.0172455,
+  "lon": 145.1920726,
+  "osm": "https://www.openstreetmap.org/way/561669229"
+ },
+ {
+  "id": "michinoeki:mlit:01-0683c462",
+  "name": "おといねっぷ",
+  "lat": 44.7291321,
+  "lon": 142.2576809,
+  "osm": "https://www.openstreetmap.org/way/562504274"
+ },
+ {
+  "id": "michinoeki:mlit:01-08047e97",
+  "name": "みついし",
+  "lat": 42.2206739,
+  "lon": 142.6353066,
+  "osm": "https://www.openstreetmap.org/way/1462014111"
+ },
+ {
+  "id": "michinoeki:mlit:01-0a4bdddd",
+  "name": "なとわ・えさん",
+  "lat": 41.7795348,
+  "lon": 141.1015255,
+  "osm": "https://www.openstreetmap.org/way/456807022"
+ },
+ {
+  "id": "michinoeki:mlit:01-0aa6c923",
+  "name": "うたしないチロルの湯",
+  "lat": 43.5030623,
+  "lon": 142.0061562,
+  "osm": "https://www.openstreetmap.org/way/524311720"
+ },
+ {
+  "id": "michinoeki:mlit:01-0d29691a",
+  "name": "夕張メロード",
+  "lat": 42.9367934,
+  "lon": 142.0380479,
+  "osm": "https://www.openstreetmap.org/way/1110211340"
+ },
+ {
+  "id": "michinoeki:mlit:01-0f0303da",
+  "name": "あびら D51ステーション",
+  "lat": 42.875794,
+  "lon": 141.8186959,
+  "osm": "https://www.openstreetmap.org/way/627522765"
+ },
+ {
+  "id": "michinoeki:mlit:01-0f37b640",
+  "name": "らんこし・ふるさとの丘",
+  "lat": 42.761987,
+  "lon": 140.4791512,
+  "osm": "https://www.openstreetmap.org/way/1459986443"
+ },
+ {
+  "id": "michinoeki:mlit:01-140b1a3a",
+  "name": "ハウスヤルビ奈井江",
+  "lat": 43.432849,
+  "lon": 141.8888326,
+  "osm": "https://www.openstreetmap.org/way/562745853"
+ },
+ {
+  "id": "michinoeki:mlit:01-1c3092a0",
+  "name": "自然体感しむかっぷ",
+  "lat": 42.978485,
+  "lon": 142.3977792,
+  "osm": "https://www.openstreetmap.org/way/846599080"
+ },
+ {
+  "id": "michinoeki:mlit:01-1f0d3a41",
+  "name": "しりうち",
+  "lat": 41.6012315,
+  "lon": 140.3367738,
+  "osm": "https://www.openstreetmap.org/way/562441110"
+ },
+ {
+  "id": "michinoeki:mlit:01-205f3e8b",
+  "name": "南ふらの",
+  "lat": 43.1690418,
+  "lon": 142.5727087,
+  "osm": "https://www.openstreetmap.org/way/1094400006"
+ },
+ {
+  "id": "michinoeki:mlit:01-2290a9b2",
+  "name": "あっさぶ",
+  "lat": 41.9167177,
+  "lon": 140.2162176,
+  "osm": "https://www.openstreetmap.org/way/561541010"
+ },
+ {
+  "id": "michinoeki:mlit:01-22a9a228",
+  "name": "スタープラザ 芦別",
+  "lat": 43.5252686,
+  "lon": 142.1886742,
+  "osm": "https://www.openstreetmap.org/way/624214791"
+ },
+ {
+  "id": "michinoeki:mlit:01-2564d85a",
+  "name": "流氷街道網走",
+  "lat": 44.0219908,
+  "lon": 144.2740883,
+  "osm": "https://www.openstreetmap.org/way/561676051"
+ },
+ {
+  "id": "michinoeki:mlit:01-2914c1e8",
+  "name": "おとふけ",
+  "lat": 42.9750187,
+  "lon": 143.1817865,
+  "osm": "https://www.openstreetmap.org/way/563165569"
+ },
+ {
+  "id": "michinoeki:mlit:01-2d0f1ef5",
+  "name": "だて歴史の杜",
+  "lat": 42.4707483,
+  "lon": 140.8751578,
+  "osm": "https://www.openstreetmap.org/node/10023197883"
+ },
+ {
+  "id": "michinoeki:mlit:01-2dac43a8",
+  "name": "サロマ湖",
+  "lat": 44.0999077,
+  "lon": 143.8235147,
+  "osm": "https://www.openstreetmap.org/way/561722125"
+ },
+ {
+  "id": "michinoeki:mlit:01-2e9c76db",
+  "name": "びえい「白金ビルケ」",
+  "lat": 43.5033048,
+  "lon": 142.5968835,
+  "osm": "https://www.openstreetmap.org/way/673344704"
+ },
+ {
+  "id": "michinoeki:mlit:01-2eb96767",
+  "name": "つるぬま",
+  "lat": 43.4510438,
+  "lon": 141.8351231,
+  "osm": "https://www.openstreetmap.org/way/562746614"
+ },
+ {
+  "id": "michinoeki:mlit:01-32a9c8c5",
+  "name": "☆ロマン街道しょさんべつ",
+  "lat": 44.5629904,
+  "lon": 141.7781115,
+  "osm": "https://www.openstreetmap.org/way/1107005913"
+ },
+ {
+  "id": "michinoeki:mlit:01-3833a933",
+  "name": "くろまつない",
+  "lat": 42.6731879,
+  "lon": 140.3802039,
+  "osm": "https://www.openstreetmap.org/way/562727756"
+ },
+ {
+  "id": "michinoeki:mlit:01-38b38b39",
+  "name": "びふか",
+  "lat": 44.5582357,
+  "lon": 142.3200719,
+  "osm": "https://www.openstreetmap.org/way/562507538"
+ },
+ {
+  "id": "michinoeki:mlit:01-39dfe317",
+  "name": "YOU･遊･もり",
+  "lat": 42.0995349,
+  "lon": 140.5677213,
+  "osm": "https://www.openstreetmap.org/way/460603176"
+ },
+ {
+  "id": "michinoeki:mlit:01-3b2453b8",
+  "name": "おんねゆ温泉",
+  "lat": 43.753502,
+  "lon": 143.5008302,
+  "osm": "https://www.openstreetmap.org/way/473903166"
+ },
+ {
+  "id": "michinoeki:mlit:01-3ddc5bef",
+  "name": "しゃり",
+  "lat": 43.9117796,
+  "lon": 144.6641385,
+  "osm": "https://www.openstreetmap.org/way/561670946"
+ },
+ {
+  "id": "michinoeki:mlit:01-3e0509bf",
+  "name": "つど～る・プラザ・さわら",
+  "lat": 42.1252133,
+  "lon": 140.6676978,
+  "osm": "https://www.openstreetmap.org/way/460612086"
+ },
+ {
+  "id": "michinoeki:mlit:01-3ef50b66",
+  "name": "ステラ★ほんべつ",
+  "lat": 43.1256903,
+  "lon": 143.6132492,
+  "osm": "https://www.openstreetmap.org/node/2279228929"
+ },
+ {
+  "id": "michinoeki:mlit:01-42a17499",
+  "name": "かみゆうべつ温泉チューリップの湯",
+  "lat": 44.1850327,
+  "lon": 143.5952527,
+  "osm": "https://www.openstreetmap.org/way/561731909"
+ },
+ {
+  "id": "michinoeki:mlit:01-43aceff3",
+  "name": "香りの里たきのうえ",
+  "lat": 44.1968725,
+  "lon": 143.0908717,
+  "osm": "https://www.openstreetmap.org/way/562512589"
+ },
+ {
+  "id": "michinoeki:mlit:01-45058195",
+  "name": "そうべつ情報館ｉ（アイ）",
+  "lat": 42.5587033,
+  "lon": 140.898993,
+  "osm": "https://www.openstreetmap.org/way/971819234"
+ },
+ {
+  "id": "michinoeki:mlit:01-45577415",
+  "name": "スワン４４ねむろ",
+  "lat": 43.261697,
+  "lon": 145.4384362,
+  "osm": "https://www.openstreetmap.org/way/561667620"
+ },
+ {
+  "id": "michinoeki:mlit:01-4737570a",
+  "name": "えんべつ富士見",
+  "lat": 44.7140332,
+  "lon": 141.7924026,
+  "osm": "https://www.openstreetmap.org/way/1106726866"
+ },
+ {
+  "id": "michinoeki:mlit:01-4868aa31",
+  "name": "しんしのつ",
+  "lat": 43.2140355,
+  "lon": 141.642938,
+  "osm": "https://www.openstreetmap.org/way/562743452"
+ },
+ {
+  "id": "michinoeki:mlit:01-4a81c609",
+  "name": "コスモール大樹",
+  "lat": 42.4895956,
+  "lon": 143.2736774,
+  "osm": "https://www.openstreetmap.org/way/562110202"
+ },
+ {
+  "id": "michinoeki:mlit:01-4ab79b1d",
+  "name": "てっくいランド大成",
+  "lat": 42.2126552,
+  "lon": 139.8765475,
+  "osm": "https://www.openstreetmap.org/way/562205079"
+ },
+ {
+  "id": "michinoeki:mlit:01-4af2a9f8",
+  "name": "とうや湖",
+  "lat": 42.6645842,
+  "lon": 140.8221679,
+  "osm": "https://www.openstreetmap.org/way/562729125"
+ },
+ {
+  "id": "michinoeki:mlit:01-4b9d2713",
+  "name": "江差",
+  "lat": 41.8947862,
+  "lon": 140.1392258,
+  "osm": "https://www.openstreetmap.org/way/589813571"
+ },
+ {
+  "id": "michinoeki:mlit:01-4e8f3305",
+  "name": "忠類",
+  "lat": 42.558896,
+  "lon": 143.2991383,
+  "osm": "https://www.openstreetmap.org/way/427155872"
+ },
+ {
+  "id": "michinoeki:mlit:01-52adeeb3",
+  "name": "サンフラワー北竜",
+  "lat": 43.7505246,
+  "lon": 141.8758757,
+  "osm": "https://www.openstreetmap.org/way/431126087"
+ },
+ {
+  "id": "michinoeki:mlit:01-54b81298",
+  "name": "マリーンアイランド岡島",
+  "lat": 44.8781756,
+  "lon": 142.6313117,
+  "osm": "https://www.openstreetmap.org/way/1094539988"
+ },
+ {
+  "id": "michinoeki:mlit:01-553dc0ba",
+  "name": "北前船 松前",
+  "lat": 41.4263329,
+  "lon": 140.1064293,
+  "osm": "https://www.openstreetmap.org/way/493277762"
+ },
+ {
+  "id": "michinoeki:mlit:01-5d564cdb",
+  "name": "おうむ",
+  "lat": 44.5829766,
+  "lon": 142.9596166,
+  "osm": "https://www.openstreetmap.org/way/459441551"
+ },
+ {
+  "id": "michinoeki:mlit:01-5d635a32",
+  "name": "わっかない",
+  "lat": 45.4174074,
+  "lon": 141.6776808,
+  "osm": "https://www.openstreetmap.org/way/259001696"
+ },
+ {
+  "id": "michinoeki:mlit:01-63de098b",
+  "name": "横綱の里ふくしま",
+  "lat": 41.4795026,
+  "lon": 140.2557155,
+  "osm": "https://www.openstreetmap.org/way/561538626"
+ },
+ {
+  "id": "michinoeki:mlit:01-645648af",
+  "name": "ノンキーランド ひがしもこと",
+  "lat": 43.8449478,
+  "lon": 144.2948407,
+  "osm": "https://www.openstreetmap.org/way/662886904"
+ },
+ {
+  "id": "michinoeki:mlit:01-698ab549",
+  "name": "オーロラタウン９３りくべつ",
+  "lat": 43.4676475,
+  "lon": 143.7425726,
+  "osm": "https://www.openstreetmap.org/way/1111270923"
+ },
+ {
+  "id": "michinoeki:mlit:01-6a9d0615",
+  "name": "風Ｗとままえ",
+  "lat": 44.3128456,
+  "lon": 141.6564326,
+  "osm": "https://www.openstreetmap.org/way/682797820"
+ },
+ {
+  "id": "michinoeki:mlit:01-6b164ae9",
+  "name": "ガーデンスパ十勝川温泉",
+  "lat": 42.9332818,
+  "lon": 143.3009825,
+  "osm": "https://www.openstreetmap.org/way/939146400"
+ },
+ {
+  "id": "michinoeki:mlit:01-6e558709",
+  "name": "ほっと♡はぼろ",
+  "lat": 44.3665648,
+  "lon": 141.707301,
+  "osm": "https://www.openstreetmap.org/way/1108948715"
+ },
+ {
+  "id": "michinoeki:mlit:01-6ea0ead5",
+  "name": "あしょろ銀河ホール２１",
+  "lat": 43.2444814,
+  "lon": 143.5466012,
+  "osm": "https://www.openstreetmap.org/way/674676856"
+ },
+ {
+  "id": "michinoeki:mlit:01-6ed3c2f4",
+  "name": "縄文ロマン 南かやべ",
+  "lat": 41.9276587,
+  "lon": 140.9450256,
+  "osm": "https://www.openstreetmap.org/way/458759376"
+ },
+ {
+  "id": "michinoeki:mlit:01-74c5bba6",
+  "name": "２７５つきがた",
+  "lat": 43.3419222,
+  "lon": 141.6801529,
+  "osm": "https://www.openstreetmap.org/way/1350668611"
+ },
+ {
+  "id": "michinoeki:mlit:01-7556467f",
+  "name": "花ロードえにわ",
+  "lat": 42.8973143,
+  "lon": 141.5848687,
+  "osm": "https://www.openstreetmap.org/way/458557529"
+ },
+ {
+  "id": "michinoeki:mlit:01-76b792f7",
+  "name": "みそぎの郷 きこない",
+  "lat": 41.6777855,
+  "lon": 140.4354556,
+  "osm": "https://www.openstreetmap.org/way/1106745895"
+ },
+ {
+  "id": "michinoeki:mlit:01-7d94157f",
+  "name": "うりまく",
+  "lat": 43.1693443,
+  "lon": 143.025464,
+  "osm": "https://www.openstreetmap.org/way/562019867"
+ },
+ {
+  "id": "michinoeki:mlit:01-7dacd250",
+  "name": "望羊中山",
+  "lat": 42.8559096,
+  "lon": 141.096966,
+  "osm": "https://www.openstreetmap.org/way/562740973"
+ },
+ {
+  "id": "michinoeki:mlit:01-7dc50c1d",
+  "name": "なかさつない",
+  "lat": 42.6925423,
+  "lon": 143.1272601,
+  "osm": "https://www.openstreetmap.org/way/1306737870"
+ },
+ {
+  "id": "michinoeki:mlit:01-7dce89a0",
+  "name": "さらべつ",
+  "lat": 42.6330501,
+  "lon": 143.2717529,
+  "osm": "https://www.openstreetmap.org/way/562108850"
+ },
+ {
+  "id": "michinoeki:mlit:01-80ed310a",
+  "name": "しかおい",
+  "lat": 43.0975365,
+  "lon": 142.9886595,
+  "osm": "https://www.openstreetmap.org/way/562022562"
+ },
+ {
+  "id": "michinoeki:mlit:01-81fef28a",
+  "name": "うらほろ",
+  "lat": 42.8139451,
+  "lon": 143.6636486,
+  "osm": "https://www.openstreetmap.org/way/562102838"
+ },
+ {
+  "id": "michinoeki:mlit:01-82118eed",
+  "name": "あぷた",
+  "lat": 42.5288661,
+  "lon": 140.7785525,
+  "osm": "https://www.openstreetmap.org/way/562443650"
+ },
+ {
+  "id": "michinoeki:mlit:01-85992dab",
+  "name": "なないろ・ななえ",
+  "lat": 41.9256808,
+  "lon": 140.6573267,
+  "osm": "https://www.openstreetmap.org/way/1094399470"
+ },
+ {
+  "id": "michinoeki:mlit:01-8833a270",
+  "name": "おびら鰊番屋",
+  "lat": 44.1378646,
+  "lon": 141.6548478,
+  "osm": "https://www.openstreetmap.org/way/562186345"
+ },
+ {
+  "id": "michinoeki:mlit:01-8a561062",
+  "name": "石狩「あいろーど厚田」",
+  "lat": 43.403942,
+  "lon": 141.4321608,
+  "osm": "https://www.openstreetmap.org/way/606195973"
+ },
+ {
+  "id": "michinoeki:mlit:01-8afad0e8",
+  "name": "とようら",
+  "lat": 42.5776415,
+  "lon": 140.7223101,
+  "osm": "https://www.openstreetmap.org/way/562444754"
+ },
+ {
+  "id": "michinoeki:mlit:01-8cc4883c",
+  "name": "北オホーツクはまとんべつ",
+  "lat": 45.1253469,
+  "lon": 142.360659,
+  "osm": "https://www.openstreetmap.org/way/999816816"
+ },
+ {
+  "id": "michinoeki:mlit:01-8e724132",
+  "name": "パパスランドさっつる",
+  "lat": 43.7905633,
+  "lon": 144.5344533,
+  "osm": "https://www.openstreetmap.org/way/561677414"
+ },
+ {
+  "id": "michinoeki:mlit:01-954fd72a",
+  "name": "北欧の風 道の駅とうべつ",
+  "lat": 43.1769856,
+  "lon": 141.4486675,
+  "osm": "https://www.openstreetmap.org/way/539129193"
+ },
+ {
+  "id": "michinoeki:mlit:01-97feaf13",
+  "name": "オスコイ！かもえない",
+  "lat": 43.1653789,
+  "lon": 140.3852734,
+  "osm": "https://www.openstreetmap.org/way/562189343"
+ },
+ {
+  "id": "michinoeki:mlit:01-984f03ff",
+  "name": "もち米の里☆なよろ",
+  "lat": 44.2869015,
+  "lon": 142.4140134,
+  "osm": "https://www.openstreetmap.org/way/562508304"
+ },
+ {
+  "id": "michinoeki:mlit:01-9a14664a",
+  "name": "羊のまち 侍・しべつ",
+  "lat": 44.1763386,
+  "lon": 142.3926977,
+  "osm": "https://www.openstreetmap.org/way/939143215"
+ },
+ {
+  "id": "michinoeki:mlit:01-9b5352c4",
+  "name": "ふるびらたらこミュージアム",
+  "lat": 43.265186,
+  "lon": 140.6389122,
+  "osm": "https://www.openstreetmap.org/way/1537876207"
+ },
+ {
+  "id": "michinoeki:mlit:01-a2652ce4",
+  "name": "樹海ロード日高",
+  "lat": 42.877288,
+  "lon": 142.4415027,
+  "osm": "https://www.openstreetmap.org/way/562112228"
+ },
+ {
+  "id": "michinoeki:mlit:01-a40a5297",
+  "name": "ピンネシリ",
+  "lat": 44.8772919,
+  "lon": 142.2131339,
+  "osm": "https://www.openstreetmap.org/way/562502836"
+ },
+ {
+  "id": "michinoeki:mlit:01-a50f560b",
+  "name": "いわない",
+  "lat": 42.983441,
+  "lon": 140.5167949,
+  "osm": "https://www.openstreetmap.org/way/238982577"
+ },
+ {
+  "id": "michinoeki:mlit:01-a5262e95",
+  "name": "ぐるっとパノラマ美幌峠",
+  "lat": 43.6482768,
+  "lon": 144.2479563,
+  "osm": "https://www.openstreetmap.org/way/376530063"
+ },
+ {
+  "id": "michinoeki:mlit:01-a536d570",
+  "name": "スペース・アップルよいち",
+  "lat": 43.1891066,
+  "lon": 140.7886449,
+  "osm": "https://www.openstreetmap.org/way/701030283"
+ },
+ {
+  "id": "michinoeki:mlit:01-a59ba0bc",
+  "name": "びえい「丘のくら」",
+  "lat": 43.5922799,
+  "lon": 142.4639793,
+  "osm": "https://www.openstreetmap.org/way/1094400433"
+ },
+ {
+  "id": "michinoeki:mlit:01-a7d0aa9b",
+  "name": "あさひかわ",
+  "lat": 43.7599046,
+  "lon": 142.3484477,
+  "osm": "https://www.openstreetmap.org/way/458753568"
+ },
+ {
+  "id": "michinoeki:mlit:01-aa9dc909",
+  "name": "とうま",
+  "lat": 43.844355,
+  "lon": 142.4895031,
+  "osm": "https://www.openstreetmap.org/way/592161784"
+ },
+ {
+  "id": "michinoeki:mlit:01-aaf79a0e",
+  "name": "田園の里うりゅう",
+  "lat": 43.6624611,
+  "lon": 141.8937492,
+  "osm": "https://www.openstreetmap.org/way/603918154"
+ },
+ {
+  "id": "michinoeki:mlit:01-af22607e",
+  "name": "厚岸グルメパーク",
+  "lat": 43.057664,
+  "lon": 144.8435518,
+  "osm": "https://www.openstreetmap.org/way/561665803"
+ },
+ {
+  "id": "michinoeki:mlit:01-b040c469",
+  "name": "ルート２２９元和台",
+  "lat": 42.0114732,
+  "lon": 140.1067059,
+  "osm": "https://www.openstreetmap.org/way/562211798"
+ },
+ {
+  "id": "michinoeki:mlit:01-b174cb35",
+  "name": "シェルプラザ・港",
+  "lat": 42.8800807,
+  "lon": 140.3700779,
+  "osm": "https://www.openstreetmap.org/way/420264362"
+ },
+ {
+  "id": "michinoeki:mlit:01-b26f8f88",
+  "name": "よってけ！島牧",
+  "lat": 42.6865614,
+  "lon": 140.0128859,
+  "osm": "https://www.openstreetmap.org/way/437445672"
+ },
+ {
+  "id": "michinoeki:mlit:01-b2e8edbe",
+  "name": "オホーツク紋別",
+  "lat": 44.3286892,
+  "lon": 143.3744238,
+  "osm": "https://www.openstreetmap.org/way/629165354"
+ },
+ {
+  "id": "michinoeki:mlit:01-b4216b43",
+  "name": "真狩フラワーセンター",
+  "lat": 42.7623441,
+  "lon": 140.8078209,
+  "osm": "https://www.openstreetmap.org/way/426715766"
+ },
+ {
+  "id": "michinoeki:mlit:01-b4ee3fc4",
+  "name": "サラブレッドロード新冠",
+  "lat": 42.3603432,
+  "lon": 142.3155007,
+  "osm": "https://www.openstreetmap.org/way/1462029516"
+ },
+ {
+  "id": "michinoeki:mlit:01-b653eee8",
+  "name": "みなとま～れ寿都",
+  "lat": 42.7955431,
+  "lon": 140.2319771,
+  "osm": "https://www.openstreetmap.org/way/430467305"
+ },
+ {
+  "id": "michinoeki:mlit:01-b7b30746",
+  "name": "名水の郷きょうごく",
+  "lat": 42.8589059,
+  "lon": 140.8708469,
+  "osm": "https://www.openstreetmap.org/way/426269404"
+ },
+ {
+  "id": "michinoeki:mlit:01-b86483a2",
+  "name": "鐘のなるまち・ちっぷべつ",
+  "lat": 43.7651922,
+  "lon": 141.9658759,
+  "osm": "https://www.openstreetmap.org/way/562752278"
+ },
+ {
+  "id": "michinoeki:mlit:01-bd19adc5",
+  "name": "サーモンパーク千歳",
+  "lat": 42.8338465,
+  "lon": 141.6590693,
+  "osm": "https://www.openstreetmap.org/way/606170716"
+ },
+ {
+  "id": "michinoeki:mlit:01-bef175f7",
+  "name": "ウトナイ湖",
+  "lat": 42.6999696,
+  "lon": 141.6939795,
+  "osm": "https://www.openstreetmap.org/way/1111263711"
+ },
+ {
+  "id": "michinoeki:mlit:01-c0dcebd7",
+  "name": "むかわ四季の館",
+  "lat": 42.5740069,
+  "lon": 141.9254181,
+  "osm": "https://www.openstreetmap.org/way/700337986"
+ },
+ {
+  "id": "michinoeki:mlit:01-c751c0a9",
+  "name": "みたら室蘭",
+  "lat": 42.3417808,
+  "lon": 140.9435232,
+  "osm": "https://www.openstreetmap.org/way/562447769"
+ },
+ {
+  "id": "michinoeki:mlit:01-c83de99a",
+  "name": "るもい",
+  "lat": 43.9447859,
+  "lon": 141.6485631,
+  "osm": "https://www.openstreetmap.org/way/830189134"
+ },
+ {
+  "id": "michinoeki:mlit:01-c9bf6b40",
+  "name": "ひがしかわ「道草館」",
+  "lat": 43.697239,
+  "lon": 142.5087858,
+  "osm": "https://www.openstreetmap.org/way/1094893106"
+ },
+ {
+  "id": "michinoeki:mlit:01-cb932df5",
+  "name": "さるふつ公園",
+  "lat": 45.3291399,
+  "lon": 142.177301,
+  "osm": "https://www.openstreetmap.org/way/562167984"
+ },
+ {
+  "id": "michinoeki:mlit:01-d2e67771",
+  "name": "うとろ・シリエトク",
+  "lat": 44.0685775,
+  "lon": 144.9904767,
+  "osm": "https://www.openstreetmap.org/way/561670555"
+ },
+ {
+  "id": "michinoeki:mlit:01-d50f31c2",
+  "name": "たきかわ",
+  "lat": 43.623454,
+  "lon": 141.9409607,
+  "osm": "https://www.openstreetmap.org/way/562748397"
+ },
+ {
+  "id": "michinoeki:mlit:01-d576d230",
+  "name": "ライスランドふかがわ",
+  "lat": 43.6997733,
+  "lon": 142.070174,
+  "osm": "https://www.openstreetmap.org/way/619075761"
+ },
+ {
+  "id": "michinoeki:mlit:01-d58ece60",
+  "name": "愛ランド湧別",
+  "lat": 44.1313071,
+  "lon": 143.7188362,
+  "osm": "https://www.openstreetmap.org/way/561725571"
+ },
+ {
+  "id": "michinoeki:mlit:01-dce5fb59",
+  "name": "ニセコビュープラザ",
+  "lat": 42.7993878,
+  "lon": 140.7026964,
+  "osm": "https://www.openstreetmap.org/way/562728644"
+ },
+ {
+  "id": "michinoeki:mlit:01-e038ec24",
+  "name": "摩周温泉",
+  "lat": 43.49232,
+  "lon": 144.4474563,
+  "osm": "https://www.openstreetmap.org/way/561694642"
+ },
+ {
+  "id": "michinoeki:mlit:01-e04f29be",
+  "name": "森と湖の里ほろかない",
+  "lat": 44.1150987,
+  "lon": 142.1387563,
+  "osm": "https://www.openstreetmap.org/way/562510764"
+ },
+ {
+  "id": "michinoeki:mlit:01-e264f760",
+  "name": "あいおい",
+  "lat": 43.5450052,
+  "lon": 143.9800236,
+  "osm": "https://www.openstreetmap.org/way/561697769"
+ },
+ {
+  "id": "michinoeki:mlit:01-e27d4afc",
+  "name": "にしおこっぺ花夢",
+  "lat": 44.3360099,
+  "lon": 142.8683137,
+  "osm": "https://www.openstreetmap.org/way/562511860"
+ },
+ {
+  "id": "michinoeki:mlit:01-e354f53f",
+  "name": "しほろ温泉",
+  "lat": 43.1390354,
+  "lon": 143.3671751,
+  "osm": "https://www.openstreetmap.org/way/428008031"
+ },
+ {
+  "id": "michinoeki:mlit:01-e513bbda",
+  "name": "おこっぺ",
+  "lat": 44.4693592,
+  "lon": 143.1172575,
+  "osm": "https://www.openstreetmap.org/way/1095316887"
+ },
+ {
+  "id": "michinoeki:mlit:01-e8092947",
+  "name": "てしお",
+  "lat": 44.8846829,
+  "lon": 141.7482749,
+  "osm": "https://www.openstreetmap.org/way/263169577"
+ },
+ {
+  "id": "michinoeki:mlit:01-e972d491",
+  "name": "上ノ国もんじゅ",
+  "lat": 41.8084518,
+  "lon": 140.0949782,
+  "osm": "https://www.openstreetmap.org/way/561540110"
+ },
+ {
+  "id": "michinoeki:mlit:01-ecaf35c3",
+  "name": "しらぬか恋問館",
+  "lat": 42.9904351,
+  "lon": 144.1895314,
+  "osm": "https://www.openstreetmap.org/way/1408741972"
+ },
+ {
+  "id": "michinoeki:mlit:01-ecc16e94",
+  "name": "マオイの丘公園",
+  "lat": 42.9493376,
+  "lon": 141.7166939,
+  "osm": "https://www.openstreetmap.org/way/562153639"
+ },
+ {
+  "id": "michinoeki:mlit:01-ed89798d",
+  "name": "絵本の里けんぶち",
+  "lat": 44.0941842,
+  "lon": 142.3913366,
+  "osm": "https://www.openstreetmap.org/way/562508900"
+ },
+ {
+  "id": "michinoeki:mlit:01-eda62455",
+  "name": "しかべ間歇泉公園",
+  "lat": 42.0288613,
+  "lon": 140.8304409,
+  "osm": "https://www.openstreetmap.org/way/460600360"
+ },
+ {
+  "id": "michinoeki:mlit:01-ee76cb77",
+  "name": "しらたき",
+  "lat": 43.8697703,
+  "lon": 143.0762765,
+  "osm": "https://www.openstreetmap.org/node/5411468447"
+ },
+ {
+  "id": "michinoeki:mlit:01-f149d803",
+  "name": "なかがわ",
+  "lat": 44.8014402,
+  "lon": 142.0670389,
+  "osm": "https://www.openstreetmap.org/way/562505887"
+ },
+ {
+  "id": "michinoeki:mlit:01-f2467f73",
+  "name": "おだいとう",
+  "lat": 43.5327642,
+  "lon": 145.236913,
+  "osm": "https://www.openstreetmap.org/way/561668545"
+ },
+ {
+  "id": "michinoeki:mlit:01-f26dbc5c",
+  "name": "遠軽 森のオホーツク",
+  "lat": 44.0220242,
+  "lon": 143.496459,
+  "osm": "https://www.openstreetmap.org/relation/10518747"
+ },
+ {
+  "id": "michinoeki:mlit:01-f3ae3958",
+  "name": "メルヘンの丘めまんべつ",
+  "lat": 43.9172873,
+  "lon": 144.1884948,
+  "osm": "https://www.openstreetmap.org/way/561696618"
+ },
+ {
+  "id": "michinoeki:mlit:01-f88a6674",
+  "name": "あかいがわ",
+  "lat": 43.0513577,
+  "lon": 140.844836,
+  "osm": "https://www.openstreetmap.org/way/562742125"
+ },
+ {
+  "id": "michinoeki:mlit:01-fa3d7d13",
+  "name": "阿寒丹頂の里",
+  "lat": 43.1444634,
+  "lon": 144.1451577,
+  "osm": "https://www.openstreetmap.org/way/561691067"
+ },
+ {
+  "id": "michinoeki:mlit:01-ffeab8e6",
+  "name": "２３０ルスツ",
+  "lat": 42.7403588,
+  "lon": 140.8846747,
+  "osm": "https://www.openstreetmap.org/way/562731649"
+ },
+ {
+  "id": "michinoeki:mlit:01-ffef7c78",
+  "name": "ピア２１しほろ",
+  "lat": 43.1442774,
+  "lon": 143.2394748,
+  "osm": "https://www.openstreetmap.org/way/562015197"
+ },
+ {
+  "id": "michinoeki:mlit:02-0389b83f",
+  "name": "奥入瀬",
+  "lat": 40.5859863,
+  "lon": 141.1183465,
+  "osm": null
+ },
+ {
+  "id": "michinoeki:mlit:02-0e2562d6",
+  "name": "わきのさわ",
+  "lat": 41.1678533,
+  "lon": 140.805074,
+  "osm": "https://www.openstreetmap.org/way/437342500"
+ },
+ {
+  "id": "michinoeki:mlit:02-121ad87b",
+  "name": "しちのへ",
+  "lat": 40.7169413,
+  "lon": 141.1554048,
+  "osm": "https://www.openstreetmap.org/way/560529785"
+ },
+ {
+  "id": "michinoeki:mlit:02-1d17a9f0",
+  "name": "いかりがせき",
+  "lat": 40.48119,
+  "lon": 140.6224472,
+  "osm": "https://www.openstreetmap.org/way/434714804"
+ },
+ {
+  "id": "michinoeki:mlit:02-2cd2a2a2",
+  "name": "かわうち湖",
+  "lat": 41.2704399,
+  "lon": 140.8883588,
+  "osm": "https://www.openstreetmap.org/way/439633260"
+ },
+ {
+  "id": "michinoeki:mlit:02-2d8aeba5",
+  "name": "こどまり",
+  "lat": 41.1456981,
+  "lon": 140.32078,
+  "osm": "https://www.openstreetmap.org/way/658462853"
+ },
+ {
+  "id": "michinoeki:mlit:02-393fab43",
+  "name": "ろくのへ",
+  "lat": 40.6066561,
+  "lon": 141.3245463,
+  "osm": "https://www.openstreetmap.org/way/432719421"
+ },
+ {
+  "id": "michinoeki:mlit:02-4db371be",
+  "name": "とわだ",
+  "lat": 40.5750353,
+  "lon": 141.2652071,
+  "osm": "https://www.openstreetmap.org/way/558186546"
+ },
+ {
+  "id": "michinoeki:mlit:02-545910ce",
+  "name": "浅虫温泉",
+  "lat": 40.8917306,
+  "lon": 140.8613943,
+  "osm": "https://www.openstreetmap.org/node/6531622910"
+ },
+ {
+  "id": "michinoeki:mlit:02-6b17b352",
+  "name": "しんごう",
+  "lat": 40.4298122,
+  "lon": 141.0685913,
+  "osm": "https://www.openstreetmap.org/way/442877928"
+ },
+ {
+  "id": "michinoeki:mlit:02-8237fad8",
+  "name": "よこはま",
+  "lat": 41.0837593,
+  "lon": 141.2570436,
+  "osm": "https://www.openstreetmap.org/way/433827941"
+ },
+ {
+  "id": "michinoeki:mlit:02-82babf4e",
+  "name": "ひろさき",
+  "lat": 40.5551697,
+  "lon": 140.5488302,
+  "osm": "https://www.openstreetmap.org/way/434715543"
+ },
+ {
+  "id": "michinoeki:mlit:02-91b670ab",
+  "name": "はしかみ",
+  "lat": 40.4584426,
+  "lon": 141.6082766,
+  "osm": "https://www.openstreetmap.org/way/436644889"
+ },
+ {
+  "id": "michinoeki:mlit:02-a7166feb",
+  "name": "みさわ",
+  "lat": 40.7869733,
+  "lon": 141.362036,
+  "osm": "https://www.openstreetmap.org/way/245399758"
+ },
+ {
+  "id": "michinoeki:mlit:02-b8501836",
+  "name": "津軽白神",
+  "lat": 40.5779134,
+  "lon": 140.3002536,
+  "osm": "https://www.openstreetmap.org/way/591511486"
+ },
+ {
+  "id": "michinoeki:mlit:02-bdffc053",
+  "name": "おがわら湖",
+  "lat": 40.7283007,
+  "lon": 141.2747212,
+  "osm": "https://www.openstreetmap.org/way/295707156"
+ },
+ {
+  "id": "michinoeki:mlit:02-c3c4c28a",
+  "name": "もりた",
+  "lat": 40.784633,
+  "lon": 140.3223033,
+  "osm": "https://www.openstreetmap.org/way/433842401"
+ },
+ {
+  "id": "michinoeki:mlit:02-c96a3c28",
+  "name": "たいらだて",
+  "lat": 41.1750962,
+  "lon": 140.6410335,
+  "osm": "https://www.openstreetmap.org/way/387161044"
+ },
+ {
+  "id": "michinoeki:mlit:02-d7a4563c",
+  "name": "つるた",
+  "lat": 40.7368112,
+  "lon": 140.4425338,
+  "osm": "https://www.openstreetmap.org/way/436718171"
+ },
+ {
+  "id": "michinoeki:mlit:02-d9e5450e",
+  "name": "十三湖高原",
+  "lat": 41.0454193,
+  "lon": 140.3843907,
+  "osm": "https://www.openstreetmap.org/way/433838317"
+ },
+ {
+  "id": "michinoeki:mlit:02-ddc0cb29",
+  "name": "ふかうら",
+  "lat": 40.7437267,
+  "lon": 140.000329,
+  "osm": "https://www.openstreetmap.org/way/433841166"
+ },
+ {
+  "id": "michinoeki:mlit:02-e1b0c7c3",
+  "name": "みんまや",
+  "lat": 41.2535456,
+  "lon": 140.3466902,
+  "osm": "https://www.openstreetmap.org/way/559137412"
+ },
+ {
+  "id": "michinoeki:mlit:02-e212ff78",
+  "name": "なんごう",
+  "lat": 40.4064642,
+  "lon": 141.4305231,
+  "osm": "https://www.openstreetmap.org/way/436646397"
+ },
+ {
+  "id": "michinoeki:mlit:02-e3731fee",
+  "name": "虹の湖",
+  "lat": 40.5818802,
+  "lon": 140.6877859,
+  "osm": "https://www.openstreetmap.org/way/439869314"
+ },
+ {
+  "id": "michinoeki:mlit:02-e67facbc",
+  "name": "いまべつ",
+  "lat": 41.1456117,
+  "lon": 140.5139936,
+  "osm": "https://www.openstreetmap.org/way/439666031"
+ },
+ {
+  "id": "michinoeki:mlit:02-e826b29f",
+  "name": "さんのへ",
+  "lat": 40.3873627,
+  "lon": 141.2558522,
+  "osm": "https://www.openstreetmap.org/way/442880295"
+ },
+ {
+  "id": "michinoeki:mlit:02-ecb269f6",
+  "name": "いなかだて",
+  "lat": 40.6339403,
+  "lon": 140.5777675,
+  "osm": "https://www.openstreetmap.org/way/434716074"
+ },
+ {
+  "id": "michinoeki:mlit:02-fc2b12b7",
+  "name": "なみおか",
+  "lat": 40.7179832,
+  "lon": 140.5798428,
+  "osm": "https://www.openstreetmap.org/way/439866611"
+ },
+ {
+  "id": "michinoeki:mlit:03-07391d5f",
+  "name": "たのはた",
+  "lat": 39.913877,
+  "lon": 141.9033778,
+  "osm": "https://www.openstreetmap.org/way/384811947"
+ },
+ {
+  "id": "michinoeki:mlit:03-141c7d85",
+  "name": "青の国ふだい",
+  "lat": 40.0028337,
+  "lon": 141.8855117,
+  "osm": "https://www.openstreetmap.org/way/1010093532"
+ },
+ {
+  "id": "michinoeki:mlit:03-1914305c",
+  "name": "たろう",
+  "lat": 39.7376694,
+  "lon": 141.9717526,
+  "osm": "https://www.openstreetmap.org/way/439644359"
+ },
+ {
+  "id": "michinoeki:mlit:03-1b87bbe0",
+  "name": "おおの",
+  "lat": 40.2777155,
+  "lon": 141.6660573,
+  "osm": "https://www.openstreetmap.org/way/436643794"
+ },
+ {
+  "id": "michinoeki:mlit:03-1c19f21a",
+  "name": "厳美渓",
+  "lat": 38.9464111,
+  "lon": 141.0529074,
+  "osm": "https://www.openstreetmap.org/node/4586821206"
+ },
+ {
+  "id": "michinoeki:mlit:03-1cf80db3",
+  "name": "もりおか渋民",
+  "lat": 39.8462335,
+  "lon": 141.1733114,
+  "osm": "https://www.openstreetmap.org/way/1394512076"
+ },
+ {
+  "id": "michinoeki:mlit:03-33534370",
+  "name": "石鳥谷",
+  "lat": 39.4825176,
+  "lon": 141.1406708,
+  "osm": "https://www.openstreetmap.org/node/1265244714"
+ },
+ {
+  "id": "michinoeki:mlit:03-37606b2d",
+  "name": "やまびこ館",
+  "lat": 39.6486745,
+  "lon": 141.5890582,
+  "osm": "https://www.openstreetmap.org/way/440218553"
+ },
+ {
+  "id": "michinoeki:mlit:03-3886d993",
+  "name": "錦秋湖",
+  "lat": 39.3003818,
+  "lon": 140.8758596,
+  "osm": "https://www.openstreetmap.org/way/1321629761"
+ },
+ {
+  "id": "michinoeki:mlit:03-40783909",
+  "name": "遠野風の丘",
+  "lat": 39.3307375,
+  "lon": 141.5008426,
+  "osm": "https://www.openstreetmap.org/way/254309066"
+ },
+ {
+  "id": "michinoeki:mlit:03-411a37d5",
+  "name": "さんりく",
+  "lat": 39.121363,
+  "lon": 141.7991174,
+  "osm": "https://www.openstreetmap.org/way/432717808"
+ },
+ {
+  "id": "michinoeki:mlit:03-44d7cfbc",
+  "name": "種山ヶ原",
+  "lat": 39.1798607,
+  "lon": 141.3958166,
+  "osm": "https://www.openstreetmap.org/node/1814483650"
+ },
+ {
+  "id": "michinoeki:mlit:03-56c530ef",
+  "name": "みやこ",
+  "lat": 39.6390817,
+  "lon": 141.9700281,
+  "osm": "https://www.openstreetmap.org/way/432811520"
+ },
+ {
+  "id": "michinoeki:mlit:03-596fb157",
+  "name": "みずさわ",
+  "lat": 39.094238,
+  "lon": 141.1813567,
+  "osm": "https://www.openstreetmap.org/node/704414875"
+ },
+ {
+  "id": "michinoeki:mlit:03-5d199dc1",
+  "name": "むろね",
+  "lat": 38.9313167,
+  "lon": 141.4484645,
+  "osm": "https://www.openstreetmap.org/way/784243687"
+ },
+ {
+  "id": "michinoeki:mlit:03-7ebbeda5",
+  "name": "高田松原",
+  "lat": 39.0069489,
+  "lon": 141.6264628,
+  "osm": "https://www.openstreetmap.org/way/783534032"
+ },
+ {
+  "id": "michinoeki:mlit:03-863511a6",
+  "name": "三田貝分校",
+  "lat": 39.8708869,
+  "lon": 141.5895887,
+  "osm": "https://www.openstreetmap.org/way/440174726"
+ },
+ {
+  "id": "michinoeki:mlit:03-8f40a23c",
+  "name": "石神の丘",
+  "lat": 39.9687384,
+  "lon": 141.2133898,
+  "osm": "https://www.openstreetmap.org/node/675616373"
+ },
+ {
+  "id": "michinoeki:mlit:03-9009bf71",
+  "name": "とうわ",
+  "lat": 39.3824454,
+  "lon": 141.2222955,
+  "osm": "https://www.openstreetmap.org/way/605888331"
+ },
+ {
+  "id": "michinoeki:mlit:03-976b625c",
+  "name": "くずまき高原",
+  "lat": 39.9843454,
+  "lon": 141.3395615,
+  "osm": "https://www.openstreetmap.org/way/62288580"
+ },
+ {
+  "id": "michinoeki:mlit:03-a5f94ca5",
+  "name": "白樺の里やまがた",
+  "lat": 40.150701,
+  "lon": 141.5734702,
+  "osm": "https://www.openstreetmap.org/node/792646891"
+ },
+ {
+  "id": "michinoeki:mlit:03-a9400e49",
+  "name": "紫波",
+  "lat": 39.5558945,
+  "lon": 141.2062589,
+  "osm": "https://www.openstreetmap.org/node/1814490027"
+ },
+ {
+  "id": "michinoeki:mlit:03-a9c430e0",
+  "name": "いわいずみ",
+  "lat": 39.8423737,
+  "lon": 141.8627372,
+  "osm": "https://www.openstreetmap.org/way/436709854"
+ },
+ {
+  "id": "michinoeki:mlit:03-aee70b9d",
+  "name": "のだ",
+  "lat": 40.1159721,
+  "lon": 141.8186659,
+  "osm": "https://www.openstreetmap.org/way/558643277"
+ },
+ {
+  "id": "michinoeki:mlit:03-ba4feffd",
+  "name": "やまだ",
+  "lat": 39.4782162,
+  "lon": 141.9531528,
+  "osm": null
+ },
+ {
+  "id": "michinoeki:mlit:03-c5f2a14c",
+  "name": "区界高原",
+  "lat": 39.6512148,
+  "lon": 141.3539545,
+  "osm": "https://www.openstreetmap.org/way/436597878"
+ },
+ {
+  "id": "michinoeki:mlit:03-cd288e4b",
+  "name": "かわさき",
+  "lat": 38.8986099,
+  "lon": 141.2723989,
+  "osm": "https://www.openstreetmap.org/node/1814497105"
+ },
+ {
+  "id": "michinoeki:mlit:03-d1bced09",
+  "name": "みやもり",
+  "lat": 39.3459929,
+  "lon": 141.3516178,
+  "osm": "https://www.openstreetmap.org/way/254308239"
+ },
+ {
+  "id": "michinoeki:mlit:03-e05e9c46",
+  "name": "釜石仙人峠",
+  "lat": 39.2535369,
+  "lon": 141.7823005,
+  "osm": "https://www.openstreetmap.org/way/365981070"
+ },
+ {
+  "id": "michinoeki:mlit:03-e0ee7e47",
+  "name": "雫石あねっこ",
+  "lat": 39.706372,
+  "lon": 140.8748198,
+  "osm": "https://www.openstreetmap.org/way/303251024"
+ },
+ {
+  "id": "michinoeki:mlit:03-eb6ec578",
+  "name": "はなまき西南",
+  "lat": 39.3659842,
+  "lon": 141.0560112,
+  "osm": "https://www.openstreetmap.org/node/8440933030"
+ },
+ {
+  "id": "michinoeki:mlit:03-fa1eae98",
+  "name": "はやちね",
+  "lat": 39.5367651,
+  "lon": 141.3408654,
+  "osm": "https://www.openstreetmap.org/way/442072434"
+ },
+ {
+  "id": "michinoeki:mlit:03-fcd743e1",
+  "name": "おりつめ",
+  "lat": 40.2486619,
+  "lon": 141.4172307,
+  "osm": "https://www.openstreetmap.org/way/559684583"
+ },
+ {
+  "id": "michinoeki:mlit:03-fd787865",
+  "name": "くじ",
+  "lat": 40.1900119,
+  "lon": 141.7650838,
+  "osm": "https://www.openstreetmap.org/way/436714691"
+ },
+ {
+  "id": "michinoeki:mlit:03-fdc8ac83",
+  "name": "にしね",
+  "lat": 39.8798696,
+  "lon": 141.0992345,
+  "osm": "https://www.openstreetmap.org/node/775941863"
+ },
+ {
+  "id": "michinoeki:mlit:04-0a6f92db",
+  "name": "上品の郷",
+  "lat": 38.5010025,
+  "lon": 141.2956653,
+  "osm": "https://www.openstreetmap.org/way/388330628"
+ },
+ {
+  "id": "michinoeki:mlit:04-24b1de87",
+  "name": "かくだ",
+  "lat": 37.9688725,
+  "lon": 140.8074755,
+  "osm": "https://www.openstreetmap.org/way/1005612765"
+ },
+ {
+  "id": "michinoeki:mlit:04-2aad8c3d",
+  "name": "林林館",
+  "lat": 38.7424566,
+  "lon": 141.3163772,
+  "osm": "https://www.openstreetmap.org/way/436706186"
+ },
+ {
+  "id": "michinoeki:mlit:04-383ac8c7",
+  "name": "おおさき",
+  "lat": 38.5798829,
+  "lon": 140.9565862,
+  "osm": "https://www.openstreetmap.org/way/1176269425"
+ },
+ {
+  "id": "michinoeki:mlit:04-3e32a473",
+  "name": "三本木",
+  "lat": 38.5214633,
+  "lon": 140.9382923,
+  "osm": "https://www.openstreetmap.org/relation/16277685"
+ },
+ {
+  "id": "michinoeki:mlit:04-596d2e04",
+  "name": "おながわ",
+  "lat": 38.4460796,
+  "lon": 141.4466591,
+  "osm": "https://www.openstreetmap.org/node/9406929937"
+ },
+ {
+  "id": "michinoeki:mlit:04-65757017",
+  "name": "さんさん南三陸",
+  "lat": 38.6785146,
+  "lon": 141.4479465,
+  "osm": "https://www.openstreetmap.org/way/1053272808"
+ },
+ {
+  "id": "michinoeki:mlit:04-6bec780b",
+  "name": "三滝堂",
+  "lat": 38.7076942,
+  "lon": 141.3281751,
+  "osm": "https://www.openstreetmap.org/way/436705742"
+ },
+ {
+  "id": "michinoeki:mlit:04-994087ed",
+  "name": "硯上の里おがつ",
+  "lat": 38.5201775,
+  "lon": 141.468348,
+  "osm": "https://www.openstreetmap.org/way/1015747166"
+ },
+ {
+  "id": "michinoeki:mlit:04-9be78752",
+  "name": "村田",
+  "lat": 38.1188446,
+  "lon": 140.7177141,
+  "osm": "https://www.openstreetmap.org/way/441541222"
+ },
+ {
+  "id": "michinoeki:mlit:04-a6516842",
+  "name": "東松島",
+  "lat": 38.4242389,
+  "lon": 141.1832599,
+  "osm": "https://www.openstreetmap.org/way/1320346526"
+ },
+ {
+  "id": "michinoeki:mlit:04-a72ea207",
+  "name": "路田里はなやま",
+  "lat": 38.7940249,
+  "lon": 140.8449772,
+  "osm": "https://www.openstreetmap.org/node/1802422883"
+ },
+ {
+  "id": "michinoeki:mlit:04-ba9c64d8",
+  "name": "みなみかた",
+  "lat": 38.664842,
+  "lon": 141.1612653,
+  "osm": "https://www.openstreetmap.org/way/169065817"
+ },
+ {
+  "id": "michinoeki:mlit:04-c1e6493f",
+  "name": "おおさと",
+  "lat": 38.4242576,
+  "lon": 140.9925889,
+  "osm": "https://www.openstreetmap.org/way/434694072"
+ },
+ {
+  "id": "michinoeki:mlit:04-d12fac0b",
+  "name": "あ・ら・伊達な道の駅",
+  "lat": 38.7074505,
+  "lon": 140.833255,
+  "osm": "https://www.openstreetmap.org/way/1160628512"
+ },
+ {
+  "id": "michinoeki:mlit:04-d6c3067d",
+  "name": "米山",
+  "lat": 38.6270753,
+  "lon": 141.1880266,
+  "osm": "https://www.openstreetmap.org/way/764522206"
+ },
+ {
+  "id": "michinoeki:mlit:04-d83ea728",
+  "name": "七ヶ宿",
+  "lat": 37.9819087,
+  "lon": 140.4668759,
+  "osm": null
+ },
+ {
+  "id": "michinoeki:mlit:04-ef2639af",
+  "name": "津山",
+  "lat": 38.6197552,
+  "lon": 141.3254809,
+  "osm": "https://www.openstreetmap.org/way/440539814"
+ },
+ {
+  "id": "michinoeki:mlit:04-fda514de",
+  "name": "大谷海岸",
+  "lat": 38.8148008,
+  "lon": 141.5631857,
+  "osm": "https://www.openstreetmap.org/way/961452555"
+ },
+ {
+  "id": "michinoeki:mlit:05-09a1ac13",
+  "name": "はちもり",
+  "lat": 40.4212953,
+  "lon": 139.9488514,
+  "osm": "https://www.openstreetmap.org/way/587123512"
+ },
+ {
+  "id": "michinoeki:mlit:05-0e90518e",
+  "name": "美郷",
+  "lat": 39.3794936,
+  "lon": 140.5676944,
+  "osm": "https://www.openstreetmap.org/way/439899412"
+ },
+ {
+  "id": "michinoeki:mlit:05-177cf976",
+  "name": "なかせん",
+  "lat": 39.5385914,
+  "lon": 140.5328933,
+  "osm": "https://www.openstreetmap.org/way/397404325"
+ },
+ {
+  "id": "michinoeki:mlit:05-1a59177a",
+  "name": "岩城",
+  "lat": 39.5426776,
+  "lon": 140.0531826,
+  "osm": "https://www.openstreetmap.org/way/1233567744"
+ },
+ {
+  "id": "michinoeki:mlit:05-2154aca2",
+  "name": "しょうわ",
+  "lat": 39.8645688,
+  "lon": 140.0778035,
+  "osm": "https://www.openstreetmap.org/way/280928556"
+ },
+ {
+  "id": "michinoeki:mlit:05-44ec5324",
+  "name": "協和",
+  "lat": 39.6189031,
+  "lon": 140.362461,
+  "osm": "https://www.openstreetmap.org/way/445010540"
+ },
+ {
+  "id": "michinoeki:mlit:05-4a304fd4",
+  "name": "あきた港",
+  "lat": 39.7523068,
+  "lon": 140.0614034,
+  "osm": "https://www.openstreetmap.org/way/433848962"
+ },
+ {
+  "id": "michinoeki:mlit:05-4ccfa6aa",
+  "name": "象潟",
+  "lat": 39.2202094,
+  "lon": 139.9005103,
+  "osm": "https://www.openstreetmap.org/way/435104755"
+ },
+ {
+  "id": "michinoeki:mlit:05-71737a3c",
+  "name": "ことおか",
+  "lat": 40.0216544,
+  "lon": 140.080718,
+  "osm": "https://www.openstreetmap.org/way/433846001"
+ },
+ {
+  "id": "michinoeki:mlit:05-8935dc1c",
+  "name": "五城目",
+  "lat": 39.9473845,
+  "lon": 140.1442179,
+  "osm": "https://www.openstreetmap.org/way/439891101"
+ },
+ {
+  "id": "michinoeki:mlit:05-8f5834cf",
+  "name": "あに",
+  "lat": 39.9015243,
+  "lon": 140.4571617,
+  "osm": "https://www.openstreetmap.org/way/439962211"
+ },
+ {
+  "id": "michinoeki:mlit:05-9576e1f4",
+  "name": "こさか七滝",
+  "lat": 40.356643,
+  "lon": 140.7820435,
+  "osm": "https://www.openstreetmap.org/node/2274777238"
+ },
+ {
+  "id": "michinoeki:mlit:05-9b70d4ad",
+  "name": "おおがた",
+  "lat": 40.0153631,
+  "lon": 139.9515318,
+  "osm": "https://www.openstreetmap.org/way/293490351"
+ },
+ {
+  "id": "michinoeki:mlit:05-a55636bc",
+  "name": "みねはま",
+  "lat": 40.2645673,
+  "lon": 140.0283641,
+  "osm": "https://www.openstreetmap.org/way/433842885"
+ },
+ {
+  "id": "michinoeki:mlit:05-af8070ac",
+  "name": "かみこあに",
+  "lat": 40.0633894,
+  "lon": 140.2972616,
+  "osm": "https://www.openstreetmap.org/way/439887474"
+ },
+ {
+  "id": "michinoeki:mlit:05-b19537d4",
+  "name": "おおうち",
+  "lat": 39.4430386,
+  "lon": 140.0895978,
+  "osm": "https://www.openstreetmap.org/way/436743245"
+ },
+ {
+  "id": "michinoeki:mlit:05-b410b8e2",
+  "name": "たかのす",
+  "lat": 40.2511609,
+  "lon": 140.375739,
+  "osm": "https://www.openstreetmap.org/way/439880105"
+ },
+ {
+  "id": "michinoeki:mlit:05-b4db297a",
+  "name": "かみおか",
+  "lat": 39.521979,
+  "lon": 140.3769889,
+  "osm": "https://www.openstreetmap.org/way/453434231"
+ },
+ {
+  "id": "michinoeki:mlit:05-b4ffd0bd",
+  "name": "東由利",
+  "lat": 39.3008634,
+  "lon": 140.2850773,
+  "osm": "https://www.openstreetmap.org/way/683815839"
+ },
+ {
+  "id": "michinoeki:mlit:05-b5040b35",
+  "name": "さんない",
+  "lat": 39.2888484,
+  "lon": 140.6251774,
+  "osm": "https://www.openstreetmap.org/way/1317316657"
+ },
+ {
+  "id": "michinoeki:mlit:05-b791109a",
+  "name": "かづの",
+  "lat": 40.1816818,
+  "lon": 140.7857723,
+  "osm": "https://www.openstreetmap.org/way/434710355"
+ },
+ {
+  "id": "michinoeki:mlit:05-c85fd2a0",
+  "name": "ひない",
+  "lat": 40.219764,
+  "lon": 140.5853848,
+  "osm": "https://www.openstreetmap.org/way/434712654"
+ },
+ {
+  "id": "michinoeki:mlit:05-cb61fdb9",
+  "name": "十和田湖",
+  "lat": 40.417713,
+  "lon": 140.8577132,
+  "osm": "https://www.openstreetmap.org/way/1321579830"
+ },
+ {
+  "id": "michinoeki:mlit:05-d66b8d51",
+  "name": "おがち",
+  "lat": 39.0651582,
+  "lon": 140.4603557,
+  "osm": "https://www.openstreetmap.org/way/1443165222"
+ },
+ {
+  "id": "michinoeki:mlit:05-de8bb6ab",
+  "name": "清水の里・鳥海郷",
+  "lat": 39.1093253,
+  "lon": 140.2919033,
+  "osm": "https://www.openstreetmap.org/way/1339040126"
+ },
+ {
+  "id": "michinoeki:mlit:05-e4127291",
+  "name": "おが",
+  "lat": 39.8819146,
+  "lon": 139.8481771,
+  "osm": "https://www.openstreetmap.org/way/612290322"
+ },
+ {
+  "id": "michinoeki:mlit:05-e6270ec5",
+  "name": "ふたつい",
+  "lat": 40.2161086,
+  "lon": 140.2598338,
+  "osm": "https://www.openstreetmap.org/way/707968114"
+ },
+ {
+  "id": "michinoeki:mlit:05-e86b760d",
+  "name": "おおゆ",
+  "lat": 40.2954473,
+  "lon": 140.8262324,
+  "osm": "https://www.openstreetmap.org/way/584919503"
+ },
+ {
+  "id": "michinoeki:mlit:05-e9856cd2",
+  "name": "大館能代空港",
+  "lat": 40.1975465,
+  "lon": 140.3735993,
+  "osm": "https://www.openstreetmap.org/node/4524223081"
+ },
+ {
+  "id": "michinoeki:mlit:05-ef3a1314",
+  "name": "やたて峠",
+  "lat": 40.4214243,
+  "lon": 140.6252586,
+  "osm": "https://www.openstreetmap.org/way/434713933"
+ },
+ {
+  "id": "michinoeki:mlit:05-f81e2a2d",
+  "name": "十文字",
+  "lat": 39.226309,
+  "lon": 140.5212067,
+  "osm": "https://www.openstreetmap.org/way/439894939"
+ },
+ {
+  "id": "michinoeki:mlit:05-f8667627",
+  "name": "てんのう",
+  "lat": 39.8569652,
+  "lon": 140.0094567,
+  "osm": "https://www.openstreetmap.org/way/442560584"
+ },
+ {
+  "id": "michinoeki:mlit:05-fa3d3311",
+  "name": "にしめ",
+  "lat": 39.362872,
+  "lon": 140.0146659,
+  "osm": "https://www.openstreetmap.org/way/673865342"
+ },
+ {
+  "id": "michinoeki:mlit:06-03d2465c",
+  "name": "庄内みかわ",
+  "lat": 38.7820113,
+  "lon": 139.8469349,
+  "osm": "https://www.openstreetmap.org/way/384842747"
+ },
+ {
+  "id": "michinoeki:mlit:06-18a999ed",
+  "name": "いいで",
+  "lat": 38.0259336,
+  "lon": 139.9938212,
+  "osm": "https://www.openstreetmap.org/way/1071871808"
+ },
+ {
+  "id": "michinoeki:mlit:06-1e380fce",
+  "name": "川のみなと長井",
+  "lat": 38.1089264,
+  "lon": 140.0437637,
+  "osm": "https://www.openstreetmap.org/way/642018627"
+ },
+ {
+  "id": "michinoeki:mlit:06-22e6617a",
+  "name": "天童温泉",
+  "lat": 38.3548609,
+  "lon": 140.3875183,
+  "osm": "https://www.openstreetmap.org/way/159175637"
+ },
+ {
+  "id": "michinoeki:mlit:06-2bcf9f58",
+  "name": "しょうない",
+  "lat": 38.7946694,
+  "lon": 139.984383,
+  "osm": "https://www.openstreetmap.org/way/435112047"
+ },
+ {
+  "id": "michinoeki:mlit:06-34352a57",
+  "name": "河北",
+  "lat": 38.4131434,
+  "lon": 140.3284283,
+  "osm": "https://www.openstreetmap.org/node/1814503062"
+ },
+ {
+  "id": "michinoeki:mlit:06-35c9c90b",
+  "name": "むらやま",
+  "lat": 38.4870079,
+  "lon": 140.3826545,
+  "osm": "https://www.openstreetmap.org/node/1814574500"
+ },
+ {
+  "id": "michinoeki:mlit:06-374c5e96",
+  "name": "寒河江",
+  "lat": 38.3989002,
+  "lon": 140.2710732,
+  "osm": "https://www.openstreetmap.org/node/1814503264"
+ },
+ {
+  "id": "michinoeki:mlit:06-58aeb574",
+  "name": "たかはた",
+  "lat": 38.0068715,
+  "lon": 140.2173988,
+  "osm": "https://www.openstreetmap.org/way/568624873"
+ },
+ {
+  "id": "michinoeki:mlit:06-5cb1dfb9",
+  "name": "鳥海",
+  "lat": 39.0602304,
+  "lon": 139.8759574,
+  "osm": "https://www.openstreetmap.org/way/435105209"
+ },
+ {
+  "id": "michinoeki:mlit:06-6461df63",
+  "name": "とざわ",
+  "lat": 38.7285004,
+  "lon": 140.161111,
+  "osm": "https://www.openstreetmap.org/way/435112678"
+ },
+ {
+  "id": "michinoeki:mlit:06-7a14228f",
+  "name": "おおえ",
+  "lat": 38.3678533,
+  "lon": 140.2127691,
+  "osm": "https://www.openstreetmap.org/way/683652191"
+ },
+ {
+  "id": "michinoeki:mlit:06-82b13ad5",
+  "name": "白鷹ヤナ公園",
+  "lat": 38.217642,
+  "lon": 140.0976486,
+  "osm": "https://www.openstreetmap.org/way/627585679"
+ },
+ {
+  "id": "michinoeki:mlit:06-86cdc9ad",
+  "name": "田沢",
+  "lat": 37.8774035,
+  "lon": 139.9838585,
+  "osm": "https://www.openstreetmap.org/way/442870014"
+ },
+ {
+  "id": "michinoeki:mlit:06-971600e7",
+  "name": "あつみ",
+  "lat": 38.5803288,
+  "lon": 139.5586522,
+  "osm": "https://www.openstreetmap.org/way/438380170"
+ },
+ {
+  "id": "michinoeki:mlit:06-b051236a",
+  "name": "やまがた蔵王",
+  "lat": 38.1896483,
+  "lon": 140.3122156,
+  "osm": "https://www.openstreetmap.org/way/1228522802"
+ },
+ {
+  "id": "michinoeki:mlit:06-b4dfc351",
+  "name": "にしかわ",
+  "lat": 38.4361193,
+  "lon": 140.0996597,
+  "osm": "https://www.openstreetmap.org/way/480992595"
+ },
+ {
+  "id": "michinoeki:mlit:06-bff468f3",
+  "name": "尾花沢",
+  "lat": 38.6572786,
+  "lon": 140.3638494,
+  "osm": "https://www.openstreetmap.org/way/484509196"
+ },
+ {
+  "id": "michinoeki:mlit:06-ca293899",
+  "name": "白い森おぐに",
+  "lat": 38.0723006,
+  "lon": 139.7310442,
+  "osm": "https://www.openstreetmap.org/node/1814592040"
+ },
+ {
+  "id": "michinoeki:mlit:06-cfc88bff",
+  "name": "もがみ",
+  "lat": 38.7601572,
+  "lon": 140.4314162,
+  "osm": "https://www.openstreetmap.org/way/1227061719"
+ },
+ {
+  "id": "michinoeki:mlit:06-cff4cfab",
+  "name": "新庄エコロジーガーデン原蚕の杜",
+  "lat": 38.7812754,
+  "lon": 140.3120861,
+  "osm": "https://www.openstreetmap.org/node/13800492596"
+ },
+ {
+  "id": "michinoeki:mlit:06-d4be95fb",
+  "name": "月山",
+  "lat": 38.5875063,
+  "lon": 139.8740929,
+  "osm": "https://www.openstreetmap.org/way/433855409"
+ },
+ {
+  "id": "michinoeki:mlit:06-f1152306",
+  "name": "米沢",
+  "lat": 37.9223419,
+  "lon": 140.137225,
+  "osm": "https://www.openstreetmap.org/way/969661286"
+ },
+ {
+  "id": "michinoeki:mlit:07-087f07cf",
+  "name": "にしあいづ",
+  "lat": 37.5855824,
+  "lon": 139.6426071,
+  "osm": "https://www.openstreetmap.org/node/1939173401"
+ },
+ {
+  "id": "michinoeki:mlit:07-0883c137",
+  "name": "喜多の郷",
+  "lat": 37.7016419,
+  "lon": 139.8789749,
+  "osm": "https://www.openstreetmap.org/way/387524920"
+ },
+ {
+  "id": "michinoeki:mlit:07-10a3b46a",
+  "name": "安達",
+  "lat": 37.6360788,
+  "lon": 140.483616,
+  "osm": "https://www.openstreetmap.org/node/1803597390"
+ },
+ {
+  "id": "michinoeki:mlit:07-1e0ab249",
+  "name": "季の里天栄",
+  "lat": 37.2436644,
+  "lon": 140.2450014,
+  "osm": "https://www.openstreetmap.org/way/440595802"
+ },
+ {
+  "id": "michinoeki:mlit:07-2f0f289e",
+  "name": "たまかわ",
+  "lat": 37.2227368,
+  "lon": 140.4187055,
+  "osm": "https://www.openstreetmap.org/way/440594185"
+ },
+ {
+  "id": "michinoeki:mlit:07-3d45395a",
+  "name": "なみえ",
+  "lat": 37.4963295,
+  "lon": 140.999783,
+  "osm": "https://www.openstreetmap.org/way/785075921"
+ },
+ {
+  "id": "michinoeki:mlit:07-3daf9884",
+  "name": "ならは",
+  "lat": 37.2501594,
+  "lon": 140.9974631,
+  "osm": "https://www.openstreetmap.org/way/105432592"
+ },
+ {
+  "id": "michinoeki:mlit:07-42dc761c",
+  "name": "たじま",
+  "lat": 37.08653,
+  "lon": 139.7279522,
+  "osm": "https://www.openstreetmap.org/way/420551321"
+ },
+ {
+  "id": "michinoeki:mlit:07-568d7673",
+  "name": "尾瀬檜枝岐",
+  "lat": 37.0333636,
+  "lon": 139.3966201,
+  "osm": "https://www.openstreetmap.org/way/683399440"
+ },
+ {
+  "id": "michinoeki:mlit:07-5df284a9",
+  "name": "さくらの郷",
+  "lat": 37.5346746,
+  "lon": 140.5901119,
+  "osm": "https://www.openstreetmap.org/way/835467612"
+ },
+ {
+  "id": "michinoeki:mlit:07-67bb5fb7",
+  "name": "国見 あつかしの郷",
+  "lat": 37.8726441,
+  "lon": 140.5467214,
+  "osm": "https://www.openstreetmap.org/way/1310426167"
+ },
+ {
+  "id": "michinoeki:mlit:07-73373f8a",
+  "name": "つちゆ",
+  "lat": 37.6555235,
+  "lon": 140.3343071,
+  "osm": "https://www.openstreetmap.org/way/288244857"
+ },
+ {
+  "id": "michinoeki:mlit:07-778320ba",
+  "name": "ばんだい",
+  "lat": 37.5627852,
+  "lon": 139.986841,
+  "osm": "https://www.openstreetmap.org/way/443048738"
+ },
+ {
+  "id": "michinoeki:mlit:07-7a4b3404",
+  "name": "尾瀬街道みしま宿",
+  "lat": 37.4774158,
+  "lon": 139.6700153,
+  "osm": "https://www.openstreetmap.org/way/1447493450"
+ },
+ {
+  "id": "michinoeki:mlit:07-82390b20",
+  "name": "いいたて村の道の駅までい館",
+  "lat": 37.6975409,
+  "lon": 140.7358105,
+  "osm": "https://www.openstreetmap.org/way/609341911"
+ },
+ {
+  "id": "michinoeki:mlit:07-89f98d64",
+  "name": "ふるどの",
+  "lat": 37.0931133,
+  "lon": 140.5295255,
+  "osm": "https://www.openstreetmap.org/relation/11508770"
+ },
+ {
+  "id": "michinoeki:mlit:07-95d8a9f1",
+  "name": "番屋",
+  "lat": 37.0689136,
+  "lon": 139.6156578,
+  "osm": "https://www.openstreetmap.org/way/505033003"
+ },
+ {
+  "id": "michinoeki:mlit:07-9bf4a10e",
+  "name": "ふくしま",
+  "lat": 37.8045129,
+  "lon": 140.4111168,
+  "osm": "https://www.openstreetmap.org/way/1037493552"
+ },
+ {
+  "id": "michinoeki:mlit:07-9f0b2c51",
+  "name": "羽鳥湖高原",
+  "lat": 37.2398352,
+  "lon": 140.0635333,
+  "osm": "https://www.openstreetmap.org/way/438659403"
+ },
+ {
+  "id": "michinoeki:mlit:07-a0b7c976",
+  "name": "会津柳津",
+  "lat": 37.5280446,
+  "lon": 139.722199,
+  "osm": "https://www.openstreetmap.org/node/1939156705"
+ },
+ {
+  "id": "michinoeki:mlit:07-a6380f1d",
+  "name": "ふくしま東和",
+  "lat": 37.5698613,
+  "lon": 140.577474,
+  "osm": "https://www.openstreetmap.org/way/835454465"
+ },
+ {
+  "id": "michinoeki:mlit:07-a9ffc64a",
+  "name": "そうま",
+  "lat": 37.7607823,
+  "lon": 140.9478228,
+  "osm": "https://www.openstreetmap.org/way/517582555"
+ },
+ {
+  "id": "michinoeki:mlit:07-b4177cec",
+  "name": "あいづ 湯川・会津坂下",
+  "lat": 37.5573786,
+  "lon": 139.8624317,
+  "osm": "https://www.openstreetmap.org/way/311152706"
+ },
+ {
+  "id": "michinoeki:mlit:07-cc2a6bf2",
+  "name": "ひらた",
+  "lat": 37.2502455,
+  "lon": 140.5603655,
+  "osm": "https://www.openstreetmap.org/way/440591034"
+ },
+ {
+  "id": "michinoeki:mlit:07-cf23c0b7",
+  "name": "猪苗代",
+  "lat": 37.5376047,
+  "lon": 140.1075895,
+  "osm": "https://www.openstreetmap.org/way/437546984"
+ },
+ {
+  "id": "michinoeki:mlit:07-e214f650",
+  "name": "裏磐梯",
+  "lat": 37.6648843,
+  "lon": 140.0435532,
+  "osm": "https://www.openstreetmap.org/way/440603170"
+ },
+ {
+  "id": "michinoeki:mlit:07-e4f717fa",
+  "name": "奥会津かねやま",
+  "lat": 37.471859,
+  "lon": 139.5295911,
+  "osm": "https://www.openstreetmap.org/way/1484291503"
+ },
+ {
+  "id": "michinoeki:mlit:07-e8bc75ec",
+  "name": "しもごう",
+  "lat": 37.2035921,
+  "lon": 139.9163137,
+  "osm": "https://www.openstreetmap.org/way/434698416"
+ },
+ {
+  "id": "michinoeki:mlit:07-e929721e",
+  "name": "きらら２８９",
+  "lat": 37.2217316,
+  "lon": 139.5427186,
+  "osm": "https://www.openstreetmap.org/way/550632492"
+ },
+ {
+  "id": "michinoeki:mlit:07-ea140408",
+  "name": "いわき・ら・ら・ミュウ",
+  "lat": 36.9446126,
+  "lon": 140.9057335,
+  "osm": "https://www.openstreetmap.org/way/1462592883"
+ },
+ {
+  "id": "michinoeki:mlit:07-ec40070e",
+  "name": "伊達の郷りょうぜん",
+  "lat": 37.7670594,
+  "lon": 140.5881357,
+  "osm": "https://www.openstreetmap.org/way/701565032"
+ },
+ {
+  "id": "michinoeki:mlit:07-ed02cf28",
+  "name": "よつくら港",
+  "lat": 37.107307,
+  "lon": 140.9938675,
+  "osm": "https://www.openstreetmap.org/way/387128528"
+ },
+ {
+  "id": "michinoeki:mlit:07-f043dc81",
+  "name": "はなわ",
+  "lat": 36.949997,
+  "lon": 140.4148043,
+  "osm": "https://www.openstreetmap.org/way/438367100"
+ },
+ {
+  "id": "michinoeki:mlit:07-f766c16a",
+  "name": "南相馬",
+  "lat": 37.6355852,
+  "lon": 140.983504,
+  "osm": "https://www.openstreetmap.org/way/106475700"
+ },
+ {
+  "id": "michinoeki:mlit:07-f9eb5daa",
+  "name": "川俣",
+  "lat": 37.6678482,
+  "lon": 140.5764615,
+  "osm": "https://www.openstreetmap.org/node/1939126263"
+ },
+ {
+  "id": "michinoeki:mlit:08-006d5795",
+  "name": "常総",
+  "lat": 36.0831267,
+  "lon": 139.9853267,
+  "osm": "https://www.openstreetmap.org/way/1110641945"
+ },
+ {
+  "id": "michinoeki:mlit:08-074bc909",
+  "name": "たまつくり",
+  "lat": 36.0958641,
+  "lon": 140.4030307,
+  "osm": "https://www.openstreetmap.org/way/441636884"
+ },
+ {
+  "id": "michinoeki:mlit:08-0d88b37d",
+  "name": "みわ",
+  "lat": 36.6556731,
+  "lon": 140.2796899,
+  "osm": "https://www.openstreetmap.org/way/439021832"
+ },
+ {
+  "id": "michinoeki:mlit:08-30f2c011",
+  "name": "かさま",
+  "lat": 36.3562196,
+  "lon": 140.2742945,
+  "osm": "https://www.openstreetmap.org/way/1095056547"
+ },
+ {
+  "id": "michinoeki:mlit:08-3ad9fc1e",
+  "name": "ごか",
+  "lat": 36.0952856,
+  "lon": 139.7577117,
+  "osm": "https://www.openstreetmap.org/way/335171550"
+ },
+ {
+  "id": "michinoeki:mlit:08-62cc7fb2",
+  "name": "さかい",
+  "lat": 36.102366,
+  "lon": 139.7950432,
+  "osm": "https://www.openstreetmap.org/relation/10163558"
+ },
+ {
+  "id": "michinoeki:mlit:08-7b119ba1",
+  "name": "ひたちおおた",
+  "lat": 36.5104356,
+  "lon": 140.5255039,
+  "osm": "https://www.openstreetmap.org/way/434693062"
+ },
+ {
+  "id": "michinoeki:mlit:08-7c7bd46a",
+  "name": "さとみ",
+  "lat": 36.7060519,
+  "lon": 140.5094699,
+  "osm": "https://www.openstreetmap.org/way/323042597"
+ },
+ {
+  "id": "michinoeki:mlit:08-9c66ca5d",
+  "name": "日立おさかなセンター",
+  "lat": 36.492172,
+  "lon": 140.614874,
+  "osm": "https://www.openstreetmap.org/way/94166407"
+ },
+ {
+  "id": "michinoeki:mlit:08-bb201622",
+  "name": "まくらがの里 こが",
+  "lat": 36.1920899,
+  "lon": 139.7900646,
+  "osm": "https://www.openstreetmap.org/way/464500680"
+ },
+ {
+  "id": "michinoeki:mlit:08-bc6829ef",
+  "name": "しもつま",
+  "lat": 36.2165727,
+  "lon": 139.9868979,
+  "osm": "https://www.openstreetmap.org/way/387545690"
+ },
+ {
+  "id": "michinoeki:mlit:08-d3eda821",
+  "name": "常陸大宮",
+  "lat": 36.5967051,
+  "lon": 140.4098173,
+  "osm": "https://www.openstreetmap.org/way/434693546"
+ },
+ {
+  "id": "michinoeki:mlit:08-d534e0ac",
+  "name": "奥久慈だいご",
+  "lat": 36.7683512,
+  "lon": 140.3590406,
+  "osm": "https://www.openstreetmap.org/way/440487260"
+ },
+ {
+  "id": "michinoeki:mlit:08-e9035d3a",
+  "name": "かつら",
+  "lat": 36.5448227,
+  "lon": 140.3328027,
+  "osm": "https://www.openstreetmap.org/way/319201376"
+ },
+ {
+  "id": "michinoeki:mlit:08-ed4b17ad",
+  "name": "グランテラス筑西",
+  "lat": 36.3231828,
+  "lon": 139.9941558,
+  "osm": "https://www.openstreetmap.org/way/921411597"
+ },
+ {
+  "id": "michinoeki:mlit:08-f04eb4ab",
+  "name": "いたこ",
+  "lat": 35.9465457,
+  "lon": 140.5891681,
+  "osm": "https://www.openstreetmap.org/way/343200274"
+ },
+ {
+  "id": "michinoeki:mlit:09-07748586",
+  "name": "やいた",
+  "lat": 36.8054262,
+  "lon": 139.9213285,
+  "osm": "https://www.openstreetmap.org/way/335158699"
+ },
+ {
+  "id": "michinoeki:mlit:09-0a61dfb9",
+  "name": "明治の森・黒磯",
+  "lat": 37.0003764,
+  "lon": 139.9856573,
+  "osm": "https://www.openstreetmap.org/way/415190302"
+ },
+ {
+  "id": "michinoeki:mlit:09-0ed1b643",
+  "name": "しもつけ",
+  "lat": 36.3966522,
+  "lon": 139.8832215,
+  "osm": "https://www.openstreetmap.org/way/212751599"
+ },
+ {
+  "id": "michinoeki:mlit:09-0f3a7f8e",
+  "name": "うつのみや ろまんちっく村",
+  "lat": 36.6326643,
+  "lon": 139.8330285,
+  "osm": "https://www.openstreetmap.org/way/377692945"
+ },
+ {
+  "id": "michinoeki:mlit:09-2aeca6b6",
+  "name": "たかねざわ 元気あっぷむら",
+  "lat": 36.6331131,
+  "lon": 140.0533274,
+  "osm": "https://www.openstreetmap.org/way/977458569"
+ },
+ {
+  "id": "michinoeki:mlit:09-37dfbb29",
+  "name": "湧水の郷しおや",
+  "lat": 36.7646692,
+  "lon": 139.7807695,
+  "osm": "https://www.openstreetmap.org/way/431373927"
+ },
+ {
+  "id": "michinoeki:mlit:09-3cfd049a",
+  "name": "サシバの里いちかい",
+  "lat": 36.5431174,
+  "lon": 140.0998956,
+  "osm": "https://www.openstreetmap.org/way/436662267"
+ },
+ {
+  "id": "michinoeki:mlit:09-463a0f60",
+  "name": "にのみや",
+  "lat": 36.3678896,
+  "lon": 139.9652605,
+  "osm": "https://www.openstreetmap.org/way/199340981"
+ },
+ {
+  "id": "michinoeki:mlit:09-4f5693c3",
+  "name": "思川",
+  "lat": 36.3082133,
+  "lon": 139.7605616,
+  "osm": "https://www.openstreetmap.org/way/437102833"
+ },
+ {
+  "id": "michinoeki:mlit:09-51480a17",
+  "name": "那須高原友愛の森",
+  "lat": 37.0411487,
+  "lon": 140.013585,
+  "osm": "https://www.openstreetmap.org/way/414890757"
+ },
+ {
+  "id": "michinoeki:mlit:09-5ae45c25",
+  "name": "ましこ",
+  "lat": 36.4312449,
+  "lon": 140.0723641,
+  "osm": "https://www.openstreetmap.org/way/450175955"
+ },
+ {
+  "id": "michinoeki:mlit:09-5cac0c3c",
+  "name": "みぶ",
+  "lat": 36.4551384,
+  "lon": 139.8070857,
+  "osm": "https://www.openstreetmap.org/way/286297621"
+ },
+ {
+  "id": "michinoeki:mlit:09-5dba20dc",
+  "name": "湯西川",
+  "lat": 36.9298832,
+  "lon": 139.6873531,
+  "osm": "https://www.openstreetmap.org/way/430132671"
+ },
+ {
+  "id": "michinoeki:mlit:09-6e19d84a",
+  "name": "はが",
+  "lat": 36.5525022,
+  "lon": 140.0578843,
+  "osm": "https://www.openstreetmap.org/way/180968846"
+ },
+ {
+  "id": "michinoeki:mlit:09-82f0e4ce",
+  "name": "もてぎ",
+  "lat": 36.5281132,
+  "lon": 140.1737149,
+  "osm": "https://www.openstreetmap.org/way/432525942"
+ },
+ {
+  "id": "michinoeki:mlit:09-84e0f15e",
+  "name": "那須与一の郷",
+  "lat": 36.8625916,
+  "lon": 140.0870825,
+  "osm": "https://www.openstreetmap.org/way/412892905"
+ },
+ {
+  "id": "michinoeki:mlit:09-88681e2a",
+  "name": "那須野が原博物館",
+  "lat": 36.8993314,
+  "lon": 139.9694298,
+  "osm": "https://www.openstreetmap.org/way/434696402"
+ },
+ {
+  "id": "michinoeki:mlit:09-8fb010ff",
+  "name": "きつれがわ",
+  "lat": 36.7156173,
+  "lon": 140.0323547,
+  "osm": "https://www.openstreetmap.org/way/139812473"
+ },
+ {
+  "id": "michinoeki:mlit:09-952c5b85",
+  "name": "にしかた",
+  "lat": 36.4664752,
+  "lon": 139.7427361,
+  "osm": "https://www.openstreetmap.org/way/380022572"
+ },
+ {
+  "id": "michinoeki:mlit:09-979dd06c",
+  "name": "日光",
+  "lat": 36.7247918,
+  "lon": 139.6884065,
+  "osm": "https://www.openstreetmap.org/way/432719470"
+ },
+ {
+  "id": "michinoeki:mlit:09-9bb6704b",
+  "name": "みかも",
+  "lat": 36.2968296,
+  "lon": 139.6252903,
+  "osm": "https://www.openstreetmap.org/way/438491773"
+ },
+ {
+  "id": "michinoeki:mlit:09-a2a60d40",
+  "name": "どまんなか たぬま",
+  "lat": 36.343763,
+  "lon": 139.5723015,
+  "osm": "https://www.openstreetmap.org/way/397723820"
+ },
+ {
+  "id": "michinoeki:mlit:09-c508d35d",
+  "name": "ばとう",
+  "lat": 36.7476672,
+  "lon": 140.1500461,
+  "osm": "https://www.openstreetmap.org/way/374667842"
+ },
+ {
+  "id": "michinoeki:mlit:09-cef87ee0",
+  "name": "湯の香しおばら",
+  "lat": 36.9552504,
+  "lon": 139.8997253,
+  "osm": "https://www.openstreetmap.org/way/380023732"
+ },
+ {
+  "id": "michinoeki:mlit:09-df86b820",
+  "name": "東山道伊王野",
+  "lat": 36.9543186,
+  "lon": 140.1572028,
+  "osm": "https://www.openstreetmap.org/way/345410748"
+ },
+ {
+  "id": "michinoeki:mlit:10-0dcc95f7",
+  "name": "川場田園プラザ",
+  "lat": 36.6869468,
+  "lon": 139.1067736,
+  "osm": "https://www.openstreetmap.org/way/248678745"
+ },
+ {
+  "id": "michinoeki:mlit:10-0edd97e5",
+  "name": "上野",
+  "lat": 36.0799763,
+  "lon": 138.7839899,
+  "osm": "https://www.openstreetmap.org/way/439335642"
+ },
+ {
+  "id": "michinoeki:mlit:10-121fe366",
+  "name": "八ッ場ふるさと館",
+  "lat": 36.5480398,
+  "lon": 138.6846943,
+  "osm": "https://www.openstreetmap.org/way/620591284"
+ },
+ {
+  "id": "michinoeki:mlit:10-16478a67",
+  "name": "オアシスなんもく",
+  "lat": 36.1781657,
+  "lon": 138.7417924,
+  "osm": "https://www.openstreetmap.org/way/167828500"
+ },
+ {
+  "id": "michinoeki:mlit:10-16898e5b",
+  "name": "玉村宿",
+  "lat": 36.3082128,
+  "lon": 139.094491,
+  "osm": "https://www.openstreetmap.org/way/439879243"
+ },
+ {
+  "id": "michinoeki:mlit:10-1e8fee3b",
+  "name": "みょうぎ",
+  "lat": 36.2994547,
+  "lon": 138.7656538,
+  "osm": "https://www.openstreetmap.org/way/436800530"
+ },
+ {
+  "id": "michinoeki:mlit:10-29d87669",
+  "name": "くらぶち小栗の里",
+  "lat": 36.4244375,
+  "lon": 138.793093,
+  "osm": "https://www.openstreetmap.org/way/306241849"
+ },
+ {
+  "id": "michinoeki:mlit:10-3e3d5e20",
+  "name": "みなかみ水紀行館",
+  "lat": 36.7648332,
+  "lon": 138.9683125,
+  "osm": "https://www.openstreetmap.org/way/439927954"
+ },
+ {
+  "id": "michinoeki:mlit:10-41ba306e",
+  "name": "六合",
+  "lat": 36.6076446,
+  "lon": 138.638851,
+  "osm": "https://www.openstreetmap.org/way/942006841"
+ },
+ {
+  "id": "michinoeki:mlit:10-43aa3dcf",
+  "name": "ふじみ",
+  "lat": 36.4691251,
+  "lon": 139.0943479,
+  "osm": "https://www.openstreetmap.org/way/432830455"
+ },
+ {
+  "id": "michinoeki:mlit:10-45c87675",
+  "name": "おおた",
+  "lat": 36.2642587,
+  "lon": 139.2961302,
+  "osm": "https://www.openstreetmap.org/way/439329477"
+ },
+ {
+  "id": "michinoeki:mlit:10-46217932",
+  "name": "草津運動茶屋公園",
+  "lat": 36.6147932,
+  "lon": 138.5901789,
+  "osm": "https://www.openstreetmap.org/node/8866262926"
+ },
+ {
+  "id": "michinoeki:mlit:10-491ad88d",
+  "name": "よしおか温泉",
+  "lat": 36.4411405,
+  "lon": 139.034405,
+  "osm": "https://www.openstreetmap.org/way/674915236"
+ },
+ {
+  "id": "michinoeki:mlit:10-60555dad",
+  "name": "中山盆地",
+  "lat": 36.6226719,
+  "lon": 138.9550957,
+  "osm": "https://www.openstreetmap.org/way/432833211"
+ },
+ {
+  "id": "michinoeki:mlit:10-6237c15f",
+  "name": "くろほね・やまびこ",
+  "lat": 36.491305,
+  "lon": 139.2717088,
+  "osm": "https://www.openstreetmap.org/way/436926506"
+ },
+ {
+  "id": "michinoeki:mlit:10-647af29c",
+  "name": "尾瀬かたしな",
+  "lat": 36.7724106,
+  "lon": 139.2259835,
+  "osm": "https://www.openstreetmap.org/way/681352249"
+ },
+ {
+  "id": "michinoeki:mlit:10-6b299c79",
+  "name": "しもにた",
+  "lat": 36.2240696,
+  "lon": 138.8023226,
+  "osm": "https://www.openstreetmap.org/way/436801461"
+ },
+ {
+  "id": "michinoeki:mlit:10-70649d66",
+  "name": "赤城の恵",
+  "lat": 36.4235423,
+  "lon": 139.1286752,
+  "osm": "https://www.openstreetmap.org/way/432830163"
+ },
+ {
+  "id": "michinoeki:mlit:10-77f34cff",
+  "name": "あぐりーむ昭和",
+  "lat": 36.6126427,
+  "lon": 139.069119,
+  "osm": "https://www.openstreetmap.org/way/492265067"
+ },
+ {
+  "id": "michinoeki:mlit:10-98b2b355",
+  "name": "まえばし赤城",
+  "lat": 36.4396625,
+  "lon": 139.0532356,
+  "osm": "https://www.openstreetmap.org/way/1160810325"
+ },
+ {
+  "id": "michinoeki:mlit:10-9f7ef46c",
+  "name": "白沢",
+  "lat": 36.6618918,
+  "lon": 139.1204563,
+  "osm": "https://www.openstreetmap.org/way/436795910"
+ },
+ {
+  "id": "michinoeki:mlit:10-a53b0db8",
+  "name": "万葉の里",
+  "lat": 36.1095087,
+  "lon": 138.8980598,
+  "osm": "https://www.openstreetmap.org/way/439765660"
+ },
+ {
+  "id": "michinoeki:mlit:10-c3ca8bcc",
+  "name": "ぐりーんふらわー牧場・大胡",
+  "lat": 36.4578753,
+  "lon": 139.1346017,
+  "osm": "https://www.openstreetmap.org/way/603349119"
+ },
+ {
+  "id": "michinoeki:mlit:10-dc04ba2c",
+  "name": "たくみの里",
+  "lat": 36.6961256,
+  "lon": 138.9083409,
+  "osm": "https://www.openstreetmap.org/way/432835677"
+ },
+ {
+  "id": "michinoeki:mlit:10-de942857",
+  "name": "ららん藤岡",
+  "lat": 36.2728848,
+  "lon": 139.0710302,
+  "osm": "https://www.openstreetmap.org/way/439876493"
+ },
+ {
+  "id": "michinoeki:mlit:10-e55ae8e1",
+  "name": "霊山たけやま",
+  "lat": 36.6091568,
+  "lon": 138.8303532,
+  "osm": "https://www.openstreetmap.org/node/2279179699"
+ },
+ {
+  "id": "michinoeki:mlit:10-e7098fe3",
+  "name": "月夜野矢瀬親水公園",
+  "lat": 36.6976223,
+  "lon": 138.9811799,
+  "osm": "https://www.openstreetmap.org/way/432837865"
+ },
+ {
+  "id": "michinoeki:mlit:10-ebcc4cc2",
+  "name": "富弘美術館",
+  "lat": 36.5523968,
+  "lon": 139.3725206,
+  "osm": "https://www.openstreetmap.org/way/438495685"
+ },
+ {
+  "id": "michinoeki:mlit:10-eceb257c",
+  "name": "甘楽",
+  "lat": 36.2338287,
+  "lon": 138.9169653,
+  "osm": "https://www.openstreetmap.org/way/439871787"
+ },
+ {
+  "id": "michinoeki:mlit:10-f527e14a",
+  "name": "あがつま峡",
+  "lat": 36.5699766,
+  "lon": 138.735884,
+  "osm": "https://www.openstreetmap.org/way/525401321"
+ },
+ {
+  "id": "michinoeki:mlit:10-f6305b24",
+  "name": "こもち",
+  "lat": 36.5147702,
+  "lon": 139.016523,
+  "osm": "https://www.openstreetmap.org/way/443011417"
+ },
+ {
+  "id": "michinoeki:mlit:10-f7c85df4",
+  "name": "上州おにし",
+  "lat": 36.1430254,
+  "lon": 139.0406579,
+  "osm": "https://www.openstreetmap.org/way/184431750"
+ },
+ {
+  "id": "michinoeki:mlit:10-f80e3584",
+  "name": "おのこ",
+  "lat": 36.5480976,
+  "lon": 138.9527624,
+  "osm": "https://www.openstreetmap.org/relation/11977112"
+ },
+ {
+  "id": "michinoeki:mlit:11-07bd0653",
+  "name": "川口・あんぎょう",
+  "lat": 35.848219,
+  "lon": 139.7657818,
+  "osm": "https://www.openstreetmap.org/way/168583438"
+ },
+ {
+  "id": "michinoeki:mlit:11-1220745a",
+  "name": "ちちぶ",
+  "lat": 35.9975596,
+  "lon": 139.0890974,
+  "osm": "https://www.openstreetmap.org/way/168581868"
+ },
+ {
+  "id": "michinoeki:mlit:11-32778564",
+  "name": "あらかわ",
+  "lat": 35.9542206,
+  "lon": 139.0127773,
+  "osm": "https://www.openstreetmap.org/way/168581143"
+ },
+ {
+  "id": "michinoeki:mlit:11-4262b72e",
+  "name": "おがわまち",
+  "lat": 36.0522419,
+  "lon": 139.2809122,
+  "osm": "https://www.openstreetmap.org/node/9081725545"
+ },
+ {
+  "id": "michinoeki:mlit:11-43bd6b0d",
+  "name": "童謡のふる里おおとね",
+  "lat": 36.1704379,
+  "lon": 139.644611,
+  "osm": "https://www.openstreetmap.org/way/438555102"
+ },
+ {
+  "id": "michinoeki:mlit:11-5c077d6c",
+  "name": "おかべ",
+  "lat": 36.2184172,
+  "lon": 139.2418027,
+  "osm": "https://www.openstreetmap.org/way/439459634"
+ },
+ {
+  "id": "michinoeki:mlit:11-6b2cb47c",
+  "name": "はなぞの",
+  "lat": 36.121674,
+  "lon": 139.226185,
+  "osm": "https://www.openstreetmap.org/way/440746540"
+ },
+ {
+  "id": "michinoeki:mlit:11-6e6b470d",
+  "name": "はにゅう",
+  "lat": 36.1884439,
+  "lon": 139.5103193,
+  "osm": "https://www.openstreetmap.org/way/63000120"
+ },
+ {
+  "id": "michinoeki:mlit:11-70147476",
+  "name": "大滝温泉",
+  "lat": 35.9500316,
+  "lon": 138.9382345,
+  "osm": "https://www.openstreetmap.org/way/711617613"
+ },
+ {
+  "id": "michinoeki:mlit:11-73dc2dd8",
+  "name": "庄和",
+  "lat": 35.9971201,
+  "lon": 139.7946255,
+  "osm": "https://www.openstreetmap.org/way/798808172"
+ },
+ {
+  "id": "michinoeki:mlit:11-8870ce13",
+  "name": "かわもと",
+  "lat": 36.1514054,
+  "lon": 139.2886554,
+  "osm": "https://www.openstreetmap.org/way/441119895"
+ },
+ {
+  "id": "michinoeki:mlit:11-93fe1f77",
+  "name": "龍勢会館",
+  "lat": 36.048583,
+  "lon": 139.0399862,
+  "osm": "https://www.openstreetmap.org/way/420809022"
+ },
+ {
+  "id": "michinoeki:mlit:11-9835cbd3",
+  "name": "果樹公園あしがくぼ",
+  "lat": 35.9771393,
+  "lon": 139.1358861,
+  "osm": "https://www.openstreetmap.org/way/168581144"
+ },
+ {
+  "id": "michinoeki:mlit:11-b2c5035a",
+  "name": "べに花の郷おけがわ",
+  "lat": 35.9930315,
+  "lon": 139.5272018,
+  "osm": "https://www.openstreetmap.org/way/1441696972"
+ },
+ {
+  "id": "michinoeki:mlit:11-b3bb5ea2",
+  "name": "めぬま",
+  "lat": 36.2148923,
+  "lon": 139.3695647,
+  "osm": "https://www.openstreetmap.org/way/439106333"
+ },
+ {
+  "id": "michinoeki:mlit:11-b595358b",
+  "name": "みなの",
+  "lat": 36.077083,
+  "lon": 139.1094,
+  "osm": "https://www.openstreetmap.org/node/5596535127"
+ },
+ {
+  "id": "michinoeki:mlit:11-bb8a49a4",
+  "name": "両神温泉薬師の湯",
+  "lat": 36.005045,
+  "lon": 138.9712324,
+  "osm": "https://www.openstreetmap.org/way/603990937"
+ },
+ {
+  "id": "michinoeki:mlit:11-e49868b4",
+  "name": "いちごの里 よしみ",
+  "lat": 36.03667,
+  "lon": 139.4582107,
+  "osm": "https://www.openstreetmap.org/way/441406808"
+ },
+ {
+  "id": "michinoeki:mlit:11-ec120209",
+  "name": "かぞわたらせ",
+  "lat": 36.2113241,
+  "lon": 139.6622357,
+  "osm": "https://www.openstreetmap.org/way/438559017"
+ },
+ {
+  "id": "michinoeki:mlit:11-f217d77f",
+  "name": "和紙の里ひがしちちぶ",
+  "lat": 36.0521472,
+  "lon": 139.203613,
+  "osm": "https://www.openstreetmap.org/way/699057883"
+ },
+ {
+  "id": "michinoeki:mlit:11-f395c883",
+  "name": "アグリパークゆめすぎと",
+  "lat": 36.0244435,
+  "lon": 139.7672215,
+  "osm": "https://www.openstreetmap.org/way/438553792"
+ },
+ {
+  "id": "michinoeki:mlit:12-00a8d6cc",
+  "name": "グリーンファーム館山",
+  "lat": 35.000687,
+  "lon": 139.9066987,
+  "osm": "https://www.openstreetmap.org/way/1441530765"
+ },
+ {
+  "id": "michinoeki:mlit:12-06e6bded",
+  "name": "水の郷さわら",
+  "lat": 35.8962814,
+  "lon": 140.5068407,
+  "osm": "https://www.openstreetmap.org/way/62111068"
+ },
+ {
+  "id": "michinoeki:mlit:12-14a970f2",
+  "name": "季楽里あさひ",
+  "lat": 35.717949,
+  "lon": 140.6753901,
+  "osm": "https://www.openstreetmap.org/way/420457885"
+ },
+ {
+  "id": "michinoeki:mlit:12-1d4f2638",
+  "name": "発酵の里こうざき",
+  "lat": 35.9002943,
+  "lon": 140.3800794,
+  "osm": "https://www.openstreetmap.org/way/490923897"
+ },
+ {
+  "id": "michinoeki:mlit:12-26f0a0e1",
+  "name": "みのりの郷東金",
+  "lat": 35.5774553,
+  "lon": 140.383353,
+  "osm": "https://www.openstreetmap.org/way/383620646"
+ },
+ {
+  "id": "michinoeki:mlit:12-2d29080c",
+  "name": "いちかわ",
+  "lat": 35.7492921,
+  "lon": 139.9197077,
+  "osm": "https://www.openstreetmap.org/way/593133120"
+ },
+ {
+  "id": "michinoeki:mlit:12-411c4390",
+  "name": "風和里しばやま",
+  "lat": 35.6950358,
+  "lon": 140.4103417,
+  "osm": "https://www.openstreetmap.org/way/321265245"
+ },
+ {
+  "id": "michinoeki:mlit:12-443d4c0a",
+  "name": "白浜野島崎",
+  "lat": 34.9061768,
+  "lon": 139.8773676,
+  "osm": "https://www.openstreetmap.org/node/9874736584"
+ },
+ {
+  "id": "michinoeki:mlit:12-468b0856",
+  "name": "きょなん",
+  "lat": 35.1284757,
+  "lon": 139.8364964,
+  "osm": "https://www.openstreetmap.org/way/457180973"
+ },
+ {
+  "id": "michinoeki:mlit:12-50468d60",
+  "name": "むつざわスマートウェルネスタウン・道の駅・つどいの郷",
+  "lat": 35.353521,
+  "lon": 140.3030854,
+  "osm": "https://www.openstreetmap.org/way/1136940290"
+ },
+ {
+  "id": "michinoeki:mlit:12-5bd72967",
+  "name": "鴨川オーシャンパーク",
+  "lat": 35.0641546,
+  "lon": 140.0770392,
+  "osm": "https://www.openstreetmap.org/way/170351725"
+ },
+ {
+  "id": "michinoeki:mlit:12-684f748f",
+  "name": "木更津 うまくたの里",
+  "lat": 35.3600594,
+  "lon": 140.0524565,
+  "osm": "https://www.openstreetmap.org/way/609765104"
+ },
+ {
+  "id": "michinoeki:mlit:12-6e08f057",
+  "name": "保田小学校",
+  "lat": 35.14308,
+  "lon": 139.8438279,
+  "osm": "https://www.openstreetmap.org/way/387457773"
+ },
+ {
+  "id": "michinoeki:mlit:12-70779f7a",
+  "name": "とみうら",
+  "lat": 35.0376647,
+  "lon": 139.8376598,
+  "osm": "https://www.openstreetmap.org/way/234949774"
+ },
+ {
+  "id": "michinoeki:mlit:12-7bbd0376",
+  "name": "あずの里いちはら",
+  "lat": 35.4639364,
+  "lon": 140.1092308,
+  "osm": "https://www.openstreetmap.org/way/320638813"
+ },
+ {
+  "id": "michinoeki:mlit:12-82506bb7",
+  "name": "オライはすぬま",
+  "lat": 35.60158,
+  "lon": 140.5013664,
+  "osm": "https://www.openstreetmap.org/relation/8035233"
+ },
+ {
+  "id": "michinoeki:mlit:12-833f4843",
+  "name": "ローズマリー公園",
+  "lat": 35.0086312,
+  "lon": 139.9753824,
+  "osm": "https://www.openstreetmap.org/way/320607950"
+ },
+ {
+  "id": "michinoeki:mlit:12-892fd004",
+  "name": "和田浦 WA・O！",
+  "lat": 35.0426727,
+  "lon": 140.0208707,
+  "osm": "https://www.openstreetmap.org/way/321265244"
+ },
+ {
+  "id": "michinoeki:mlit:12-8ef027eb",
+  "name": "おおつの里",
+  "lat": 35.0577021,
+  "lon": 139.8610985,
+  "osm": "https://www.openstreetmap.org/way/234949773"
+ },
+ {
+  "id": "michinoeki:mlit:12-943b1016",
+  "name": "ながら",
+  "lat": 35.4570881,
+  "lon": 140.2067467,
+  "osm": "https://www.openstreetmap.org/way/321265243"
+ },
+ {
+  "id": "michinoeki:mlit:12-9711aa59",
+  "name": "多古",
+  "lat": 35.7321455,
+  "lon": 140.4749923,
+  "osm": "https://www.openstreetmap.org/way/457740792"
+ },
+ {
+  "id": "michinoeki:mlit:12-a1a3826f",
+  "name": "ちくら・潮風王国",
+  "lat": 34.9295253,
+  "lon": 139.9515058,
+  "osm": "https://www.openstreetmap.org/way/320638815"
+ },
+ {
+  "id": "michinoeki:mlit:12-a57cc12f",
+  "name": "やちよ",
+  "lat": 35.7585021,
+  "lon": 140.1069892,
+  "osm": "https://www.openstreetmap.org/way/320607949"
+ },
+ {
+  "id": "michinoeki:mlit:12-a98d63db",
+  "name": "たけゆらの里おおたき",
+  "lat": 35.2548324,
+  "lon": 140.2583872,
+  "osm": "https://www.openstreetmap.org/way/320638814"
+ },
+ {
+  "id": "michinoeki:mlit:12-b7da34d2",
+  "name": "ふれあいパーク・きみつ",
+  "lat": 35.1978441,
+  "lon": 140.0694227,
+  "osm": "https://www.openstreetmap.org/way/320607948"
+ },
+ {
+  "id": "michinoeki:mlit:12-bcb3ba19",
+  "name": "くりもと",
+  "lat": 35.8061616,
+  "lon": 140.4705331,
+  "osm": "https://www.openstreetmap.org/way/420472823"
+ },
+ {
+  "id": "michinoeki:mlit:12-e32c1be5",
+  "name": "しょうなん",
+  "lat": 35.8574722,
+  "lon": 140.0223834,
+  "osm": "https://www.openstreetmap.org/way/1254514973"
+ },
+ {
+  "id": "michinoeki:mlit:12-e89a9253",
+  "name": "富楽里とみやま",
+  "lat": 35.1005805,
+  "lon": 139.8558332,
+  "osm": "https://www.openstreetmap.org/way/234267935"
+ },
+ {
+  "id": "michinoeki:mlit:12-fe2b594e",
+  "name": "三芳村",
+  "lat": 35.0339454,
+  "lon": 139.8948072,
+  "osm": "https://www.openstreetmap.org/way/320607952"
+ },
+ {
+  "id": "michinoeki:mlit:13-cb297f67",
+  "name": "八王子滝山",
+  "lat": 35.6864791,
+  "lon": 139.3416015,
+  "osm": "https://www.openstreetmap.org/way/203110498"
+ },
+ {
+  "id": "michinoeki:mlit:14-43c6ff61",
+  "name": "山北",
+  "lat": 35.379505,
+  "lon": 139.0312618,
+  "osm": "https://www.openstreetmap.org/way/541554911"
+ },
+ {
+  "id": "michinoeki:mlit:14-444711d1",
+  "name": "清川",
+  "lat": 35.482743,
+  "lon": 139.2768897,
+  "osm": "https://www.openstreetmap.org/way/437012637"
+ },
+ {
+  "id": "michinoeki:mlit:14-6ad8b887",
+  "name": "箱根峠",
+  "lat": 35.1866163,
+  "lon": 139.0156485,
+  "osm": "https://www.openstreetmap.org/way/168586244"
+ },
+ {
+  "id": "michinoeki:mlit:14-83d2d7a5",
+  "name": "足柄・金太郎のふるさと",
+  "lat": 35.3258079,
+  "lon": 139.1186163,
+  "osm": "https://www.openstreetmap.org/way/956256594"
+ },
+ {
+  "id": "michinoeki:mlit:14-d2324b71",
+  "name": "湘南ちがさき",
+  "lat": 35.3202737,
+  "lon": 139.3783327,
+  "osm": "https://www.openstreetmap.org/way/1394925794"
+ },
+ {
+  "id": "michinoeki:mlit:15-01589625",
+  "name": "胎内",
+  "lat": 38.0632974,
+  "lon": 139.4529469,
+  "osm": "https://www.openstreetmap.org/node/1921722984"
+ },
+ {
+  "id": "michinoeki:mlit:15-01bc3833",
+  "name": "みつまた",
+  "lat": 36.9001346,
+  "lon": 138.7772897,
+  "osm": "https://www.openstreetmap.org/way/596962902"
+ },
+ {
+  "id": "michinoeki:mlit:15-0224c886",
+  "name": "たがみ",
+  "lat": 37.6985397,
+  "lon": 139.0587804,
+  "osm": "https://www.openstreetmap.org/node/11882453211"
+ },
+ {
+  "id": "michinoeki:mlit:15-02a7e00b",
+  "name": "阿賀の里",
+  "lat": 37.7377581,
+  "lon": 139.3062983,
+  "osm": "https://www.openstreetmap.org/node/4386441700"
+ },
+ {
+  "id": "michinoeki:mlit:15-137818d2",
+  "name": "うみてらす名立",
+  "lat": 37.1630512,
+  "lon": 138.0863412,
+  "osm": "https://www.openstreetmap.org/way/256294180"
+ },
+ {
+  "id": "michinoeki:mlit:15-1971044c",
+  "name": "まつだいふるさと会館",
+  "lat": 37.1325951,
+  "lon": 138.6141532,
+  "osm": "https://www.openstreetmap.org/way/608660384"
+ },
+ {
+  "id": "michinoeki:mlit:15-1d6702ee",
+  "name": "みかわ",
+  "lat": 37.7176929,
+  "lon": 139.3602697,
+  "osm": "https://www.openstreetmap.org/node/4386448566"
+ },
+ {
+  "id": "michinoeki:mlit:15-22882d48",
+  "name": "ながおか花火館",
+  "lat": 37.4556107,
+  "lon": 138.8053,
+  "osm": "https://www.openstreetmap.org/way/908800370"
+ },
+ {
+  "id": "michinoeki:mlit:15-26ba25cf",
+  "name": "越後市振の関",
+  "lat": 36.9799601,
+  "lon": 137.6438055,
+  "osm": "https://www.openstreetmap.org/way/545294320"
+ },
+ {
+  "id": "michinoeki:mlit:15-39865d09",
+  "name": "花夢里にいつ",
+  "lat": 37.7927363,
+  "lon": 139.0786431,
+  "osm": "https://www.openstreetmap.org/node/3007148289"
+ },
+ {
+  "id": "michinoeki:mlit:15-3d08220a",
+  "name": "あらい",
+  "lat": 37.026944,
+  "lon": 138.2275095,
+  "osm": "https://www.openstreetmap.org/relation/18369124"
+ },
+ {
+  "id": "michinoeki:mlit:15-4ddea28e",
+  "name": "豊栄",
+  "lat": 37.9572291,
+  "lon": 139.2220995,
+  "osm": "https://www.openstreetmap.org/way/248069219"
+ },
+ {
+  "id": "michinoeki:mlit:15-4eee02d7",
+  "name": "朝日",
+  "lat": 38.282736,
+  "lon": 139.5229551,
+  "osm": "https://www.openstreetmap.org/way/434382341"
+ },
+ {
+  "id": "michinoeki:mlit:15-54636eed",
+  "name": "Ｒ２９０とちお",
+  "lat": 37.4596447,
+  "lon": 139.007262,
+  "osm": "https://www.openstreetmap.org/way/362076902"
+ },
+ {
+  "id": "michinoeki:mlit:15-556d86f0",
+  "name": "よしかわ杜氏の郷",
+  "lat": 37.2419874,
+  "lon": 138.3765952,
+  "osm": "https://www.openstreetmap.org/way/433503140"
+ },
+ {
+  "id": "michinoeki:mlit:15-58207ace",
+  "name": "神林",
+  "lat": 38.1724859,
+  "lon": 139.4612197,
+  "osm": "https://www.openstreetmap.org/way/438370057"
+ },
+ {
+  "id": "michinoeki:mlit:15-73174e38",
+  "name": "燕三条地場産センター",
+  "lat": 37.6495508,
+  "lon": 138.9337479,
+  "osm": "https://www.openstreetmap.org/node/4690223539"
+ },
+ {
+  "id": "michinoeki:mlit:15-7870d1f4",
+  "name": "関川",
+  "lat": 38.0919365,
+  "lon": 139.5663014,
+  "osm": "https://www.openstreetmap.org/way/440569059"
+ },
+ {
+  "id": "michinoeki:mlit:15-7cd715c1",
+  "name": "笹川流れ",
+  "lat": 38.3746455,
+  "lon": 139.4581683,
+  "osm": "https://www.openstreetmap.org/way/438371451"
+ },
+ {
+  "id": "michinoeki:mlit:15-82acb5ed",
+  "name": "加治川",
+  "lat": 38.0024116,
+  "lon": 139.3719564,
+  "osm": "https://www.openstreetmap.org/way/656398741"
+ },
+ {
+  "id": "michinoeki:mlit:15-8716cfe2",
+  "name": "いりひろせ",
+  "lat": 37.3559049,
+  "lon": 139.0572665,
+  "osm": "https://www.openstreetmap.org/node/3651315079"
+ },
+ {
+  "id": "michinoeki:mlit:15-8b503e3f",
+  "name": "庭園の郷 保内",
+  "lat": 37.6467922,
+  "lon": 139.0266537,
+  "osm": "https://www.openstreetmap.org/way/608597692"
+ },
+ {
+  "id": "michinoeki:mlit:15-8fb1382f",
+  "name": "南魚沼",
+  "lat": 37.003485,
+  "lon": 138.8187112,
+  "osm": "https://www.openstreetmap.org/way/679182115"
+ },
+ {
+  "id": "michinoeki:mlit:15-9c8f0551",
+  "name": "良寛の里 わしま",
+  "lat": 37.5822555,
+  "lon": 138.7595656,
+  "osm": "https://www.openstreetmap.org/node/5432919321"
+ },
+ {
+  "id": "michinoeki:mlit:15-9f6ae309",
+  "name": "ゆのたに",
+  "lat": 37.2242576,
+  "lon": 138.9825929,
+  "osm": "https://www.openstreetmap.org/node/766774499"
+ },
+ {
+  "id": "michinoeki:mlit:15-ae1a4e89",
+  "name": "瀬替えの郷せんだ",
+  "lat": 37.1992265,
+  "lon": 138.6860445,
+  "osm": "https://www.openstreetmap.org/way/608672148"
+ },
+ {
+  "id": "michinoeki:mlit:15-b1542fa7",
+  "name": "親不知ピアパーク",
+  "lat": 37.003972,
+  "lon": 137.731333,
+  "osm": "https://www.openstreetmap.org/way/616105440"
+ },
+ {
+  "id": "michinoeki:mlit:15-b4544dab",
+  "name": "あいぽーと佐渡",
+  "lat": 38.0839124,
+  "lon": 138.4361406,
+  "osm": "https://www.openstreetmap.org/way/966781011"
+ },
+ {
+  "id": "michinoeki:mlit:15-bdda6686",
+  "name": "あがの",
+  "lat": 37.8369594,
+  "lon": 139.1648472,
+  "osm": "https://www.openstreetmap.org/way/824700984"
+ },
+ {
+  "id": "michinoeki:mlit:15-c9fae77d",
+  "name": "雪のふるさと やすづか",
+  "lat": 37.0956131,
+  "lon": 138.4700275,
+  "osm": "https://www.openstreetmap.org/way/608647952"
+ },
+ {
+  "id": "michinoeki:mlit:15-dacf2fca",
+  "name": "新潟ふるさと村",
+  "lat": 37.8657319,
+  "lon": 139.0201002,
+  "osm": "https://www.openstreetmap.org/way/152779624"
+ },
+ {
+  "id": "michinoeki:mlit:15-e8042791",
+  "name": "パティオにいがた",
+  "lat": 37.5451944,
+  "lon": 138.8835865,
+  "osm": "https://www.openstreetmap.org/relation/19621991"
+ },
+ {
+  "id": "michinoeki:mlit:15-f5764ab1",
+  "name": "ちぢみの里おぢや",
+  "lat": 37.3050122,
+  "lon": 138.8228079,
+  "osm": "https://www.openstreetmap.org/way/405589120"
+ },
+ {
+  "id": "michinoeki:mlit:15-f7c5b8e7",
+  "name": "国上",
+  "lat": 37.6635336,
+  "lon": 138.8244237,
+  "osm": "https://www.openstreetmap.org/way/608707930"
+ },
+ {
+  "id": "michinoeki:mlit:16-0cc81cd6",
+  "name": "KOKOくろべ",
+  "lat": 36.8777153,
+  "lon": 137.4275856,
+  "osm": "https://www.openstreetmap.org/way/633720522"
+ },
+ {
+  "id": "michinoeki:mlit:16-1baa5308",
+  "name": "たいら",
+  "lat": 36.4456255,
+  "lon": 136.9735529,
+  "osm": "https://www.openstreetmap.org/way/435716934"
+ },
+ {
+  "id": "michinoeki:mlit:16-1c88ccd9",
+  "name": "メルヘンおやべ",
+  "lat": 36.6894453,
+  "lon": 136.8762169,
+  "osm": "https://www.openstreetmap.org/way/621683965"
+ },
+ {
+  "id": "michinoeki:mlit:16-3d610938",
+  "name": "うなづき",
+  "lat": 36.860926,
+  "lon": 137.5416435,
+  "osm": "https://www.openstreetmap.org/node/924818044"
+ },
+ {
+  "id": "michinoeki:mlit:16-4507b19c",
+  "name": "ウェーブパークなめりかわ",
+  "lat": 36.7744168,
+  "lon": 137.3452088,
+  "osm": "https://www.openstreetmap.org/way/490956166"
+ },
+ {
+  "id": "michinoeki:mlit:16-46c81cc7",
+  "name": "砺波",
+  "lat": 36.6413482,
+  "lon": 136.9600221,
+  "osm": "https://www.openstreetmap.org/way/546751950"
+ },
+ {
+  "id": "michinoeki:mlit:16-562508cb",
+  "name": "井波",
+  "lat": 36.561457,
+  "lon": 136.9779369,
+  "osm": "https://www.openstreetmap.org/way/423248632"
+ },
+ {
+  "id": "michinoeki:mlit:16-6646b00c",
+  "name": "雨晴",
+  "lat": 36.8146629,
+  "lon": 137.041735,
+  "osm": "https://www.openstreetmap.org/way/621669474"
+ },
+ {
+  "id": "michinoeki:mlit:16-738381c6",
+  "name": "福光",
+  "lat": 36.5661597,
+  "lon": 136.8619376,
+  "osm": "https://www.openstreetmap.org/node/737153210"
+ },
+ {
+  "id": "michinoeki:mlit:16-8245d4a1",
+  "name": "氷見",
+  "lat": 36.8645042,
+  "lon": 136.9869217,
+  "osm": "https://www.openstreetmap.org/way/1465362692"
+ },
+ {
+  "id": "michinoeki:mlit:16-9795e207",
+  "name": "細入",
+  "lat": 36.4883243,
+  "lon": 137.2381397,
+  "osm": "https://www.openstreetmap.org/way/490957094"
+ },
+ {
+  "id": "michinoeki:mlit:16-b755dfb0",
+  "name": "庄川",
+  "lat": 36.5742769,
+  "lon": 136.9799586,
+  "osm": "https://www.openstreetmap.org/way/279711448"
+ },
+ {
+  "id": "michinoeki:mlit:16-fd05313e",
+  "name": "上平",
+  "lat": 36.3774942,
+  "lon": 136.8710056,
+  "osm": "https://www.openstreetmap.org/way/435716137"
+ },
+ {
+  "id": "michinoeki:mlit:17-091b9ecb",
+  "name": "いおり",
+  "lat": 37.0285375,
+  "lon": 137.04681,
+  "osm": "https://www.openstreetmap.org/way/442992842"
+ },
+ {
+  "id": "michinoeki:mlit:17-0e5d4354",
+  "name": "能登食祭市場",
+  "lat": 37.0487507,
+  "lon": 136.9687393,
+  "osm": "https://www.openstreetmap.org/node/2279406035"
+ },
+ {
+  "id": "michinoeki:mlit:17-0ef7d0f1",
+  "name": "しらやまさん",
+  "lat": 36.4364451,
+  "lon": 136.6302038,
+  "osm": "https://www.openstreetmap.org/way/436762317"
+ },
+ {
+  "id": "michinoeki:mlit:17-20cb8b6c",
+  "name": "桜峠",
+  "lat": 37.3316495,
+  "lon": 137.0112117,
+  "osm": "https://www.openstreetmap.org/way/291623922"
+ },
+ {
+  "id": "michinoeki:mlit:17-27d7846f",
+  "name": "一向一揆の里",
+  "lat": 36.3602342,
+  "lon": 136.6000664,
+  "osm": "https://www.openstreetmap.org/node/737071853"
+ },
+ {
+  "id": "michinoeki:mlit:17-2d4fc515",
+  "name": "とぎ海街道",
+  "lat": 37.1401874,
+  "lon": 136.724838,
+  "osm": "https://www.openstreetmap.org/way/729487218"
+ },
+ {
+  "id": "michinoeki:mlit:17-3779fa60",
+  "name": "倶利伽羅 源平の郷",
+  "lat": 36.6632367,
+  "lon": 136.7674923,
+  "osm": "https://www.openstreetmap.org/way/435996042"
+ },
+ {
+  "id": "michinoeki:mlit:17-3d8625dc",
+  "name": "すずなり",
+  "lat": 37.4414667,
+  "lon": 137.269844,
+  "osm": "https://www.openstreetmap.org/node/2274833137"
+ },
+ {
+  "id": "michinoeki:mlit:17-478870fc",
+  "name": "瀬女",
+  "lat": 36.2882086,
+  "lon": 136.6498956,
+  "osm": "https://www.openstreetmap.org/node/764813856"
+ },
+ {
+  "id": "michinoeki:mlit:17-49618819",
+  "name": "のとじま",
+  "lat": 37.1373004,
+  "lon": 136.9982781,
+  "osm": "https://www.openstreetmap.org/way/385078644"
+ },
+ {
+  "id": "michinoeki:mlit:17-4bbe9da9",
+  "name": "すず塩田村",
+  "lat": 37.4863736,
+  "lon": 137.1136761,
+  "osm": "https://www.openstreetmap.org/way/606181606"
+ },
+ {
+  "id": "michinoeki:mlit:17-634f0cd5",
+  "name": "山中温泉 ゆけむり健康村",
+  "lat": 36.2380812,
+  "lon": 136.3676601,
+  "osm": "https://www.openstreetmap.org/node/5682346991"
+ },
+ {
+  "id": "michinoeki:mlit:17-6f43b0ca",
+  "name": "狼煙",
+  "lat": 37.5259693,
+  "lon": 137.3246316,
+  "osm": "https://www.openstreetmap.org/node/2274828400"
+ },
+ {
+  "id": "michinoeki:mlit:17-7c171bf8",
+  "name": "織姫の里なかのと",
+  "lat": 36.9700568,
+  "lon": 136.9045175,
+  "osm": "https://www.openstreetmap.org/way/729926758"
+ },
+ {
+  "id": "michinoeki:mlit:17-83420308",
+  "name": "めぐみ白山",
+  "lat": 36.5012289,
+  "lon": 136.546655,
+  "osm": "https://www.openstreetmap.org/way/604426734"
+ },
+ {
+  "id": "michinoeki:mlit:17-906f3d35",
+  "name": "のと千里浜",
+  "lat": 36.8860668,
+  "lon": 136.7686656,
+  "osm": "https://www.openstreetmap.org/node/5324793629"
+ },
+ {
+  "id": "michinoeki:mlit:17-ad7d67d7",
+  "name": "赤神",
+  "lat": 37.2481769,
+  "lon": 136.7095351,
+  "osm": "https://www.openstreetmap.org/node/1923673728"
+ },
+ {
+  "id": "michinoeki:mlit:17-b2aedf73",
+  "name": "のと里山空港",
+  "lat": 37.2954028,
+  "lon": 136.9574416,
+  "osm": "https://www.openstreetmap.org/node/2950856668"
+ },
+ {
+  "id": "michinoeki:mlit:17-b74ebfdf",
+  "name": "ころ柿の里しか",
+  "lat": 37.0074506,
+  "lon": 136.7800049,
+  "osm": "https://www.openstreetmap.org/way/706168520"
+ },
+ {
+  "id": "michinoeki:mlit:17-c1450b05",
+  "name": "高松",
+  "lat": 36.7859202,
+  "lon": 136.7235725,
+  "osm": "https://www.openstreetmap.org/node/1923471111"
+ },
+ {
+  "id": "michinoeki:mlit:17-c3c7905d",
+  "name": "こまつ木場潟",
+  "lat": 36.3699715,
+  "lon": 136.4627651,
+  "osm": "https://www.openstreetmap.org/way/891952782"
+ },
+ {
+  "id": "michinoeki:mlit:17-e3b9ba72",
+  "name": "内灘サンセットパーク",
+  "lat": 36.6590811,
+  "lon": 136.6491246,
+  "osm": "https://www.openstreetmap.org/way/435999173"
+ },
+ {
+  "id": "michinoeki:mlit:17-e3bad0ae",
+  "name": "千枚田ポケットパーク",
+  "lat": 37.4241695,
+  "lon": 136.9976022,
+  "osm": "https://www.openstreetmap.org/node/3884093588"
+ },
+ {
+  "id": "michinoeki:mlit:17-f14da4e1",
+  "name": "あなみず",
+  "lat": 37.2282399,
+  "lon": 136.9046335,
+  "osm": "https://www.openstreetmap.org/node/4059783581"
+ },
+ {
+  "id": "michinoeki:mlit:18-22e06bf3",
+  "name": "九頭竜",
+  "lat": 35.9046637,
+  "lon": 136.6623272,
+  "osm": "https://www.openstreetmap.org/node/11297734270"
+ },
+ {
+  "id": "michinoeki:mlit:18-2d11f36a",
+  "name": "三方五湖",
+  "lat": 35.559674,
+  "lon": 135.8936315,
+  "osm": "https://www.openstreetmap.org/way/1058590039"
+ },
+ {
+  "id": "michinoeki:mlit:18-3420a227",
+  "name": "越前",
+  "lat": 35.9195065,
+  "lon": 135.9969918,
+  "osm": "https://www.openstreetmap.org/way/442990669"
+ },
+ {
+  "id": "michinoeki:mlit:18-4dc88e89",
+  "name": "河野",
+  "lat": 35.7967978,
+  "lon": 136.0920854,
+  "osm": "https://www.openstreetmap.org/way/442989879"
+ },
+ {
+  "id": "michinoeki:mlit:18-54cd810c",
+  "name": "うみんぴあ大飯",
+  "lat": 35.4810275,
+  "lon": 135.630568,
+  "osm": "https://www.openstreetmap.org/way/442988842"
+ },
+ {
+  "id": "michinoeki:mlit:18-7c2c43b4",
+  "name": "一乗谷あさくら水の駅",
+  "lat": 36.0203308,
+  "lon": 136.2946035,
+  "osm": "https://www.openstreetmap.org/way/714142737"
+ },
+ {
+  "id": "michinoeki:mlit:18-8492cf35",
+  "name": "名田庄",
+  "lat": 35.3946718,
+  "lon": 135.5843491,
+  "osm": "https://www.openstreetmap.org/way/846069210"
+ },
+ {
+  "id": "michinoeki:mlit:18-8951e1eb",
+  "name": "禅の里",
+  "lat": 36.0800908,
+  "lon": 136.3987143,
+  "osm": "https://www.openstreetmap.org/way/446611935"
+ },
+ {
+  "id": "michinoeki:mlit:18-919813e5",
+  "name": "若狭美浜はまびより",
+  "lat": 35.604326,
+  "lon": 135.9360563,
+  "osm": "https://www.openstreetmap.org/way/1156494723"
+ },
+ {
+  "id": "michinoeki:mlit:18-95c28edd",
+  "name": "若狭熊川宿",
+  "lat": 35.4407536,
+  "lon": 135.9063355,
+  "osm": "https://www.openstreetmap.org/way/442989231"
+ },
+ {
+  "id": "michinoeki:mlit:18-95ec44bb",
+  "name": "若狭おばま",
+  "lat": 35.4923068,
+  "lon": 135.7626389,
+  "osm": "https://www.openstreetmap.org/way/442988939"
+ },
+ {
+  "id": "michinoeki:mlit:18-9dcf29cd",
+  "name": "シーサイド高浜",
+  "lat": 35.4887486,
+  "lon": 135.595814,
+  "osm": "https://www.openstreetmap.org/way/442984942"
+ },
+ {
+  "id": "michinoeki:mlit:18-a994070e",
+  "name": "蓮如の里あわら",
+  "lat": 36.2886992,
+  "lon": 136.2515825,
+  "osm": "https://www.openstreetmap.org/way/1164964825"
+ },
+ {
+  "id": "michinoeki:mlit:18-ae266371",
+  "name": "恐竜渓谷かつやま",
+  "lat": 36.0710728,
+  "lon": 136.4790822,
+  "osm": "https://www.openstreetmap.org/way/1027582968"
+ },
+ {
+  "id": "michinoeki:mlit:18-db60629e",
+  "name": "みくに",
+  "lat": 36.1901857,
+  "lon": 136.1388243,
+  "osm": "https://www.openstreetmap.org/way/1360471399"
+ },
+ {
+  "id": "michinoeki:mlit:18-e1de5f87",
+  "name": "西山公園",
+  "lat": 35.9487354,
+  "lon": 136.1807319,
+  "osm": "https://www.openstreetmap.org/way/581881668"
+ },
+ {
+  "id": "michinoeki:mlit:18-e849bb3d",
+  "name": "さかい",
+  "lat": 36.1709622,
+  "lon": 136.2209647,
+  "osm": "https://www.openstreetmap.org/way/1266078746"
+ },
+ {
+  "id": "michinoeki:mlit:18-ee1fcf4c",
+  "name": "越前おおの荒島の郷",
+  "lat": 35.9724986,
+  "lon": 136.5525893,
+  "osm": "https://www.openstreetmap.org/way/891873909"
+ },
+ {
+  "id": "michinoeki:mlit:18-f53c3600",
+  "name": "南えちぜん山海里",
+  "lat": 35.8315815,
+  "lon": 136.2013837,
+  "osm": "https://www.openstreetmap.org/way/1009901849"
+ },
+ {
+  "id": "michinoeki:mlit:18-fc709b37",
+  "name": "越前たけふ",
+  "lat": 35.8952581,
+  "lon": 136.197926,
+  "osm": "https://www.openstreetmap.org/way/1155177092"
+ },
+ {
+  "id": "michinoeki:mlit:19-00b33cb2",
+  "name": "はくしゅう",
+  "lat": 35.8104532,
+  "lon": 138.3312937,
+  "osm": "https://www.openstreetmap.org/way/435773623"
+ },
+ {
+  "id": "michinoeki:mlit:19-00bc0f0e",
+  "name": "なんぶ",
+  "lat": 35.3056519,
+  "lon": 138.4468598,
+  "osm": "https://www.openstreetmap.org/way/884098508"
+ },
+ {
+  "id": "michinoeki:mlit:19-0d81ea98",
+  "name": "かつやま",
+  "lat": 35.5046641,
+  "lon": 138.734453,
+  "osm": "https://www.openstreetmap.org/node/6269285565"
+ },
+ {
+  "id": "michinoeki:mlit:19-1c6c6547",
+  "name": "みとみ",
+  "lat": 35.859342,
+  "lon": 138.7562717,
+  "osm": "https://www.openstreetmap.org/way/468566277"
+ },
+ {
+  "id": "michinoeki:mlit:19-234d1894",
+  "name": "とみざわ",
+  "lat": 35.2424737,
+  "lon": 138.4849463,
+  "osm": "https://www.openstreetmap.org/way/167044614"
+ },
+ {
+  "id": "michinoeki:mlit:19-28a484b7",
+  "name": "南きよさと",
+  "lat": 35.8654535,
+  "lon": 138.4283218,
+  "osm": "https://www.openstreetmap.org/way/435775733"
+ },
+ {
+  "id": "michinoeki:mlit:19-2baa0f8a",
+  "name": "つる",
+  "lat": 35.5829045,
+  "lon": 138.9310782,
+  "osm": "https://www.openstreetmap.org/way/704732168"
+ },
+ {
+  "id": "michinoeki:mlit:19-322f7f0c",
+  "name": "たばやま",
+  "lat": 35.7896375,
+  "lon": 138.9242663,
+  "osm": "https://www.openstreetmap.org/way/171744145"
+ },
+ {
+  "id": "michinoeki:mlit:19-3954321a",
+  "name": "富士川",
+  "lat": 35.5571953,
+  "lon": 138.4718022,
+  "osm": "https://www.openstreetmap.org/way/442574596"
+ },
+ {
+  "id": "michinoeki:mlit:19-47735323",
+  "name": "花かげの郷まきおか",
+  "lat": 35.7544595,
+  "lon": 138.7184248,
+  "osm": "https://www.openstreetmap.org/way/168585624"
+ },
+ {
+  "id": "michinoeki:mlit:19-48b355db",
+  "name": "富士吉田",
+  "lat": 35.4587585,
+  "lon": 138.8027715,
+  "osm": "https://www.openstreetmap.org/way/1472476795"
+ },
+ {
+  "id": "michinoeki:mlit:19-49a75ae5",
+  "name": "甲斐大和",
+  "lat": 35.635864,
+  "lon": 138.7927641,
+  "osm": "https://www.openstreetmap.org/way/168577565"
+ },
+ {
+  "id": "michinoeki:mlit:19-4a6e3da7",
+  "name": "こすげ",
+  "lat": 35.7534771,
+  "lon": 138.9499798,
+  "osm": "https://www.openstreetmap.org/way/392893158"
+ },
+ {
+  "id": "michinoeki:mlit:19-5e57653a",
+  "name": "とよとみ",
+  "lat": 35.5849533,
+  "lon": 138.5455853,
+  "osm": "https://www.openstreetmap.org/way/433819409"
+ },
+ {
+  "id": "michinoeki:mlit:19-843544eb",
+  "name": "なるさわ",
+  "lat": 35.4781994,
+  "lon": 138.6922101,
+  "osm": "https://www.openstreetmap.org/way/168574418"
+ },
+ {
+  "id": "michinoeki:mlit:19-96b673f5",
+  "name": "こぶちさわ",
+  "lat": 35.8792567,
+  "lon": 138.3178544,
+  "osm": "https://www.openstreetmap.org/way/434374568"
+ },
+ {
+  "id": "michinoeki:mlit:19-9c1e8ccd",
+  "name": "みのぶ",
+  "lat": 35.4193022,
+  "lon": 138.4370755,
+  "osm": "https://www.openstreetmap.org/node/6281949776"
+ },
+ {
+  "id": "michinoeki:mlit:19-b2aaa5a4",
+  "name": "しもべ",
+  "lat": 35.4692871,
+  "lon": 138.5134554,
+  "osm": "https://www.openstreetmap.org/way/433824868"
+ },
+ {
+  "id": "michinoeki:mlit:19-b2abfa3d",
+  "name": "どうし",
+  "lat": 35.5033315,
+  "lon": 138.9897747,
+  "osm": "https://www.openstreetmap.org/way/168436903"
+ },
+ {
+  "id": "michinoeki:mlit:19-b71f8f30",
+  "name": "にらさき",
+  "lat": 35.7481693,
+  "lon": 138.4388144,
+  "osm": "https://www.openstreetmap.org/way/684805716"
+ },
+ {
+  "id": "michinoeki:mlit:19-cb4fb75a",
+  "name": "しらね",
+  "lat": 35.6378548,
+  "lon": 138.4710665,
+  "osm": "https://www.openstreetmap.org/way/442571309"
+ },
+ {
+  "id": "michinoeki:mlit:20-08f5e8d9",
+  "name": "あおき",
+  "lat": 36.372623,
+  "lon": 138.1403643,
+  "osm": "https://www.openstreetmap.org/way/442950813"
+ },
+ {
+  "id": "michinoeki:mlit:20-09cde2d2",
+  "name": "日義木曽駒高原",
+  "lat": 35.866675,
+  "lon": 137.7398103,
+  "osm": "https://www.openstreetmap.org/way/764495097"
+ },
+ {
+  "id": "michinoeki:mlit:20-0f00ea58",
+  "name": "信越さかえ",
+  "lat": 36.9885683,
+  "lon": 138.5820852,
+  "osm": "https://www.openstreetmap.org/node/5909239733"
+ },
+ {
+  "id": "michinoeki:mlit:20-111c09e6",
+  "name": "信州新野千石平",
+  "lat": 35.2574444,
+  "lon": 137.7452487,
+  "osm": "https://www.openstreetmap.org/way/856211372"
+ },
+ {
+  "id": "michinoeki:mlit:20-1f3b8870",
+  "name": "北信州やまのうち",
+  "lat": 36.7412634,
+  "lon": 138.4050165,
+  "osm": "https://www.openstreetmap.org/node/287958526"
+ },
+ {
+  "id": "michinoeki:mlit:20-20e46698",
+  "name": "大桑",
+  "lat": 35.6818203,
+  "lon": 137.6530204,
+  "osm": "https://www.openstreetmap.org/way/630625108"
+ },
+ {
+  "id": "michinoeki:mlit:20-226e0e7f",
+  "name": "南アルプスむら長谷",
+  "lat": 35.8097193,
+  "lon": 138.0836038,
+  "osm": "https://www.openstreetmap.org/way/433816880"
+ },
+ {
+  "id": "michinoeki:mlit:20-22fb9788",
+  "name": "野沢温泉",
+  "lat": 36.9598945,
+  "lon": 138.4478783,
+  "osm": "https://www.openstreetmap.org/way/1056796507"
+ },
+ {
+  "id": "michinoeki:mlit:20-252bd423",
+  "name": "小坂田公園",
+  "lat": 36.1061629,
+  "lon": 137.9879565,
+  "osm": "https://www.openstreetmap.org/way/870596304"
+ },
+ {
+  "id": "michinoeki:mlit:20-324a9035",
+  "name": "花の里いいじま",
+  "lat": 35.6616984,
+  "lon": 137.9102671,
+  "osm": "https://www.openstreetmap.org/way/263962012"
+ },
+ {
+  "id": "michinoeki:mlit:20-3e7db53c",
+  "name": "ふるさと豊田",
+  "lat": 36.8007437,
+  "lon": 138.3225552,
+  "osm": "https://www.openstreetmap.org/way/433261859"
+ },
+ {
+  "id": "michinoeki:mlit:20-3fe250e2",
+  "name": "信州蔦木宿",
+  "lat": 35.8635162,
+  "lon": 138.2766978,
+  "osm": "https://www.openstreetmap.org/way/434367301"
+ },
+ {
+  "id": "michinoeki:mlit:20-41e7668b",
+  "name": "遠山郷",
+  "lat": 35.3213472,
+  "lon": 137.9301846,
+  "osm": "https://www.openstreetmap.org/node/1358745581"
+ },
+ {
+  "id": "michinoeki:mlit:20-4377dd89",
+  "name": "中条",
+  "lat": 36.6039161,
+  "lon": 138.0161764,
+  "osm": "https://www.openstreetmap.org/way/435144604"
+ },
+ {
+  "id": "michinoeki:mlit:20-44047fe3",
+  "name": "奈良井木曽の大橋",
+  "lat": 35.967447,
+  "lon": 137.8149009,
+  "osm": "https://www.openstreetmap.org/node/6832556924"
+ },
+ {
+  "id": "michinoeki:mlit:20-5423dddb",
+  "name": "上田 道と川の駅",
+  "lat": 36.4070094,
+  "lon": 138.2051767,
+  "osm": "https://www.openstreetmap.org/way/492314000"
+ },
+ {
+  "id": "michinoeki:mlit:20-6562620b",
+  "name": "南信州 うるぎ",
+  "lat": 35.2737348,
+  "lon": 137.7096425,
+  "osm": "https://www.openstreetmap.org/node/12865880001"
+ },
+ {
+  "id": "michinoeki:mlit:20-6ab825aa",
+  "name": "木曽福島",
+  "lat": 35.8172999,
+  "lon": 137.6825725,
+  "osm": "https://www.openstreetmap.org/way/915866724"
+ },
+ {
+  "id": "michinoeki:mlit:20-721f6d52",
+  "name": "信州平谷",
+  "lat": 35.3242331,
+  "lon": 137.6319012,
+  "osm": "https://www.openstreetmap.org/node/8703403885"
+ },
+ {
+  "id": "michinoeki:mlit:20-734ea3af",
+  "name": "美ヶ原高原",
+  "lat": 36.2307111,
+  "lon": 138.1403246,
+  "osm": "https://www.openstreetmap.org/way/117369484"
+ },
+ {
+  "id": "michinoeki:mlit:20-7d2e1238",
+  "name": "南信州とよおかマルシェ",
+  "lat": 35.5444346,
+  "lon": 137.8910795,
+  "osm": "https://www.openstreetmap.org/way/746047539"
+ },
+ {
+  "id": "michinoeki:mlit:20-7dfcc9f7",
+  "name": "木曽川源流の里 きそむら",
+  "lat": 35.9307211,
+  "lon": 137.7861335,
+  "osm": "https://www.openstreetmap.org/way/724566143"
+ },
+ {
+  "id": "michinoeki:mlit:20-7f989954",
+  "name": "マルメロの駅ながと",
+  "lat": 36.27314,
+  "lon": 138.2576853,
+  "osm": "https://www.openstreetmap.org/way/492362454"
+ },
+ {
+  "id": "michinoeki:mlit:20-8ed3bd6a",
+  "name": "いくさかの郷",
+  "lat": 36.4243278,
+  "lon": 137.9324065,
+  "osm": "https://www.openstreetmap.org/way/1056798550"
+ },
+ {
+  "id": "michinoeki:mlit:20-91f42abe",
+  "name": "ビーナスライン蓼科湖",
+  "lat": 36.0514337,
+  "lon": 138.2577392,
+  "osm": "https://www.openstreetmap.org/way/1056795874"
+ },
+ {
+  "id": "michinoeki:mlit:20-9409ce63",
+  "name": "白馬",
+  "lat": 36.6536852,
+  "lon": 137.8472753,
+  "osm": "https://www.openstreetmap.org/way/421480149"
+ },
+ {
+  "id": "michinoeki:mlit:20-979c8f51",
+  "name": "田切の里",
+  "lat": 35.6904628,
+  "lon": 137.9400796,
+  "osm": "https://www.openstreetmap.org/way/668488336"
+ },
+ {
+  "id": "michinoeki:mlit:20-97e1f3a5",
+  "name": "ヘルシーテラス佐久南",
+  "lat": 36.2366408,
+  "lon": 138.4401633,
+  "osm": "https://www.openstreetmap.org/way/513109721"
+ },
+ {
+  "id": "michinoeki:mlit:20-9c74feec",
+  "name": "信濃路下條",
+  "lat": 35.4173833,
+  "lon": 137.7945138,
+  "osm": "https://www.openstreetmap.org/way/857034906"
+ },
+ {
+  "id": "michinoeki:mlit:20-9d76a4e1",
+  "name": "みまき",
+  "lat": 36.3347457,
+  "lon": 138.3597081,
+  "osm": "https://www.openstreetmap.org/way/415084770"
+ },
+ {
+  "id": "michinoeki:mlit:20-a38a7b98",
+  "name": "安曇野松川",
+  "lat": 36.3960918,
+  "lon": 137.8677458,
+  "osm": "https://www.openstreetmap.org/way/1064815996"
+ },
+ {
+  "id": "michinoeki:mlit:20-a3a8ebd2",
+  "name": "花の駅 千曲川",
+  "lat": 36.8817255,
+  "lon": 138.3880468,
+  "osm": "https://www.openstreetmap.org/way/240521077"
+ },
+ {
+  "id": "michinoeki:mlit:20-a49ed60b",
+  "name": "大芝高原",
+  "lat": 35.8873959,
+  "lon": 137.9438892,
+  "osm": "https://www.openstreetmap.org/way/1056799064"
+ },
+ {
+  "id": "michinoeki:mlit:20-b6be9b7b",
+  "name": "三岳",
+  "lat": 35.8224087,
+  "lon": 137.6481228,
+  "osm": "https://www.openstreetmap.org/way/759541247"
+ },
+ {
+  "id": "michinoeki:mlit:20-bc65597a",
+  "name": "歌舞伎の里大鹿",
+  "lat": 35.5650359,
+  "lon": 138.0373622,
+  "osm": "https://www.openstreetmap.org/way/722442406"
+ },
+ {
+  "id": "michinoeki:mlit:20-be291166",
+  "name": "ほっとぱ～く・浅科",
+  "lat": 36.2576889,
+  "lon": 138.4041679,
+  "osm": "https://www.openstreetmap.org/way/492363890"
+ },
+ {
+  "id": "michinoeki:mlit:20-be9c9077",
+  "name": "さかきた",
+  "lat": 36.4259112,
+  "lon": 138.0118432,
+  "osm": "https://www.openstreetmap.org/way/442951681"
+ },
+ {
+  "id": "michinoeki:mlit:20-bef71f79",
+  "name": "池田",
+  "lat": 36.3969913,
+  "lon": 137.8848848,
+  "osm": "https://www.openstreetmap.org/node/6466368684"
+ },
+ {
+  "id": "michinoeki:mlit:20-bfca14a1",
+  "name": "しなの",
+  "lat": 36.8179803,
+  "lon": 138.1900676,
+  "osm": "https://www.openstreetmap.org/way/433258582"
+ },
+ {
+  "id": "michinoeki:mlit:20-c4e6dacd",
+  "name": "アルプス安曇野 ほりがねの里",
+  "lat": 36.2933097,
+  "lon": 137.8777253,
+  "osm": "https://www.openstreetmap.org/way/684054140"
+ },
+ {
+  "id": "michinoeki:mlit:20-c9d903fe",
+  "name": "信州新町",
+  "lat": 36.584809,
+  "lon": 138.0525763,
+  "osm": "https://www.openstreetmap.org/way/435145205"
+ },
+ {
+  "id": "michinoeki:mlit:20-db621bf1",
+  "name": "小谷",
+  "lat": 36.845514,
+  "lon": 137.9003267,
+  "osm": "https://www.openstreetmap.org/way/345418516"
+ },
+ {
+  "id": "michinoeki:mlit:20-df1026b5",
+  "name": "オアシスおぶせ",
+  "lat": 36.6892483,
+  "lon": 138.2947887,
+  "osm": "https://www.openstreetmap.org/node/282501433"
+ },
+ {
+  "id": "michinoeki:mlit:20-e0d8f375",
+  "name": "おがわ",
+  "lat": 36.6131517,
+  "lon": 137.990611,
+  "osm": "https://www.openstreetmap.org/way/435144245"
+ },
+ {
+  "id": "michinoeki:mlit:20-e58b758b",
+  "name": "FARMUS 木島平",
+  "lat": 36.8522418,
+  "lon": 138.3884665,
+  "osm": "https://www.openstreetmap.org/way/492307351"
+ },
+ {
+  "id": "michinoeki:mlit:20-e6d169ec",
+  "name": "今井 恵みの里",
+  "lat": 36.1486303,
+  "lon": 137.902985,
+  "osm": "https://www.openstreetmap.org/node/2274710961"
+ },
+ {
+  "id": "michinoeki:mlit:20-eb29d4c0",
+  "name": "木曽ならかわ",
+  "lat": 35.9862741,
+  "lon": 137.8422461,
+  "osm": "https://www.openstreetmap.org/way/685996332"
+ },
+ {
+  "id": "michinoeki:mlit:20-f2c257a3",
+  "name": "八千穂高原",
+  "lat": 36.128672,
+  "lon": 138.4651931,
+  "osm": "https://www.openstreetmap.org/way/1324661275"
+ },
+ {
+  "id": "michinoeki:mlit:20-f3d56241",
+  "name": "女神の里たてしな",
+  "lat": 36.2759174,
+  "lon": 138.3294345,
+  "osm": "https://www.openstreetmap.org/way/694106028"
+ },
+ {
+  "id": "michinoeki:mlit:20-f64a5f73",
+  "name": "和田宿ステーション",
+  "lat": 36.2056996,
+  "lon": 138.2137568,
+  "osm": "https://www.openstreetmap.org/way/941011148"
+ },
+ {
+  "id": "michinoeki:mlit:20-f83be4b9",
+  "name": "ぽかぽかランド美麻",
+  "lat": 36.6053717,
+  "lon": 137.8955277,
+  "osm": "https://www.openstreetmap.org/way/226955456"
+ },
+ {
+  "id": "michinoeki:mlit:20-f9d81855",
+  "name": "風穴の里",
+  "lat": 36.1532008,
+  "lon": 137.7517082,
+  "osm": "https://www.openstreetmap.org/way/448938620"
+ },
+ {
+  "id": "michinoeki:mlit:20-fb969de1",
+  "name": "雷電くるみの里",
+  "lat": 36.3555513,
+  "lon": 138.3747048,
+  "osm": "https://www.openstreetmap.org/way/245623222"
+ },
+ {
+  "id": "michinoeki:mlit:21-0fe44d4b",
+  "name": "志野・織部",
+  "lat": 35.3942042,
+  "lon": 137.1879742,
+  "osm": "https://www.openstreetmap.org/node/5166593504"
+ },
+ {
+  "id": "michinoeki:mlit:21-133ec4ea",
+  "name": "五木のやかた・かわうえ",
+  "lat": 35.6023873,
+  "lon": 137.5019201,
+  "osm": "https://www.openstreetmap.org/way/1210932262"
+ },
+ {
+  "id": "michinoeki:mlit:21-182f2ac4",
+  "name": "池田温泉",
+  "lat": 35.4196666,
+  "lon": 136.5585294,
+  "osm": "https://www.openstreetmap.org/node/6038463985"
+ },
+ {
+  "id": "michinoeki:mlit:21-2bf0ee86",
+  "name": "和良",
+  "lat": 35.742545,
+  "lon": 137.0677667,
+  "osm": "https://www.openstreetmap.org/way/686888579"
+ },
+ {
+  "id": "michinoeki:mlit:21-30b4335a",
+  "name": "宙ドーム・神岡",
+  "lat": 36.328805,
+  "lon": 137.3071166,
+  "osm": "https://www.openstreetmap.org/way/554784593"
+ },
+ {
+  "id": "michinoeki:mlit:21-36035cc3",
+  "name": "うすずみ桜の里・ねお",
+  "lat": 35.6601597,
+  "lon": 136.5890535,
+  "osm": "https://www.openstreetmap.org/node/1978955221"
+ },
+ {
+  "id": "michinoeki:mlit:21-37e983f1",
+  "name": "可児ッテ「ＣＡＮＩＴＴＥ」",
+  "lat": 35.430166,
+  "lon": 137.1012801,
+  "osm": "https://www.openstreetmap.org/relation/3302482"
+ },
+ {
+  "id": "michinoeki:mlit:21-39803bf4",
+  "name": "きりら坂下",
+  "lat": 35.5710769,
+  "lon": 137.5346679,
+  "osm": "https://www.openstreetmap.org/node/12863724402"
+ },
+ {
+  "id": "michinoeki:mlit:21-3c3f0862",
+  "name": "半布里の郷 とみか",
+  "lat": 35.4742118,
+  "lon": 136.980245,
+  "osm": "https://www.openstreetmap.org/node/2274734165"
+ },
+ {
+  "id": "michinoeki:mlit:21-3c67accd",
+  "name": "クレール平田",
+  "lat": 35.2760496,
+  "lon": 136.6715534,
+  "osm": "https://www.openstreetmap.org/way/627309160"
+ },
+ {
+  "id": "michinoeki:mlit:21-484a85c0",
+  "name": "むげ川",
+  "lat": 35.5151453,
+  "lon": 136.8541788,
+  "osm": "https://www.openstreetmap.org/node/4901195798"
+ },
+ {
+  "id": "michinoeki:mlit:21-490abe86",
+  "name": "ロック・ガーデン ひちそう",
+  "lat": 35.5349134,
+  "lon": 137.1142236,
+  "osm": "https://www.openstreetmap.org/way/686810206"
+ },
+ {
+  "id": "michinoeki:mlit:21-4b476bf2",
+  "name": "ななもり清見",
+  "lat": 36.1339247,
+  "lon": 137.1668263,
+  "osm": "https://www.openstreetmap.org/node/409775434"
+ },
+ {
+  "id": "michinoeki:mlit:21-4fb43d47",
+  "name": "平成",
+  "lat": 35.5520582,
+  "lon": 136.9973879,
+  "osm": "https://www.openstreetmap.org/way/694005193"
+ },
+ {
+  "id": "michinoeki:mlit:21-60e7e4c4",
+  "name": "加子母",
+  "lat": 35.7086563,
+  "lon": 137.3749747,
+  "osm": "https://www.openstreetmap.org/way/687246420"
+ },
+ {
+  "id": "michinoeki:mlit:21-62ae13bd",
+  "name": "おばあちゃん市・山岡",
+  "lat": 35.3283804,
+  "lon": 137.3063037,
+  "osm": "https://www.openstreetmap.org/way/688809283"
+ },
+ {
+  "id": "michinoeki:mlit:21-684b4869",
+  "name": "白川郷",
+  "lat": 36.2790262,
+  "lon": 136.9019501,
+  "osm": "https://www.openstreetmap.org/way/435718496"
+ },
+ {
+  "id": "michinoeki:mlit:21-69632be7",
+  "name": "奥飛騨温泉郷上宝",
+  "lat": 36.2490463,
+  "lon": 137.4999058,
+  "osm": "https://www.openstreetmap.org/node/448044696"
+ },
+ {
+  "id": "michinoeki:mlit:21-7630271f",
+  "name": "清流白川 クオーレの里",
+  "lat": 35.5956633,
+  "lon": 137.2189291,
+  "osm": null
+ },
+ {
+  "id": "michinoeki:mlit:21-7b641449",
+  "name": "賤母",
+  "lat": 35.5860774,
+  "lon": 137.5504349,
+  "osm": "https://www.openstreetmap.org/node/12863813901"
+ },
+ {
+  "id": "michinoeki:mlit:21-7df18ee5",
+  "name": "白山文化の里長滝",
+  "lat": 35.9230867,
+  "lon": 136.8319113,
+  "osm": "https://www.openstreetmap.org/way/712903958"
+ },
+ {
+  "id": "michinoeki:mlit:21-7f3c3d29",
+  "name": "月見の里 南濃",
+  "lat": 35.2152275,
+  "lon": 136.6010073,
+  "osm": "https://www.openstreetmap.org/way/500702008"
+ },
+ {
+  "id": "michinoeki:mlit:21-9799546e",
+  "name": "上矢作ラ・フォーレ福寿の里",
+  "lat": 35.3235756,
+  "lon": 137.4718189,
+  "osm": "https://www.openstreetmap.org/way/972535685"
+ },
+ {
+  "id": "michinoeki:mlit:21-9964035b",
+  "name": "桜の郷 荘川",
+  "lat": 36.0214097,
+  "lon": 136.965961,
+  "osm": "https://www.openstreetmap.org/way/686831660"
+ },
+ {
+  "id": "michinoeki:mlit:21-9a3b220a",
+  "name": "美濃白川",
+  "lat": 35.603728,
+  "lon": 137.1735831,
+  "osm": "https://www.openstreetmap.org/relation/6750841"
+ },
+ {
+  "id": "michinoeki:mlit:21-9ed2d227",
+  "name": "飛騨街道 なぎさ",
+  "lat": 36.0067234,
+  "lon": 137.2916949,
+  "osm": "https://www.openstreetmap.org/node/294573856"
+ },
+ {
+  "id": "michinoeki:mlit:21-9f89553c",
+  "name": "大日岳",
+  "lat": 35.9875537,
+  "lon": 136.8911705,
+  "osm": "https://www.openstreetmap.org/way/446948790"
+ },
+ {
+  "id": "michinoeki:mlit:21-ae53f1d1",
+  "name": "柳津",
+  "lat": 35.3698304,
+  "lon": 136.7314584,
+  "osm": "https://www.openstreetmap.org/way/1503601185"
+ },
+ {
+  "id": "michinoeki:mlit:21-bb25cdf1",
+  "name": "パスカル清見",
+  "lat": 35.9407059,
+  "lon": 137.0824508,
+  "osm": "https://www.openstreetmap.org/way/686886250"
+ },
+ {
+  "id": "michinoeki:mlit:21-bb72aedf",
+  "name": "古今伝授の里やまと",
+  "lat": 35.8160549,
+  "lon": 136.9020248,
+  "osm": "https://www.openstreetmap.org/way/686756892"
+ },
+ {
+  "id": "michinoeki:mlit:21-c09d5a69",
+  "name": "富有柿の里いとぬき",
+  "lat": 35.4727175,
+  "lon": 136.6759564,
+  "osm": "https://www.openstreetmap.org/way/581243500"
+ },
+ {
+  "id": "michinoeki:mlit:21-c1cbac4f",
+  "name": "アルプ飛騨古川",
+  "lat": 36.2202318,
+  "lon": 137.1928926,
+  "osm": "https://www.openstreetmap.org/way/686604491"
+ },
+ {
+  "id": "michinoeki:mlit:21-c9da7545",
+  "name": "飛騨白山",
+  "lat": 36.174015,
+  "lon": 136.9015949,
+  "osm": "https://www.openstreetmap.org/way/435717636"
+ },
+ {
+  "id": "michinoeki:mlit:21-cb26f30e",
+  "name": "花街道付知",
+  "lat": 35.6432962,
+  "lon": 137.441254,
+  "osm": "https://www.openstreetmap.org/way/707542049"
+ },
+ {
+  "id": "michinoeki:mlit:21-cc83b91a",
+  "name": "星のふる里 ふじはし",
+  "lat": 35.5771456,
+  "lon": 136.4631803,
+  "osm": "https://www.openstreetmap.org/way/1312818366"
+ },
+ {
+  "id": "michinoeki:mlit:21-d179dfdb",
+  "name": "美濃にわか茶屋",
+  "lat": 35.5545755,
+  "lon": 136.913774,
+  "osm": "https://www.openstreetmap.org/node/2275326913"
+ },
+ {
+  "id": "michinoeki:mlit:21-e462d2b3",
+  "name": "織部の里・もとす",
+  "lat": 35.5001668,
+  "lon": 136.6675816,
+  "osm": "https://www.openstreetmap.org/way/585841470"
+ },
+ {
+  "id": "michinoeki:mlit:21-e4a85459",
+  "name": "そばの郷 らっせぃみさと",
+  "lat": 35.4057368,
+  "lon": 137.3586184,
+  "osm": "https://www.openstreetmap.org/way/492599578"
+ },
+ {
+  "id": "michinoeki:mlit:21-e5034312",
+  "name": "土岐美濃焼街道",
+  "lat": 35.336157,
+  "lon": 137.2232687,
+  "osm": null
+ },
+ {
+  "id": "michinoeki:mlit:21-e5f980f5",
+  "name": "みのかも",
+  "lat": 35.4736635,
+  "lon": 137.0298609,
+  "osm": "https://www.openstreetmap.org/way/242921884"
+ },
+ {
+  "id": "michinoeki:mlit:21-e6ecd96a",
+  "name": "パレットピアおおの",
+  "lat": 35.4318727,
+  "lon": 136.6292505,
+  "osm": "https://www.openstreetmap.org/way/1426199373"
+ },
+ {
+  "id": "michinoeki:mlit:21-f091f712",
+  "name": "清流の里しろとり",
+  "lat": 35.8816143,
+  "lon": 136.8546195,
+  "osm": "https://www.openstreetmap.org/way/1254315521"
+ },
+ {
+  "id": "michinoeki:mlit:21-f55cde6b",
+  "name": "美並",
+  "lat": 35.609018,
+  "lon": 136.9431993,
+  "osm": "https://www.openstreetmap.org/way/372060108"
+ },
+ {
+  "id": "michinoeki:mlit:22-0e80782a",
+  "name": "朝霧高原",
+  "lat": 35.413817,
+  "lon": 138.5913026,
+  "osm": "https://www.openstreetmap.org/way/1016168500"
+ },
+ {
+  "id": "michinoeki:mlit:22-1d9ff871",
+  "name": "すばしり",
+  "lat": 35.3627745,
+  "lon": 138.8595327,
+  "osm": "https://www.openstreetmap.org/way/301603944"
+ },
+ {
+  "id": "michinoeki:mlit:22-2153226c",
+  "name": "伊東マリンタウン",
+  "lat": 34.9847117,
+  "lon": 139.0943324,
+  "osm": "https://www.openstreetmap.org/node/4201929092"
+ },
+ {
+  "id": "michinoeki:mlit:22-43862b63",
+  "name": "潮見坂",
+  "lat": 34.6773112,
+  "lon": 137.4983148,
+  "osm": "https://www.openstreetmap.org/way/436809333"
+ },
+ {
+  "id": "michinoeki:mlit:22-44b4e1ae",
+  "name": "くんま水車の里",
+  "lat": 34.9621893,
+  "lon": 137.7331309,
+  "osm": "https://www.openstreetmap.org/node/5196795321"
+ },
+ {
+  "id": "michinoeki:mlit:22-5183fcb6",
+  "name": "開国下田みなと",
+  "lat": 34.6747583,
+  "lon": 138.9510133,
+  "osm": "https://www.openstreetmap.org/way/441617649"
+ },
+ {
+  "id": "michinoeki:mlit:22-65454343",
+  "name": "川根温泉",
+  "lat": 34.959655,
+  "lon": 138.090232,
+  "osm": "https://www.openstreetmap.org/node/5583492526"
+ },
+ {
+  "id": "michinoeki:mlit:22-67e446b0",
+  "name": "掛川",
+  "lat": 34.794137,
+  "lon": 138.0761894,
+  "osm": "https://www.openstreetmap.org/way/452157609"
+ },
+ {
+  "id": "michinoeki:mlit:22-85b932ef",
+  "name": "花の三聖苑伊豆松崎",
+  "lat": 34.7574039,
+  "lon": 138.825691,
+  "osm": "https://www.openstreetmap.org/way/441618920"
+ },
+ {
+  "id": "michinoeki:mlit:22-9a360420",
+  "name": "伊豆のへそ",
+  "lat": 35.0122007,
+  "lon": 138.9413982,
+  "osm": "https://www.openstreetmap.org/node/4202340649"
+ },
+ {
+  "id": "michinoeki:mlit:22-9bfe4ad3",
+  "name": "ふじおやま",
+  "lat": 35.3449861,
+  "lon": 138.9501141,
+  "osm": "https://www.openstreetmap.org/way/441629195"
+ },
+ {
+  "id": "michinoeki:mlit:22-a1f7231d",
+  "name": "天竜相津 花桃の里",
+  "lat": 34.9119002,
+  "lon": 137.8148882,
+  "osm": "https://www.openstreetmap.org/way/647994445"
+ },
+ {
+  "id": "michinoeki:mlit:22-ac42d41c",
+  "name": "奥大井音戯の郷",
+  "lat": 35.1077471,
+  "lon": 138.1366772,
+  "osm": "https://www.openstreetmap.org/way/441763512"
+ },
+ {
+  "id": "michinoeki:mlit:22-ad6f5da1",
+  "name": "天城越え",
+  "lat": 34.8558944,
+  "lon": 138.9223469,
+  "osm": "https://www.openstreetmap.org/way/388705200"
+ },
+ {
+  "id": "michinoeki:mlit:22-b6aa95f5",
+  "name": "フォーレなかかわね茶茗舘",
+  "lat": 35.0696818,
+  "lon": 138.1075771,
+  "osm": "https://www.openstreetmap.org/way/441763045"
+ },
+ {
+  "id": "michinoeki:mlit:22-b7a3e8d1",
+  "name": "伊豆ゲートウェイ函南",
+  "lat": 35.0759023,
+  "lon": 138.9259796,
+  "osm": "https://www.openstreetmap.org/way/560602764"
+ },
+ {
+  "id": "michinoeki:mlit:22-b7df0efb",
+  "name": "いっぷく処横川",
+  "lat": 34.9051754,
+  "lon": 137.8714774,
+  "osm": "https://www.openstreetmap.org/way/648355517"
+ },
+ {
+  "id": "michinoeki:mlit:22-b857c889",
+  "name": "そらっと牧之原",
+  "lat": 34.7771404,
+  "lon": 138.2127055,
+  "osm": "https://www.openstreetmap.org/way/572599713"
+ },
+ {
+  "id": "michinoeki:mlit:22-c26a2702",
+  "name": "下賀茂温泉 湯の花",
+  "lat": 34.6499778,
+  "lon": 138.8665142,
+  "osm": "https://www.openstreetmap.org/way/441618428"
+ },
+ {
+  "id": "michinoeki:mlit:22-c731688d",
+  "name": "伊豆月ケ瀬",
+  "lat": 34.9224732,
+  "lon": 138.9320757,
+  "osm": "https://www.openstreetmap.org/node/7215859600"
+ },
+ {
+  "id": "michinoeki:mlit:22-cd1a70d1",
+  "name": "くるら戸田",
+  "lat": 34.9713069,
+  "lon": 138.7869583,
+  "osm": "https://www.openstreetmap.org/way/667959360"
+ },
+ {
+  "id": "michinoeki:mlit:22-d0a5713d",
+  "name": "富士川楽座",
+  "lat": 35.1618086,
+  "lon": 138.6182199,
+  "osm": "https://www.openstreetmap.org/way/769102670"
+ },
+ {
+  "id": "michinoeki:mlit:22-e617e2b4",
+  "name": "風のマルシェ 御前崎",
+  "lat": 34.6401078,
+  "lon": 138.1111618,
+  "osm": "https://www.openstreetmap.org/node/4450255394"
+ },
+ {
+  "id": "michinoeki:mlit:22-eb7991ef",
+  "name": "宇津ノ谷峠（藤枝側）",
+  "lat": 34.9264128,
+  "lon": 138.3013495,
+  "osm": "https://www.openstreetmap.org/way/169079786"
+ },
+ {
+  "id": "michinoeki:mlit:22-eb7991ef-s19970",
+  "name": "宇津ノ谷峠（静岡側）",
+  "lat": 34.9373924,
+  "lon": 138.3095783,
+  "osm": null
+ },
+ {
+  "id": "michinoeki:mlit:22-f0783f0a",
+  "name": "玉露の里",
+  "lat": 34.9509254,
+  "lon": 138.251579,
+  "osm": "https://www.openstreetmap.org/node/5592098877"
+ },
+ {
+  "id": "michinoeki:mlit:23-08fa164d",
+  "name": "つぐ高原グリーンパーク",
+  "lat": 35.2003504,
+  "lon": 137.6048058,
+  "osm": "https://www.openstreetmap.org/node/994376435"
+ },
+ {
+  "id": "michinoeki:mlit:23-254183cf",
+  "name": "瀬戸しなの",
+  "lat": 35.2419091,
+  "lon": 137.114323,
+  "osm": "https://www.openstreetmap.org/way/705301228"
+ },
+ {
+  "id": "michinoeki:mlit:23-33124742",
+  "name": "アグリステーションなぐら",
+  "lat": 35.1732366,
+  "lon": 137.5343249,
+  "osm": "https://www.openstreetmap.org/node/2674522951"
+ },
+ {
+  "id": "michinoeki:mlit:23-9d96e480",
+  "name": "豊根グリーンポート宮嶋",
+  "lat": 35.1791096,
+  "lon": 137.6827277,
+  "osm": "https://www.openstreetmap.org/way/141973480"
+ },
+ {
+  "id": "michinoeki:mlit:23-ac58604e",
+  "name": "つくで手作り村",
+  "lat": 34.9634523,
+  "lon": 137.4205557,
+  "osm": "https://www.openstreetmap.org/node/12865881503"
+ },
+ {
+  "id": "michinoeki:mlit:23-bc78e0b0",
+  "name": "藤川宿",
+  "lat": 34.9144405,
+  "lon": 137.2171153,
+  "osm": "https://www.openstreetmap.org/way/907039607"
+ },
+ {
+  "id": "michinoeki:mlit:23-bc9b8473",
+  "name": "マチテラス日進",
+  "lat": 35.1380058,
+  "lon": 137.0440488,
+  "osm": "https://www.openstreetmap.org/way/1200054280"
+ },
+ {
+  "id": "michinoeki:mlit:23-c1369e99",
+  "name": "あかばねロコステーション",
+  "lat": 34.6075933,
+  "lon": 137.1896052,
+  "osm": "https://www.openstreetmap.org/way/441602970"
+ },
+ {
+  "id": "michinoeki:mlit:23-c4fade6c",
+  "name": "筆柿の里・幸田",
+  "lat": 34.8482449,
+  "lon": 137.1384685,
+  "osm": "https://www.openstreetmap.org/way/795951187"
+ },
+ {
+  "id": "michinoeki:mlit:23-cdf44144",
+  "name": "したら",
+  "lat": 35.0641479,
+  "lon": 137.5490011,
+  "osm": "https://www.openstreetmap.org/way/973062620"
+ },
+ {
+  "id": "michinoeki:mlit:23-e36b6e12",
+  "name": "とよはし",
+  "lat": 34.6956905,
+  "lon": 137.4164035,
+  "osm": "https://www.openstreetmap.org/relation/9570659"
+ },
+ {
+  "id": "michinoeki:mlit:23-e6978e2c",
+  "name": "伊良湖クリスタルポルト",
+  "lat": 34.5834745,
+  "lon": 137.0203679,
+  "osm": "https://www.openstreetmap.org/way/441602361"
+ },
+ {
+  "id": "michinoeki:mlit:23-f5478e57",
+  "name": "にしお岡ノ山",
+  "lat": 34.8766856,
+  "lon": 137.0821207,
+  "osm": "https://www.openstreetmap.org/way/163062623"
+ },
+ {
+  "id": "michinoeki:mlit:23-fab67e52",
+  "name": "もっくる新城",
+  "lat": 34.917452,
+  "lon": 137.5335232,
+  "osm": "https://www.openstreetmap.org/way/997266227"
+ },
+ {
+  "id": "michinoeki:mlit:23-fcbe90d5",
+  "name": "鳳来三河三石",
+  "lat": 34.902607,
+  "lon": 137.6135447,
+  "osm": "https://www.openstreetmap.org/node/667222643"
+ },
+ {
+  "id": "michinoeki:mlit:24-0bcb9500",
+  "name": "熊野・花の窟",
+  "lat": 33.8789412,
+  "lon": 136.0922532,
+  "osm": "https://www.openstreetmap.org/way/712485888"
+ },
+ {
+  "id": "michinoeki:mlit:24-0be3f36a",
+  "name": "熊野・板屋九郎兵衛の里",
+  "lat": 33.8764445,
+  "lon": 135.9156036,
+  "osm": "https://www.openstreetmap.org/way/1461782171"
+ },
+ {
+  "id": "michinoeki:mlit:24-0ed02b47",
+  "name": "パーク七里御浜",
+  "lat": 33.8044566,
+  "lon": 136.0434642,
+  "osm": "https://www.openstreetmap.org/way/712485287"
+ },
+ {
+  "id": "michinoeki:mlit:24-10840dad",
+  "name": "関宿",
+  "lat": 34.8494174,
+  "lon": 136.393014,
+  "osm": "https://www.openstreetmap.org/way/1160085870"
+ },
+ {
+  "id": "michinoeki:mlit:24-1a4e092a",
+  "name": "海山",
+  "lat": 34.1023551,
+  "lon": 136.2143022,
+  "osm": "https://www.openstreetmap.org/way/215002461"
+ },
+ {
+  "id": "michinoeki:mlit:24-2ba49e39",
+  "name": "菰野",
+  "lat": 35.0136856,
+  "lon": 136.5031524,
+  "osm": "https://www.openstreetmap.org/node/5626585199"
+ },
+ {
+  "id": "michinoeki:mlit:24-2cdc4453",
+  "name": "紀宝町ウミガメ公園",
+  "lat": 33.7701481,
+  "lon": 136.028779,
+  "osm": "https://www.openstreetmap.org/way/712438472"
+ },
+ {
+  "id": "michinoeki:mlit:24-44654f49",
+  "name": "飯高駅",
+  "lat": 34.4273876,
+  "lon": 136.3320241,
+  "osm": "https://www.openstreetmap.org/node/837326162"
+ },
+ {
+  "id": "michinoeki:mlit:24-5925acba",
+  "name": "伊勢志摩",
+  "lat": 34.3589986,
+  "lon": 136.7988953,
+  "osm": "https://www.openstreetmap.org/way/441601242"
+ },
+ {
+  "id": "michinoeki:mlit:24-73e17e78",
+  "name": "紀伊長島マンボウ",
+  "lat": 34.2169516,
+  "lon": 136.3466673,
+  "osm": "https://www.openstreetmap.org/node/5371982329"
+ },
+ {
+  "id": "michinoeki:mlit:24-81b39d58",
+  "name": "津かわげ",
+  "lat": 34.7965581,
+  "lon": 136.5177981,
+  "osm": "https://www.openstreetmap.org/node/4398307891"
+ },
+ {
+  "id": "michinoeki:mlit:24-99f68146",
+  "name": "奥伊勢木つつ木館",
+  "lat": 34.3675637,
+  "lon": 136.4189888,
+  "osm": "https://www.openstreetmap.org/way/421475523"
+ },
+ {
+  "id": "michinoeki:mlit:24-b3693e92",
+  "name": "奥伊勢おおだい",
+  "lat": 34.3939504,
+  "lon": 136.4090515,
+  "osm": "https://www.openstreetmap.org/node/899108052"
+ },
+ {
+  "id": "michinoeki:mlit:24-bcbbe67e",
+  "name": "あやま",
+  "lat": 34.8447173,
+  "lon": 136.1710461,
+  "osm": "https://www.openstreetmap.org/way/557641888"
+ },
+ {
+  "id": "michinoeki:mlit:24-d1ae8728",
+  "name": "茶倉駅",
+  "lat": 34.4609438,
+  "lon": 136.3981698,
+  "osm": "https://www.openstreetmap.org/node/837326222"
+ },
+ {
+  "id": "michinoeki:mlit:24-d6aaabd9",
+  "name": "熊野きのくに",
+  "lat": 33.9598757,
+  "lon": 136.104415,
+  "osm": "https://www.openstreetmap.org/way/1462324540"
+ },
+ {
+  "id": "michinoeki:mlit:24-f75ce15c",
+  "name": "いが",
+  "lat": 34.8376268,
+  "lon": 136.2535366,
+  "osm": "https://www.openstreetmap.org/way/377129194"
+ },
+ {
+  "id": "michinoeki:mlit:24-fd8bc9db",
+  "name": "美杉",
+  "lat": 34.5115885,
+  "lon": 136.306833,
+  "osm": "https://www.openstreetmap.org/node/807652634"
+ },
+ {
+  "id": "michinoeki:mlit:25-027acf5e",
+  "name": "びわ湖大橋米プラザ",
+  "lat": 35.1243714,
+  "lon": 135.928126,
+  "osm": "https://www.openstreetmap.org/way/768891942"
+ },
+ {
+  "id": "michinoeki:mlit:25-08392b4a",
+  "name": "湖北みずどりステーション",
+  "lat": 35.446435,
+  "lon": 136.1903493,
+  "osm": "https://www.openstreetmap.org/node/4213260389"
+ },
+ {
+  "id": "michinoeki:mlit:25-0cb18fb6",
+  "name": "塩津海道あぢかまの里",
+  "lat": 35.5208025,
+  "lon": 136.1627698,
+  "osm": "https://www.openstreetmap.org/way/1169248776"
+ },
+ {
+  "id": "michinoeki:mlit:25-1dae82bc",
+  "name": "妹子の郷",
+  "lat": 35.159803,
+  "lon": 135.9013901,
+  "osm": "https://www.openstreetmap.org/way/480043338"
+ },
+ {
+  "id": "michinoeki:mlit:25-1df4c8ce",
+  "name": "くつき新本陣",
+  "lat": 35.3510769,
+  "lon": 135.9155809,
+  "osm": "https://www.openstreetmap.org/way/1282537782"
+ },
+ {
+  "id": "michinoeki:mlit:25-4e217e5d",
+  "name": "藤樹の里あどがわ",
+  "lat": 35.3263798,
+  "lon": 136.0295604,
+  "osm": "https://www.openstreetmap.org/node/4607213932"
+ },
+ {
+  "id": "michinoeki:mlit:25-578a50ca",
+  "name": "近江母の郷",
+  "lat": 35.342978,
+  "lon": 136.2774105,
+  "osm": "https://www.openstreetmap.org/node/13860005401"
+ },
+ {
+  "id": "michinoeki:mlit:25-6ec36cc8",
+  "name": "奥永源寺 渓流の里",
+  "lat": 35.1054881,
+  "lon": 136.3718908,
+  "osm": "https://www.openstreetmap.org/way/619181045"
+ },
+ {
+  "id": "michinoeki:mlit:25-7d9a6b83",
+  "name": "浅井三姉妹の郷",
+  "lat": 35.4297997,
+  "lon": 136.306478,
+  "osm": "https://www.openstreetmap.org/node/4618266595"
+ },
+ {
+  "id": "michinoeki:mlit:25-83f7e4ea",
+  "name": "マキノ追坂峠",
+  "lat": 35.4817745,
+  "lon": 136.0827995,
+  "osm": "https://www.openstreetmap.org/way/1232541342"
+ },
+ {
+  "id": "michinoeki:mlit:25-89c88ec8",
+  "name": "東近江市あいとうマーガレットステーション",
+  "lat": 35.10961,
+  "lon": 136.2587073,
+  "osm": "https://www.openstreetmap.org/node/4279875824"
+ },
+ {
+  "id": "michinoeki:mlit:25-9bad3b06",
+  "name": "竜王かがみの里",
+  "lat": 35.0855963,
+  "lon": 136.0790245,
+  "osm": "https://www.openstreetmap.org/way/548714562"
+ },
+ {
+  "id": "michinoeki:mlit:25-c60c7881",
+  "name": "せせらぎの里こうら",
+  "lat": 35.2017731,
+  "lon": 136.275481,
+  "osm": "https://www.openstreetmap.org/node/4279852880"
+ },
+ {
+  "id": "michinoeki:mlit:25-d6ed7f4b",
+  "name": "あいの土山",
+  "lat": 34.9279588,
+  "lon": 136.2958971,
+  "osm": "https://www.openstreetmap.org/way/808828981"
+ },
+ {
+  "id": "michinoeki:mlit:25-f87d5637",
+  "name": "草津",
+  "lat": 35.0701761,
+  "lon": 135.938853,
+  "osm": "https://www.openstreetmap.org/way/1060347729"
+ },
+ {
+  "id": "michinoeki:mlit:26-0cd1411e",
+  "name": "瑞穂の里・さらびき",
+  "lat": 35.1673164,
+  "lon": 135.3613977,
+  "osm": "https://www.openstreetmap.org/way/365491749"
+ },
+ {
+  "id": "michinoeki:mlit:26-27b7c3a8",
+  "name": "丹波マーケス",
+  "lat": 35.1547083,
+  "lon": 135.4286924,
+  "osm": "https://www.openstreetmap.org/node/523596144"
+ },
+ {
+  "id": "michinoeki:mlit:26-358f2f56",
+  "name": "てんきてんき丹後",
+  "lat": 35.7389698,
+  "lon": 135.105286,
+  "osm": "https://www.openstreetmap.org/node/602410298"
+ },
+ {
+  "id": "michinoeki:mlit:26-4a423274",
+  "name": "スプリングスひよし",
+  "lat": 35.1527837,
+  "lon": 135.5158304,
+  "osm": "https://www.openstreetmap.org/node/11909613682"
+ },
+ {
+  "id": "michinoeki:mlit:26-509caeb0",
+  "name": "ウッディー京北",
+  "lat": 35.1559156,
+  "lon": 135.6333166,
+  "osm": "https://www.openstreetmap.org/way/1520188246"
+ },
+ {
+  "id": "michinoeki:mlit:26-565fa1ae",
+  "name": "海の京都 宮津",
+  "lat": 35.538205,
+  "lon": 135.1942581,
+  "osm": "https://www.openstreetmap.org/node/5302145652"
+ },
+ {
+  "id": "michinoeki:mlit:26-59eda179",
+  "name": "美山ふれあい広場",
+  "lat": 35.2770463,
+  "lon": 135.5881103,
+  "osm": "https://www.openstreetmap.org/way/429017251"
+ },
+ {
+  "id": "michinoeki:mlit:26-5dc5f145",
+  "name": "和",
+  "lat": 35.2702468,
+  "lon": 135.3975618,
+  "osm": "https://www.openstreetmap.org/way/1012394892"
+ },
+ {
+  "id": "michinoeki:mlit:26-6c5d4cb0",
+  "name": "ガレリアかめおか",
+  "lat": 35.0151288,
+  "lon": 135.5669049,
+  "osm": "https://www.openstreetmap.org/way/416313142"
+ },
+ {
+  "id": "michinoeki:mlit:26-7b3ebe49",
+  "name": "くみはまSANKAIKAN",
+  "lat": 35.6304493,
+  "lon": 134.9317564,
+  "osm": "https://www.openstreetmap.org/way/441948832"
+ },
+ {
+  "id": "michinoeki:mlit:26-880fb4bc",
+  "name": "お茶の京都 みなみやましろ村",
+  "lat": 34.7651481,
+  "lon": 136.0245076,
+  "osm": "https://www.openstreetmap.org/node/4596181289"
+ },
+ {
+  "id": "michinoeki:mlit:26-9a0c0975",
+  "name": "京丹波 味夢の里",
+  "lat": 35.1563026,
+  "lon": 135.4166222,
+  "osm": null
+ },
+ {
+  "id": "michinoeki:mlit:26-ad8c9d65",
+  "name": "シルクのまち かや",
+  "lat": 35.4815363,
+  "lon": 135.0936575,
+  "osm": "https://www.openstreetmap.org/node/980527275"
+ },
+ {
+  "id": "michinoeki:mlit:26-b82d19ee",
+  "name": "舞鶴港とれとれセンター",
+  "lat": 35.4501789,
+  "lon": 135.3147692,
+  "osm": "https://www.openstreetmap.org/way/1032050469"
+ },
+ {
+  "id": "michinoeki:mlit:26-c99e0be1",
+  "name": "農匠の郷やくの",
+  "lat": 35.3383841,
+  "lon": 134.9298218,
+  "osm": "https://www.openstreetmap.org/way/666436165"
+ },
+ {
+  "id": "michinoeki:mlit:26-cec5128d",
+  "name": "舟屋の里伊根",
+  "lat": 35.6746723,
+  "lon": 135.2914552,
+  "osm": "https://www.openstreetmap.org/way/435212369"
+ },
+ {
+  "id": "michinoeki:mlit:26-ec708179",
+  "name": "丹後王国「食のみやこ」",
+  "lat": 35.6745722,
+  "lon": 135.0685027,
+  "osm": "https://www.openstreetmap.org/way/368706631"
+ },
+ {
+  "id": "michinoeki:mlit:26-edac7928",
+  "name": "京都新光悦村",
+  "lat": 35.1242205,
+  "lon": 135.4826398,
+  "osm": "https://www.openstreetmap.org/way/46149256"
+ },
+ {
+  "id": "michinoeki:mlit:27-085cc01f",
+  "name": "奥河内くろまろの郷",
+  "lat": 34.4357196,
+  "lon": 135.5510846,
+  "osm": "https://www.openstreetmap.org/way/754214901"
+ },
+ {
+  "id": "michinoeki:mlit:27-3372e7e1",
+  "name": "みさき",
+  "lat": 34.3256094,
+  "lon": 135.1741641,
+  "osm": "https://www.openstreetmap.org/way/712447458"
+ },
+ {
+  "id": "michinoeki:mlit:27-69f560ef",
+  "name": "かなん",
+  "lat": 34.4782298,
+  "lon": 135.6173935,
+  "osm": "https://www.openstreetmap.org/way/60745854"
+ },
+ {
+  "id": "michinoeki:mlit:27-79955291",
+  "name": "能勢（くりの郷）",
+  "lat": 34.9566505,
+  "lon": 135.4015189,
+  "osm": "https://www.openstreetmap.org/way/518383140"
+ },
+ {
+  "id": "michinoeki:mlit:27-7a752569",
+  "name": "いずみ山愛の里",
+  "lat": 34.4232696,
+  "lon": 135.4830014,
+  "osm": "https://www.openstreetmap.org/node/2276910891"
+ },
+ {
+  "id": "michinoeki:mlit:27-88285365",
+  "name": "愛彩ランド",
+  "lat": 34.4222904,
+  "lon": 135.4260984,
+  "osm": "https://www.openstreetmap.org/node/2276908303"
+ },
+ {
+  "id": "michinoeki:mlit:27-af174332",
+  "name": "ちはやあかさか",
+  "lat": 34.4641559,
+  "lon": 135.6260602,
+  "osm": "https://www.openstreetmap.org/way/60621677"
+ },
+ {
+  "id": "michinoeki:mlit:27-c7fb3c25",
+  "name": "近つ飛鳥の里太子",
+  "lat": 34.5165732,
+  "lon": 135.6586369,
+  "osm": "https://www.openstreetmap.org/way/41168890"
+ },
+ {
+  "id": "michinoeki:mlit:27-cb3b8f06",
+  "name": "しらとりの郷・羽曳野",
+  "lat": 34.5331061,
+  "lon": 135.5877608,
+  "osm": "https://www.openstreetmap.org/node/3097150689"
+ },
+ {
+  "id": "michinoeki:mlit:27-fa6552d2",
+  "name": "とっとパーク小島",
+  "lat": 34.3148069,
+  "lon": 135.100544,
+  "osm": "https://www.openstreetmap.org/way/442753626"
+ },
+ {
+  "id": "michinoeki:mlit:28-1c714326",
+  "name": "あいおい白龍城",
+  "lat": 34.8042214,
+  "lon": 134.4610932,
+  "osm": "https://www.openstreetmap.org/way/481775729"
+ },
+ {
+  "id": "michinoeki:mlit:28-2a105999",
+  "name": "あゆの里 矢田川",
+  "lat": 35.5563747,
+  "lon": 134.5704867,
+  "osm": "https://www.openstreetmap.org/way/556390352"
+ },
+ {
+  "id": "michinoeki:mlit:28-2d962357",
+  "name": "村岡ファームガーデン",
+  "lat": 35.461815,
+  "lon": 134.602921,
+  "osm": "https://www.openstreetmap.org/node/2923572152"
+ },
+ {
+  "id": "michinoeki:mlit:28-3011f1a2",
+  "name": "みき",
+  "lat": 34.7871734,
+  "lon": 134.9773358,
+  "osm": "https://www.openstreetmap.org/way/1346579698"
+ },
+ {
+  "id": "michinoeki:mlit:28-3d697f67",
+  "name": "はが",
+  "lat": 35.2017243,
+  "lon": 134.5222615,
+  "osm": "https://www.openstreetmap.org/node/2923572139"
+ },
+ {
+  "id": "michinoeki:mlit:28-43cd946b",
+  "name": "あまるべ",
+  "lat": 35.6493477,
+  "lon": 134.5599476,
+  "osm": "https://www.openstreetmap.org/way/436846897"
+ },
+ {
+  "id": "michinoeki:mlit:28-44740a84",
+  "name": "みつ",
+  "lat": 34.779865,
+  "lon": 134.523407,
+  "osm": "https://www.openstreetmap.org/node/2923572141"
+ },
+ {
+  "id": "michinoeki:mlit:28-46d392c7",
+  "name": "但馬楽座",
+  "lat": 35.379303,
+  "lon": 134.78392,
+  "osm": "https://www.openstreetmap.org/node/2923572149"
+ },
+ {
+  "id": "michinoeki:mlit:28-5eb5d6bf",
+  "name": "但馬のまほろば",
+  "lat": 35.3118452,
+  "lon": 134.8699512,
+  "osm": "https://www.openstreetmap.org/way/500376662"
+ },
+ {
+  "id": "michinoeki:mlit:28-62db7e3b",
+  "name": "神戸フルーツ・フラワーパーク大沢",
+  "lat": 34.8499423,
+  "lon": 135.1910507,
+  "osm": "https://www.openstreetmap.org/node/13157190248"
+ },
+ {
+  "id": "michinoeki:mlit:28-67ec32a9",
+  "name": "銀の馬車道・神河",
+  "lat": 35.0916094,
+  "lon": 134.7780268,
+  "osm": "https://www.openstreetmap.org/way/273499572"
+ },
+ {
+  "id": "michinoeki:mlit:28-7236d27c",
+  "name": "あおがき",
+  "lat": 35.2413786,
+  "lon": 135.0095124,
+  "osm": "https://www.openstreetmap.org/way/1080673239"
+ },
+ {
+  "id": "michinoeki:mlit:28-746cc129",
+  "name": "とうじょう",
+  "lat": 34.8941753,
+  "lon": 135.0756764,
+  "osm": "https://www.openstreetmap.org/node/2923572138"
+ },
+ {
+  "id": "michinoeki:mlit:28-74d6d953",
+  "name": "杉原紙の里・多可",
+  "lat": 35.188923,
+  "lon": 134.93013,
+  "osm": "https://www.openstreetmap.org/node/2923572128"
+ },
+ {
+  "id": "michinoeki:mlit:28-7894c25b",
+  "name": "フレッシュあさご",
+  "lat": 35.213132,
+  "lon": 134.7943351,
+  "osm": "https://www.openstreetmap.org/way/444136276"
+ },
+ {
+  "id": "michinoeki:mlit:28-98b7bebf",
+  "name": "みなみ波賀",
+  "lat": 35.1485084,
+  "lon": 134.5399508,
+  "osm": "https://www.openstreetmap.org/way/216812351"
+ },
+ {
+  "id": "michinoeki:mlit:28-a4a029f0",
+  "name": "ちくさ",
+  "lat": 35.1079817,
+  "lon": 134.4417499,
+  "osm": "https://www.openstreetmap.org/node/2923572137"
+ },
+ {
+  "id": "michinoeki:mlit:28-a9057b95",
+  "name": "あわじ",
+  "lat": 34.6018756,
+  "lon": 135.0085696,
+  "osm": "https://www.openstreetmap.org/way/642757201"
+ },
+ {
+  "id": "michinoeki:mlit:28-ba9c0902",
+  "name": "しんぐう",
+  "lat": 34.9222891,
+  "lon": 134.5371722,
+  "osm": "https://www.openstreetmap.org/node/2923572136"
+ },
+ {
+  "id": "michinoeki:mlit:28-c3bca71e",
+  "name": "山田錦発祥のまち・多可",
+  "lat": 35.0592009,
+  "lon": 134.9183828,
+  "osm": "https://www.openstreetmap.org/way/865587843"
+ },
+ {
+  "id": "michinoeki:mlit:28-ca938988",
+  "name": "福良",
+  "lat": 34.2555643,
+  "lon": 134.7192136,
+  "osm": "https://www.openstreetmap.org/node/2923572155"
+ },
+ {
+  "id": "michinoeki:mlit:28-d59e290b",
+  "name": "山陰海岸ジオパーク浜坂の郷",
+  "lat": 35.6101717,
+  "lon": 134.4697312,
+  "osm": "https://www.openstreetmap.org/way/899675488"
+ },
+ {
+  "id": "michinoeki:mlit:28-d678f9be",
+  "name": "北はりまエコミュージアム",
+  "lat": 35.0076938,
+  "lon": 134.9871667,
+  "osm": "https://www.openstreetmap.org/node/2923572150"
+ },
+ {
+  "id": "michinoeki:mlit:28-e20e3c84",
+  "name": "うずしお",
+  "lat": 34.2425574,
+  "lon": 134.6602265,
+  "osm": "https://www.openstreetmap.org/way/442750132"
+ },
+ {
+  "id": "michinoeki:mlit:28-e3f9f081",
+  "name": "やぶ",
+  "lat": 35.3822665,
+  "lon": 134.8159129,
+  "osm": "https://www.openstreetmap.org/node/2923572143"
+ },
+ {
+  "id": "michinoeki:mlit:28-e522ce94",
+  "name": "淡河",
+  "lat": 34.8133427,
+  "lon": 135.0971154,
+  "osm": "https://www.openstreetmap.org/node/2700836584"
+ },
+ {
+  "id": "michinoeki:mlit:28-ee24be4c",
+  "name": "あさご",
+  "lat": 35.2470254,
+  "lon": 134.8039356,
+  "osm": "https://www.openstreetmap.org/node/2923572130"
+ },
+ {
+  "id": "michinoeki:mlit:28-f183f13e",
+  "name": "東浦ターミナルパーク",
+  "lat": 34.5374369,
+  "lon": 134.9923961,
+  "osm": "https://www.openstreetmap.org/node/2923572153"
+ },
+ {
+  "id": "michinoeki:mlit:28-f3d9ab58",
+  "name": "宿場町ひらふく",
+  "lat": 35.0444854,
+  "lon": 134.3694702,
+  "osm": "https://www.openstreetmap.org/way/280452765"
+ },
+ {
+  "id": "michinoeki:mlit:28-fbc06233",
+  "name": "神鍋高原",
+  "lat": 35.4991455,
+  "lon": 134.6748362,
+  "osm": "https://www.openstreetmap.org/way/715072006"
+ },
+ {
+  "id": "michinoeki:mlit:28-fc52c3aa",
+  "name": "ハチ北",
+  "lat": 35.4113215,
+  "lon": 134.5998988,
+  "osm": "https://www.openstreetmap.org/way/829708810"
+ },
+ {
+  "id": "michinoeki:mlit:28-ff3e58d9",
+  "name": "ようか但馬蔵",
+  "lat": 35.3940262,
+  "lon": 134.7424437,
+  "osm": "https://www.openstreetmap.org/node/13649082802"
+ },
+ {
+  "id": "michinoeki:mlit:28-ff7af45d",
+  "name": "播磨いちのみや",
+  "lat": 35.0882975,
+  "lon": 134.5880456,
+  "osm": "https://www.openstreetmap.org/way/1511499262"
+ },
+ {
+  "id": "michinoeki:mlit:28-ff92bf13",
+  "name": "いながわ",
+  "lat": 34.9193628,
+  "lon": 135.3517983,
+  "osm": "https://www.openstreetmap.org/way/129996248"
+ },
+ {
+  "id": "michinoeki:mlit:29-00f27cd0",
+  "name": "大和路へぐり",
+  "lat": 34.6232732,
+  "lon": 135.7063308,
+  "osm": "https://www.openstreetmap.org/way/310662819"
+ },
+ {
+  "id": "michinoeki:mlit:29-36a2ef48",
+  "name": "かつらぎ",
+  "lat": 34.4947559,
+  "lon": 135.7041626,
+  "osm": "https://www.openstreetmap.org/way/864497473"
+ },
+ {
+  "id": "michinoeki:mlit:29-658f4261",
+  "name": "レスティ唐古・鍵",
+  "lat": 34.5713464,
+  "lon": 135.7975062,
+  "osm": "https://www.openstreetmap.org/way/589752493"
+ },
+ {
+  "id": "michinoeki:mlit:29-70498f68",
+  "name": "クロスウェイなかまち",
+  "lat": 34.6693048,
+  "lon": 135.7543316,
+  "osm": "https://www.openstreetmap.org/way/1343222275"
+ },
+ {
+  "id": "michinoeki:mlit:29-83d4bd0f",
+  "name": "吉野路 上北山",
+  "lat": 34.1393148,
+  "lon": 136.0000697,
+  "osm": "https://www.openstreetmap.org/way/543530935"
+ },
+ {
+  "id": "michinoeki:mlit:29-89366656",
+  "name": "針Ｔ・Ｒ・Ｓ",
+  "lat": 34.6101265,
+  "lon": 135.9631104,
+  "osm": "https://www.openstreetmap.org/way/376782611"
+ },
+ {
+  "id": "michinoeki:mlit:29-90e93ce1",
+  "name": "杉の湯 川上",
+  "lat": 34.3371156,
+  "lon": 135.9550053,
+  "osm": "https://www.openstreetmap.org/way/711989004"
+ },
+ {
+  "id": "michinoeki:mlit:29-976ddef8",
+  "name": "吉野路 黒滝",
+  "lat": 34.3060263,
+  "lon": 135.8232316,
+  "osm": "https://www.openstreetmap.org/way/712475134"
+ },
+ {
+  "id": "michinoeki:mlit:29-ae6b3ae6",
+  "name": "ふたかみパーク當麻",
+  "lat": 34.526732,
+  "lon": 135.6930231,
+  "osm": "https://www.openstreetmap.org/way/998325444"
+ },
+ {
+  "id": "michinoeki:mlit:29-b743f579",
+  "name": "宇陀路室生",
+  "lat": 34.5770068,
+  "lon": 136.0347345,
+  "osm": "https://www.openstreetmap.org/way/998325445"
+ },
+ {
+  "id": "michinoeki:mlit:29-c2e64fb4",
+  "name": "吉野路 大塔",
+  "lat": 34.2143385,
+  "lon": 135.7326436,
+  "osm": "https://www.openstreetmap.org/way/565464713"
+ },
+ {
+  "id": "michinoeki:mlit:29-c66df383",
+  "name": "伊勢本街道 御杖",
+  "lat": 34.5155667,
+  "lon": 136.1999098,
+  "osm": "https://www.openstreetmap.org/way/425947728"
+ },
+ {
+  "id": "michinoeki:mlit:29-d2a1446b",
+  "name": "十津川郷",
+  "lat": 33.9882608,
+  "lon": 135.7940387,
+  "osm": "https://www.openstreetmap.org/way/598982675"
+ },
+ {
+  "id": "michinoeki:mlit:29-e9ac4a31",
+  "name": "吉野路 大淀ｉセンター",
+  "lat": 34.4123716,
+  "lon": 135.7973363,
+  "osm": "https://www.openstreetmap.org/way/998325443"
+ },
+ {
+  "id": "michinoeki:mlit:30-06782ae6",
+  "name": "おくとろ",
+  "lat": 33.9392554,
+  "lon": 135.9463404,
+  "osm": "https://www.openstreetmap.org/way/214540614"
+ },
+ {
+  "id": "michinoeki:mlit:30-0865fca6",
+  "name": "明恵ふるさと館",
+  "lat": 34.0541389,
+  "lon": 135.262727,
+  "osm": "https://www.openstreetmap.org/way/712482102"
+ },
+ {
+  "id": "michinoeki:mlit:30-0cd83876",
+  "name": "青洲の里",
+  "lat": 34.2808092,
+  "lon": 135.441982,
+  "osm": "https://www.openstreetmap.org/way/712453822"
+ },
+ {
+  "id": "michinoeki:mlit:30-285cba2b",
+  "name": "瀞峡街道熊野川",
+  "lat": 33.7904791,
+  "lon": 135.8965816,
+  "osm": "https://www.openstreetmap.org/way/310757767"
+ },
+ {
+  "id": "michinoeki:mlit:30-2a0044ba",
+  "name": "イノブータンランド・すさみ",
+  "lat": 33.5203528,
+  "lon": 135.5455065,
+  "osm": "https://www.openstreetmap.org/way/442767710"
+ },
+ {
+  "id": "michinoeki:mlit:30-2c5e4fa6",
+  "name": "くしもと橋杭岩",
+  "lat": 33.4877226,
+  "lon": 135.7943269,
+  "osm": "https://www.openstreetmap.org/way/483464791"
+ },
+ {
+  "id": "michinoeki:mlit:30-2f2e6658",
+  "name": "San Pin  中津",
+  "lat": 33.9503035,
+  "lon": 135.2632887,
+  "osm": "https://www.openstreetmap.org/node/4459929438"
+ },
+ {
+  "id": "michinoeki:mlit:30-3567dbce",
+  "name": "田辺市龍神ごまさんスカイタワー",
+  "lat": 34.0612988,
+  "lon": 135.5643822,
+  "osm": null
+ },
+ {
+  "id": "michinoeki:mlit:30-39546a3a",
+  "name": "くちくまの",
+  "lat": 33.6915559,
+  "lon": 135.4142228,
+  "osm": "https://www.openstreetmap.org/way/442764023"
+ },
+ {
+  "id": "michinoeki:mlit:30-45a50fcb",
+  "name": "ねごろ歴史の丘",
+  "lat": 34.2869999,
+  "lon": 135.3112976,
+  "osm": "https://www.openstreetmap.org/way/712449912"
+ },
+ {
+  "id": "michinoeki:mlit:30-51c32879",
+  "name": "瀧之拝太郎",
+  "lat": 33.6016077,
+  "lon": 135.7658558,
+  "osm": "https://www.openstreetmap.org/way/712436951"
+ },
+ {
+  "id": "michinoeki:mlit:30-601ec9d9",
+  "name": "椿はなの湯",
+  "lat": 33.6033458,
+  "lon": 135.3918861,
+  "osm": "https://www.openstreetmap.org/way/442765607"
+ },
+ {
+  "id": "michinoeki:mlit:30-621e00b8",
+  "name": "一枚岩",
+  "lat": 33.5456335,
+  "lon": 135.7204595,
+  "osm": "https://www.openstreetmap.org/way/712158896"
+ },
+ {
+  "id": "michinoeki:mlit:30-622b042f",
+  "name": "なち",
+  "lat": 33.6444553,
+  "lon": 135.9363981,
+  "osm": "https://www.openstreetmap.org/way/690153950"
+ },
+ {
+  "id": "michinoeki:mlit:30-641e006d",
+  "name": "たいじ",
+  "lat": 33.5924416,
+  "lon": 135.9337441,
+  "osm": "https://www.openstreetmap.org/way/712085617"
+ },
+ {
+  "id": "michinoeki:mlit:30-66c0312a",
+  "name": "すさみ",
+  "lat": 33.5057205,
+  "lon": 135.599723,
+  "osm": "https://www.openstreetmap.org/way/442770513"
+ },
+ {
+  "id": "michinoeki:mlit:30-67145908",
+  "name": "あらぎの里",
+  "lat": 34.0929108,
+  "lon": 135.4127897,
+  "osm": "https://www.openstreetmap.org/node/2279190018"
+ },
+ {
+  "id": "michinoeki:mlit:30-6cbd3745",
+  "name": "紀州備長炭記念公園",
+  "lat": 33.8032948,
+  "lon": 135.4271146,
+  "osm": "https://www.openstreetmap.org/way/712477500"
+ },
+ {
+  "id": "michinoeki:mlit:30-70fed9f5",
+  "name": "虫喰岩",
+  "lat": 33.5394637,
+  "lon": 135.8264443,
+  "osm": "https://www.openstreetmap.org/way/712435359"
+ },
+ {
+  "id": "michinoeki:mlit:30-809bc0f1",
+  "name": "龍神",
+  "lat": 33.965754,
+  "lon": 135.5645997,
+  "osm": "https://www.openstreetmap.org/node/887756587"
+ },
+ {
+  "id": "michinoeki:mlit:30-862cf8e4",
+  "name": "みなべうめ振興館",
+  "lat": 33.7909265,
+  "lon": 135.3275479,
+  "osm": "https://www.openstreetmap.org/way/442762145"
+ },
+ {
+  "id": "michinoeki:mlit:30-8e5eedf5",
+  "name": "志原海岸",
+  "lat": 33.5705413,
+  "lon": 135.4312037,
+  "osm": "https://www.openstreetmap.org/way/442767148"
+ },
+ {
+  "id": "michinoeki:mlit:30-97674e95",
+  "name": "しらまの里",
+  "lat": 34.0150391,
+  "lon": 135.3344627,
+  "osm": "https://www.openstreetmap.org/node/12595857877"
+ },
+ {
+  "id": "michinoeki:mlit:30-97bb871e",
+  "name": "水の郷日高川 龍游",
+  "lat": 33.8951857,
+  "lon": 135.4395395,
+  "osm": "https://www.openstreetmap.org/way/1360657041"
+ },
+ {
+  "id": "michinoeki:mlit:30-c20eb83c",
+  "name": "海南サクアス",
+  "lat": 34.1282117,
+  "lon": 135.1701936,
+  "osm": "https://www.openstreetmap.org/way/1251041458"
+ },
+ {
+  "id": "michinoeki:mlit:30-d2440977",
+  "name": "しみず",
+  "lat": 34.0879601,
+  "lon": 135.4433984,
+  "osm": "https://www.openstreetmap.org/node/12595857878"
+ },
+ {
+  "id": "michinoeki:mlit:30-d2d51a34",
+  "name": "かつらぎ西",
+  "lat": 34.2977714,
+  "lon": 135.4740528,
+  "osm": "https://www.openstreetmap.org/way/678627353"
+ },
+ {
+  "id": "michinoeki:mlit:30-dc334cc9",
+  "name": "ふるさとセンター大塔",
+  "lat": 33.7427955,
+  "lon": 135.5020567,
+  "osm": "https://www.openstreetmap.org/way/712476723"
+ },
+ {
+  "id": "michinoeki:mlit:30-e1397313",
+  "name": "熊野古道中辺路",
+  "lat": 33.8122204,
+  "lon": 135.5949938,
+  "osm": "https://www.openstreetmap.org/way/998325442"
+ },
+ {
+  "id": "michinoeki:mlit:30-e52c12e4",
+  "name": "根来さくらの里",
+  "lat": 34.3116952,
+  "lon": 135.3070611,
+  "osm": "https://www.openstreetmap.org/way/442757646"
+ },
+ {
+  "id": "michinoeki:mlit:30-e6f036ef",
+  "name": "白崎海洋公園",
+  "lat": 33.9767709,
+  "lon": 135.0725333,
+  "osm": "https://www.openstreetmap.org/way/442761649"
+ },
+ {
+  "id": "michinoeki:mlit:30-eb753cb3",
+  "name": "奥熊野古道ほんぐう",
+  "lat": 33.8650403,
+  "lon": 135.7619843,
+  "osm": "https://www.openstreetmap.org/way/711998700"
+ },
+ {
+  "id": "michinoeki:mlit:30-f02e303c",
+  "name": "紀の川万葉の里",
+  "lat": 34.284603,
+  "lon": 135.4647882,
+  "osm": "https://www.openstreetmap.org/way/712459065"
+ },
+ {
+  "id": "michinoeki:mlit:30-f9460d82",
+  "name": "くしがきの里",
+  "lat": 34.3179755,
+  "lon": 135.476878,
+  "osm": "https://www.openstreetmap.org/way/712465176"
+ },
+ {
+  "id": "michinoeki:mlit:30-fea5f354",
+  "name": "柿の郷くどやま",
+  "lat": 34.2929153,
+  "lon": 135.5557304,
+  "osm": "https://www.openstreetmap.org/way/432844126"
+ },
+ {
+  "id": "michinoeki:mlit:31-2381dcb9",
+  "name": "神話の里 白うさぎ",
+  "lat": 35.5254484,
+  "lon": 134.1149772,
+  "osm": "https://www.openstreetmap.org/way/399912295"
+ },
+ {
+  "id": "michinoeki:mlit:31-246fb605",
+  "name": "はわい",
+  "lat": 35.4947408,
+  "lon": 133.8903706,
+  "osm": "https://www.openstreetmap.org/way/429765420"
+ },
+ {
+  "id": "michinoeki:mlit:31-2b15ccd3",
+  "name": "清流茶屋 かわはら",
+  "lat": 35.393579,
+  "lon": 134.2030872,
+  "osm": "https://www.openstreetmap.org/way/391756128"
+ },
+ {
+  "id": "michinoeki:mlit:31-4d2a0b5d",
+  "name": "琴の浦",
+  "lat": 35.50173,
+  "lon": 133.6578445,
+  "osm": "https://www.openstreetmap.org/way/564924367"
+ },
+ {
+  "id": "michinoeki:mlit:31-51322cf1",
+  "name": "にちなん日野川の郷",
+  "lat": 35.1705552,
+  "lon": 133.311101,
+  "osm": "https://www.openstreetmap.org/node/5553634252"
+ },
+ {
+  "id": "michinoeki:mlit:31-616c8a08",
+  "name": "はっとう",
+  "lat": 35.3663488,
+  "lon": 134.3399534,
+  "osm": "https://www.openstreetmap.org/way/462729555"
+ },
+ {
+  "id": "michinoeki:mlit:31-794a0461",
+  "name": "大栄",
+  "lat": 35.4990413,
+  "lon": 133.7618927,
+  "osm": "https://www.openstreetmap.org/way/405972044"
+ },
+ {
+  "id": "michinoeki:mlit:31-8080de73",
+  "name": "西いなば 気楽里",
+  "lat": 35.4974611,
+  "lon": 134.0535138,
+  "osm": "https://www.openstreetmap.org/way/689782537"
+ },
+ {
+  "id": "michinoeki:mlit:31-91c9c487",
+  "name": "きなんせ岩美",
+  "lat": 35.5675231,
+  "lon": 134.3259526,
+  "osm": "https://www.openstreetmap.org/way/445136390"
+ },
+ {
+  "id": "michinoeki:mlit:31-bd5b1d99",
+  "name": "大山恵みの里",
+  "lat": 35.5043214,
+  "lon": 133.5025652,
+  "osm": "https://www.openstreetmap.org/way/434868476"
+ },
+ {
+  "id": "michinoeki:mlit:31-bee5c520",
+  "name": "燕趙園",
+  "lat": 35.4648721,
+  "lon": 133.8927948,
+  "osm": "https://www.openstreetmap.org/way/399372842"
+ },
+ {
+  "id": "michinoeki:mlit:31-e23b1deb",
+  "name": "奥大山",
+  "lat": 35.2956761,
+  "lon": 133.4741758,
+  "osm": "https://www.openstreetmap.org/way/457158261"
+ },
+ {
+  "id": "michinoeki:mlit:31-e8c9095e",
+  "name": "ポート赤碕",
+  "lat": 35.5067897,
+  "lon": 133.6635133,
+  "osm": "https://www.openstreetmap.org/way/580919224"
+ },
+ {
+  "id": "michinoeki:mlit:31-f150d6f7",
+  "name": "犬挟",
+  "lat": 35.3292848,
+  "lon": 133.756169,
+  "osm": "https://www.openstreetmap.org/node/4965285070"
+ },
+ {
+  "id": "michinoeki:mlit:32-03de4e79",
+  "name": "むいかいち温泉",
+  "lat": 34.3531633,
+  "lon": 131.9435261,
+  "osm": "https://www.openstreetmap.org/way/492575987"
+ },
+ {
+  "id": "michinoeki:mlit:32-06bd82fe",
+  "name": "ごいせ仁摩",
+  "lat": 35.1459549,
+  "lon": 132.4129889,
+  "osm": "https://www.openstreetmap.org/way/1055293665"
+ },
+ {
+  "id": "michinoeki:mlit:32-18bb6404",
+  "name": "本庄",
+  "lat": 35.5181226,
+  "lon": 133.1365819,
+  "osm": "https://www.openstreetmap.org/way/434804718"
+ },
+ {
+  "id": "michinoeki:mlit:32-1a7b7c30",
+  "name": "グリーンロード大和",
+  "lat": 34.9680533,
+  "lon": 132.6416622,
+  "osm": "https://www.openstreetmap.org/way/442982801"
+ },
+ {
+  "id": "michinoeki:mlit:32-37719ca4",
+  "name": "邑南の里",
+  "lat": 34.8533185,
+  "lon": 132.517581,
+  "osm": null
+ },
+ {
+  "id": "michinoeki:mlit:32-39648c21",
+  "name": "津和野温泉なごみの里",
+  "lat": 34.45018,
+  "lon": 131.7607786,
+  "osm": "https://www.openstreetmap.org/node/14030134683"
+ },
+ {
+  "id": "michinoeki:mlit:32-3c7f2526",
+  "name": "キララ多伎",
+  "lat": 35.2906038,
+  "lon": 132.6322975,
+  "osm": "https://www.openstreetmap.org/node/4138195636"
+ },
+ {
+  "id": "michinoeki:mlit:32-3ce835c6",
+  "name": "広瀬・富田城",
+  "lat": 35.3683293,
+  "lon": 133.1806908,
+  "osm": "https://www.openstreetmap.org/way/422193288"
+ },
+ {
+  "id": "michinoeki:mlit:32-3d855c61",
+  "name": "サンエイト美都",
+  "lat": 34.6877777,
+  "lon": 132.0222536,
+  "osm": "https://www.openstreetmap.org/node/9081354217"
+ },
+ {
+  "id": "michinoeki:mlit:32-3eec2636",
+  "name": "あらエッサ",
+  "lat": 35.4094264,
+  "lon": 133.3125209,
+  "osm": "https://www.openstreetmap.org/way/387038356"
+ },
+ {
+  "id": "michinoeki:mlit:32-3fa6d465",
+  "name": "インフォメーションセンターかわもと",
+  "lat": 34.9660845,
+  "lon": 132.4726939,
+  "osm": "https://www.openstreetmap.org/node/4163314896"
+ },
+ {
+  "id": "michinoeki:mlit:32-412448f2",
+  "name": "頓原",
+  "lat": 35.0895523,
+  "lon": 132.7856554,
+  "osm": "https://www.openstreetmap.org/way/442983118"
+ },
+ {
+  "id": "michinoeki:mlit:32-695629c7",
+  "name": "掛合の里",
+  "lat": 35.2107227,
+  "lon": 132.8166503,
+  "osm": "https://www.openstreetmap.org/way/1472693563"
+ },
+ {
+  "id": "michinoeki:mlit:32-81763221",
+  "name": "ゆうひパーク三隅",
+  "lat": 34.8201402,
+  "lon": 131.9770827,
+  "osm": "https://www.openstreetmap.org/way/434750674"
+ },
+ {
+  "id": "michinoeki:mlit:32-8e1a1745",
+  "name": "おろちの里",
+  "lat": 35.2203071,
+  "lon": 132.9622572,
+  "osm": "https://www.openstreetmap.org/way/474621960"
+ },
+ {
+  "id": "michinoeki:mlit:32-8e884d48",
+  "name": "大社ご縁広場",
+  "lat": 35.3892945,
+  "lon": 132.6869266,
+  "osm": "https://www.openstreetmap.org/way/433745861"
+ },
+ {
+  "id": "michinoeki:mlit:32-a41a8a0d",
+  "name": "湯の川",
+  "lat": 35.3957758,
+  "lon": 132.8693884,
+  "osm": "https://www.openstreetmap.org/way/433751810"
+ },
+ {
+  "id": "michinoeki:mlit:32-aac6a851",
+  "name": "奥出雲おろちループ",
+  "lat": 35.0958035,
+  "lon": 133.1276216,
+  "osm": "https://www.openstreetmap.org/way/566057241"
+ },
+ {
+  "id": "michinoeki:mlit:32-cff627ec",
+  "name": "匹見峡",
+  "lat": 34.6432803,
+  "lon": 132.0916438,
+  "osm": "https://www.openstreetmap.org/way/1384309007"
+ },
+ {
+  "id": "michinoeki:mlit:32-d2ab64aa",
+  "name": "かきのきむら",
+  "lat": 34.4426014,
+  "lon": 131.8677531,
+  "osm": "https://www.openstreetmap.org/relation/4188026"
+ },
+ {
+  "id": "michinoeki:mlit:32-d513337a",
+  "name": "サンピコごうつ",
+  "lat": 35.0453579,
+  "lon": 132.2987162,
+  "osm": "https://www.openstreetmap.org/way/433739591"
+ },
+ {
+  "id": "michinoeki:mlit:32-d6419503",
+  "name": "ゆうひパーク浜田",
+  "lat": 34.8893881,
+  "lon": 132.0720874,
+  "osm": "https://www.openstreetmap.org/way/513964356"
+ },
+ {
+  "id": "michinoeki:mlit:32-dcfe7f28",
+  "name": "ロード銀山",
+  "lat": 35.2221288,
+  "lon": 132.5143034,
+  "osm": "https://www.openstreetmap.org/way/433743834"
+ },
+ {
+  "id": "michinoeki:mlit:32-e362751e",
+  "name": "赤来高原",
+  "lat": 34.9986142,
+  "lon": 132.7138848,
+  "osm": "https://www.openstreetmap.org/way/442982336"
+ },
+ {
+  "id": "michinoeki:mlit:32-e462a5c6",
+  "name": "酒蔵奥出雲交流館",
+  "lat": 35.227153,
+  "lon": 133.0865214,
+  "osm": "https://www.openstreetmap.org/way/1169895328"
+ },
+ {
+  "id": "michinoeki:mlit:32-f453052a",
+  "name": "シルクウェイにちはら",
+  "lat": 34.5531454,
+  "lon": 131.8072646,
+  "osm": "https://www.openstreetmap.org/way/434749646"
+ },
+ {
+  "id": "michinoeki:mlit:32-feb95690",
+  "name": "秋鹿なぎさ公園",
+  "lat": 35.4745717,
+  "lon": 132.950667,
+  "osm": "https://www.openstreetmap.org/way/433755169"
+ },
+ {
+  "id": "michinoeki:mlit:33-0bcc2395",
+  "name": "醍醐の里",
+  "lat": 34.9913242,
+  "lon": 133.7254578,
+  "osm": "https://www.openstreetmap.org/way/370568077"
+ },
+ {
+  "id": "michinoeki:mlit:33-18e23e9f",
+  "name": "久米の里",
+  "lat": 35.0559903,
+  "lon": 133.922904,
+  "osm": "https://www.openstreetmap.org/way/580825247"
+ },
+ {
+  "id": "michinoeki:mlit:33-28815eb4",
+  "name": "黒井山グリーンパーク",
+  "lat": 34.6913571,
+  "lon": 134.2053169,
+  "osm": "https://www.openstreetmap.org/way/507479770"
+ },
+ {
+  "id": "michinoeki:mlit:33-2b646bd7",
+  "name": "彩菜茶屋",
+  "lat": 35.0147716,
+  "lon": 134.1509052,
+  "osm": "https://www.openstreetmap.org/node/3651191868"
+ },
+ {
+  "id": "michinoeki:mlit:33-2e21a235",
+  "name": "風の家",
+  "lat": 35.2768006,
+  "lon": 133.6235866,
+  "osm": "https://www.openstreetmap.org/way/499208812"
+ },
+ {
+  "id": "michinoeki:mlit:33-35627d00",
+  "name": "鯉が窪",
+  "lat": 34.9319958,
+  "lon": 133.3318087,
+  "osm": "https://www.openstreetmap.org/node/3846434453"
+ },
+ {
+  "id": "michinoeki:mlit:33-38348277",
+  "name": "あわくらんど",
+  "lat": 35.1800626,
+  "lon": 134.3353404,
+  "osm": "https://www.openstreetmap.org/way/391806718"
+ },
+ {
+  "id": "michinoeki:mlit:33-3d7d07f9",
+  "name": "かよう",
+  "lat": 34.816134,
+  "lon": 133.7051721,
+  "osm": "https://www.openstreetmap.org/way/709191810"
+ },
+ {
+  "id": "michinoeki:mlit:33-51998e68",
+  "name": "がいせん桜 新庄宿",
+  "lat": 35.1757417,
+  "lon": 133.5719359,
+  "osm": "https://www.openstreetmap.org/node/3846434611"
+ },
+ {
+  "id": "michinoeki:mlit:33-6d32e67d",
+  "name": "山陽道やかげ宿",
+  "lat": 34.6235778,
+  "lon": 133.5928947,
+  "osm": "https://www.openstreetmap.org/way/1361378980"
+ },
+ {
+  "id": "michinoeki:mlit:33-6f009b8a",
+  "name": "みやま公園",
+  "lat": 34.5196271,
+  "lon": 133.9272297,
+  "osm": "https://www.openstreetmap.org/way/438238874"
+ },
+ {
+  "id": "michinoeki:mlit:33-880b2534",
+  "name": "かもがわ円城",
+  "lat": 34.8928683,
+  "lon": 133.8139368,
+  "osm": "https://www.openstreetmap.org/node/3846433677"
+ },
+ {
+  "id": "michinoeki:mlit:33-93f768c9",
+  "name": "笠岡ベイファーム",
+  "lat": 34.4735556,
+  "lon": 133.4996238,
+  "osm": "https://www.openstreetmap.org/way/437037075"
+ },
+ {
+  "id": "michinoeki:mlit:33-bd1b203d",
+  "name": "蒜山高原",
+  "lat": 35.2946664,
+  "lon": 133.6679213,
+  "osm": "https://www.openstreetmap.org/relation/2166561"
+ },
+ {
+  "id": "michinoeki:mlit:33-d08f093c",
+  "name": "奥津温泉",
+  "lat": 35.2232153,
+  "lon": 133.9226999,
+  "osm": "https://www.openstreetmap.org/way/713665072"
+ },
+ {
+  "id": "michinoeki:mlit:33-d2d4e8f4",
+  "name": "一本松展望園",
+  "lat": 34.6568482,
+  "lon": 134.1663332,
+  "osm": "https://www.openstreetmap.org/way/507478002"
+ },
+ {
+  "id": "michinoeki:mlit:33-eb107eb3",
+  "name": "くめなん",
+  "lat": 34.9120894,
+  "lon": 133.9471219,
+  "osm": "https://www.openstreetmap.org/way/872059172"
+ },
+ {
+  "id": "michinoeki:mlit:34-0b191979",
+  "name": "びんご府中",
+  "lat": 34.5701606,
+  "lon": 133.2360077,
+  "osm": "https://www.openstreetmap.org/way/965666007"
+ },
+ {
+  "id": "michinoeki:mlit:34-252f602c",
+  "name": "西条のん太の酒蔵",
+  "lat": 34.4335898,
+  "lon": 132.7028599,
+  "osm": "https://www.openstreetmap.org/way/1104087374"
+ },
+ {
+  "id": "michinoeki:mlit:34-36713821",
+  "name": "ゆめランド布野",
+  "lat": 34.8557851,
+  "lon": 132.7967824,
+  "osm": "https://www.openstreetmap.org/way/442981738"
+ },
+ {
+  "id": "michinoeki:mlit:34-74650f5d",
+  "name": "湖畔の里福富",
+  "lat": 34.5325123,
+  "lon": 132.7754845,
+  "osm": "https://www.openstreetmap.org/node/3840529904"
+ },
+ {
+  "id": "michinoeki:mlit:34-77a7c943",
+  "name": "スパ羅漢",
+  "lat": 34.3893616,
+  "lon": 132.1045696,
+  "osm": "https://www.openstreetmap.org/relation/3257530"
+ },
+ {
+  "id": "michinoeki:mlit:34-85469ffd",
+  "name": "豊平どんぐり村",
+  "lat": 34.6467907,
+  "lon": 132.4429266,
+  "osm": "https://www.openstreetmap.org/node/3846434450"
+ },
+ {
+  "id": "michinoeki:mlit:34-996fe995",
+  "name": "世羅",
+  "lat": 34.5958497,
+  "lon": 133.0835896,
+  "osm": "https://www.openstreetmap.org/node/3842375903"
+ },
+ {
+  "id": "michinoeki:mlit:34-a8381cfb",
+  "name": "遊ＹＯＵさろん東城",
+  "lat": 34.8896588,
+  "lon": 133.2757765,
+  "osm": "https://www.openstreetmap.org/node/3846433676"
+ },
+ {
+  "id": "michinoeki:mlit:34-ace2178b",
+  "name": "クロスロードみつぎ",
+  "lat": 34.5116653,
+  "lon": 133.144476,
+  "osm": "https://www.openstreetmap.org/way/690871397"
+ },
+ {
+  "id": "michinoeki:mlit:34-b2860c5e",
+  "name": "みはら神明の里",
+  "lat": 34.3970939,
+  "lon": 133.1041932,
+  "osm": "https://www.openstreetmap.org/node/3840526108"
+ },
+ {
+  "id": "michinoeki:mlit:34-b75bde88",
+  "name": "たけはら",
+  "lat": 34.3438535,
+  "lon": 132.912263,
+  "osm": "https://www.openstreetmap.org/way/1117343021"
+ },
+ {
+  "id": "michinoeki:mlit:34-c515adb2",
+  "name": "たかの",
+  "lat": 35.0245715,
+  "lon": 132.8809509,
+  "osm": "https://www.openstreetmap.org/node/3846433679"
+ },
+ {
+  "id": "michinoeki:mlit:34-d0beedf5",
+  "name": "さんわ182ステーション",
+  "lat": 34.6743876,
+  "lon": 133.2998406,
+  "osm": "https://www.openstreetmap.org/node/3842375567"
+ },
+ {
+  "id": "michinoeki:mlit:34-db9793f8",
+  "name": "よがんす白竜",
+  "lat": 34.5064741,
+  "lon": 132.913885,
+  "osm": "https://www.openstreetmap.org/node/3842375568"
+ },
+ {
+  "id": "michinoeki:mlit:34-dfc8ba40",
+  "name": "アリストぬまくま",
+  "lat": 34.3948234,
+  "lon": 133.3174444,
+  "osm": "https://www.openstreetmap.org/way/436970289"
+ },
+ {
+  "id": "michinoeki:mlit:34-edcaa261",
+  "name": "舞ロードＩＣ千代田",
+  "lat": 34.6743233,
+  "lon": 132.5417598,
+  "osm": "https://www.openstreetmap.org/way/442981223"
+ },
+ {
+  "id": "michinoeki:mlit:34-ef7757f0",
+  "name": "来夢とごうち",
+  "lat": 34.5753793,
+  "lon": 132.2698477,
+  "osm": "https://www.openstreetmap.org/relation/19839101"
+ },
+ {
+  "id": "michinoeki:mlit:34-f6cdc9c9",
+  "name": "リストアステーション",
+  "lat": 34.7846109,
+  "lon": 133.0711754,
+  "osm": "https://www.openstreetmap.org/node/3842375794"
+ },
+ {
+  "id": "michinoeki:mlit:34-f74cc825",
+  "name": "北の関宿安芸高田",
+  "lat": 34.7213401,
+  "lon": 132.680992,
+  "osm": "https://www.openstreetmap.org/way/455015912"
+ },
+ {
+  "id": "michinoeki:mlit:35-013442ed",
+  "name": "仁保の郷",
+  "lat": 34.2107985,
+  "lon": 131.5593295,
+  "osm": "https://www.openstreetmap.org/way/442979476"
+ },
+ {
+  "id": "michinoeki:mlit:35-0ba3f026",
+  "name": "きらら あじす",
+  "lat": 34.012739,
+  "lon": 131.3692173,
+  "osm": "https://www.openstreetmap.org/way/442979189"
+ },
+ {
+  "id": "michinoeki:mlit:35-1c213b38",
+  "name": "サザンセトとうわ",
+  "lat": 33.9043256,
+  "lon": 132.34155,
+  "osm": "https://www.openstreetmap.org/way/442978398"
+ },
+ {
+  "id": "michinoeki:mlit:35-1ea4fd79",
+  "name": "蛍街道西ノ市",
+  "lat": 34.1977251,
+  "lon": 131.0769661,
+  "osm": "https://www.openstreetmap.org/way/363137531"
+ },
+ {
+  "id": "michinoeki:mlit:35-22b4ecc8",
+  "name": "萩しーまーと",
+  "lat": 34.4262374,
+  "lon": 131.4145241,
+  "osm": "https://www.openstreetmap.org/node/4247866953"
+ },
+ {
+  "id": "michinoeki:mlit:35-26353f99",
+  "name": "きくがわ",
+  "lat": 34.1261944,
+  "lon": 131.0319719,
+  "osm": "https://www.openstreetmap.org/way/363137530"
+ },
+ {
+  "id": "michinoeki:mlit:35-2a234d9c",
+  "name": "ハピネスふくえ",
+  "lat": 34.4341278,
+  "lon": 131.482729,
+  "osm": "https://www.openstreetmap.org/way/432750766"
+ },
+ {
+  "id": "michinoeki:mlit:35-2aa2fe08",
+  "name": "萩・さんさん三見",
+  "lat": 34.3888877,
+  "lon": 131.3220365,
+  "osm": "https://www.openstreetmap.org/way/380190458"
+ },
+ {
+  "id": "michinoeki:mlit:35-3d89c251",
+  "name": "ソレーネ周南",
+  "lat": 34.074718,
+  "lon": 131.6882024,
+  "osm": "https://www.openstreetmap.org/way/315264932"
+ },
+ {
+  "id": "michinoeki:mlit:35-5032825c",
+  "name": "ゆとりパークたまがわ",
+  "lat": 34.6484681,
+  "lon": 131.6649379,
+  "osm": "https://www.openstreetmap.org/way/572935444"
+ },
+ {
+  "id": "michinoeki:mlit:35-63e8f0dd",
+  "name": "おふく",
+  "lat": 34.2385052,
+  "lon": 131.2083892,
+  "osm": "https://www.openstreetmap.org/way/669543097"
+ },
+ {
+  "id": "michinoeki:mlit:35-67c29fae",
+  "name": "願成就温泉",
+  "lat": 34.4342447,
+  "lon": 131.769898,
+  "osm": "https://www.openstreetmap.org/way/434746983"
+ },
+ {
+  "id": "michinoeki:mlit:35-6f24ce0c",
+  "name": "ピュアラインにしき",
+  "lat": 34.2785686,
+  "lon": 131.969229,
+  "osm": "https://www.openstreetmap.org/way/492575209"
+ },
+ {
+  "id": "michinoeki:mlit:35-76aaa960",
+  "name": "センザキッチン",
+  "lat": 34.3880332,
+  "lon": 131.2035076,
+  "osm": "https://www.openstreetmap.org/way/676435265"
+ },
+ {
+  "id": "michinoeki:mlit:35-7b6224a8",
+  "name": "阿武町",
+  "lat": 34.4979475,
+  "lon": 131.4682935,
+  "osm": "https://www.openstreetmap.org/way/442407753"
+ },
+ {
+  "id": "michinoeki:mlit:35-916a0a7e",
+  "name": "うり坊の郷ｋａｔａｍａｔａ",
+  "lat": 34.4834213,
+  "lon": 131.6322174,
+  "osm": "https://www.openstreetmap.org/node/5513602143"
+ },
+ {
+  "id": "michinoeki:mlit:35-9d5156c6",
+  "name": "北浦街道 豊北",
+  "lat": 34.3106333,
+  "lon": 130.8887616,
+  "osm": "https://www.openstreetmap.org/way/325036748"
+ },
+ {
+  "id": "michinoeki:mlit:35-b00dff14",
+  "name": "あさひ",
+  "lat": 34.286468,
+  "lon": 131.4596648,
+  "osm": "https://www.openstreetmap.org/way/434742585"
+ },
+ {
+  "id": "michinoeki:mlit:35-b86c25a9",
+  "name": "上関海峡",
+  "lat": 33.8345856,
+  "lon": 132.1167263,
+  "osm": "https://www.openstreetmap.org/way/435011016"
+ },
+ {
+  "id": "michinoeki:mlit:35-e8a38ab0",
+  "name": "みとう",
+  "lat": 34.2182538,
+  "lon": 131.3441206,
+  "osm": "https://www.openstreetmap.org/way/434741284"
+ },
+ {
+  "id": "michinoeki:mlit:35-e99970ef",
+  "name": "長門峡",
+  "lat": 34.3035451,
+  "lon": 131.5764616,
+  "osm": "https://www.openstreetmap.org/way/434743815"
+ },
+ {
+  "id": "michinoeki:mlit:35-f73780d2",
+  "name": "あいお",
+  "lat": 34.0288758,
+  "lon": 131.457306,
+  "osm": "https://www.openstreetmap.org/way/442979055"
+ },
+ {
+  "id": "michinoeki:mlit:36-0ccfc3b8",
+  "name": "大歩危",
+  "lat": 33.8811831,
+  "lon": 133.7602028,
+  "osm": "https://www.openstreetmap.org/way/437443473"
+ },
+ {
+  "id": "michinoeki:mlit:36-2d1b435b",
+  "name": "にしいや",
+  "lat": 33.8888603,
+  "lon": 133.8109938,
+  "osm": "https://www.openstreetmap.org/way/304159961"
+ },
+ {
+  "id": "michinoeki:mlit:36-3631348c",
+  "name": "どなり",
+  "lat": 34.1509157,
+  "lon": 134.3524702,
+  "osm": "https://www.openstreetmap.org/way/437566883"
+ },
+ {
+  "id": "michinoeki:mlit:36-48a5dde3",
+  "name": "藍ランドうだつ",
+  "lat": 34.0669396,
+  "lon": 134.1469264,
+  "osm": "https://www.openstreetmap.org/way/27092172"
+ },
+ {
+  "id": "michinoeki:mlit:36-52f36498",
+  "name": "第九の里",
+  "lat": 34.163775,
+  "lon": 134.4990942,
+  "osm": "https://www.openstreetmap.org/way/437431960"
+ },
+ {
+  "id": "michinoeki:mlit:36-7cd40f54",
+  "name": "もみじ川温泉",
+  "lat": 33.7976534,
+  "lon": 134.4460293,
+  "osm": "https://www.openstreetmap.org/way/1472554831"
+ },
+ {
+  "id": "michinoeki:mlit:36-8c166409",
+  "name": "くるくる なると",
+  "lat": 34.1583481,
+  "lon": 134.5797945,
+  "osm": "https://www.openstreetmap.org/way/1037497928"
+ },
+ {
+  "id": "michinoeki:mlit:36-8f8af17b",
+  "name": "公方の郷なかがわ",
+  "lat": 33.9530365,
+  "lon": 134.6676817,
+  "osm": "https://www.openstreetmap.org/way/1519474666"
+ },
+ {
+  "id": "michinoeki:mlit:36-9f5012bc",
+  "name": "温泉の里神山",
+  "lat": 33.9735897,
+  "lon": 134.3675362,
+  "osm": "https://www.openstreetmap.org/way/24764340"
+ },
+ {
+  "id": "michinoeki:mlit:36-a38d4fb9",
+  "name": "三野",
+  "lat": 34.0504993,
+  "lon": 133.9323551,
+  "osm": "https://www.openstreetmap.org/node/296943963"
+ },
+ {
+  "id": "michinoeki:mlit:36-a823d6f3",
+  "name": "いたの",
+  "lat": 34.1363152,
+  "lon": 134.4739682,
+  "osm": "https://www.openstreetmap.org/way/1461675283"
+ },
+ {
+  "id": "michinoeki:mlit:36-b551c2e7",
+  "name": "ひなの里かつうら",
+  "lat": 33.9323015,
+  "lon": 134.523204,
+  "osm": "https://www.openstreetmap.org/way/1468130747"
+ },
+ {
+  "id": "michinoeki:mlit:36-bea26ece",
+  "name": "日和佐",
+  "lat": 33.7299119,
+  "lon": 134.5300259,
+  "osm": "https://www.openstreetmap.org/way/443115937"
+ },
+ {
+  "id": "michinoeki:mlit:36-c430585a",
+  "name": "鷲の里",
+  "lat": 33.863157,
+  "lon": 134.5017471,
+  "osm": "https://www.openstreetmap.org/way/1469755574"
+ },
+ {
+  "id": "michinoeki:mlit:36-c8174156",
+  "name": "宍喰温泉",
+  "lat": 33.5690986,
+  "lon": 134.3072308,
+  "osm": "https://www.openstreetmap.org/way/313767903"
+ },
+ {
+  "id": "michinoeki:mlit:36-d877517d",
+  "name": "貞光ゆうゆう館",
+  "lat": 34.0426241,
+  "lon": 134.0599328,
+  "osm": "https://www.openstreetmap.org/way/314061833"
+ },
+ {
+  "id": "michinoeki:mlit:36-ed1572ec",
+  "name": "みまの里",
+  "lat": 34.0545408,
+  "lon": 134.0572135,
+  "osm": "https://www.openstreetmap.org/way/1175540681"
+ },
+ {
+  "id": "michinoeki:mlit:37-29d83e68",
+  "name": "とよはま",
+  "lat": 34.0427701,
+  "lon": 133.6008595,
+  "osm": "https://www.openstreetmap.org/way/301207389"
+ },
+ {
+  "id": "michinoeki:mlit:37-2bf45adb",
+  "name": "小豆島ふるさと村",
+  "lat": 34.4710818,
+  "lon": 134.2360665,
+  "osm": "https://www.openstreetmap.org/way/1349134342"
+ },
+ {
+  "id": "michinoeki:mlit:37-411bd505",
+  "name": "しおのえ",
+  "lat": 34.1699738,
+  "lon": 134.0824078,
+  "osm": "https://www.openstreetmap.org/way/1174536198"
+ },
+ {
+  "id": "michinoeki:mlit:37-5bfa4afc",
+  "name": "瀬戸大橋記念公園",
+  "lat": 34.3526178,
+  "lon": 133.8261887,
+  "osm": "https://www.openstreetmap.org/node/4903751257"
+ },
+ {
+  "id": "michinoeki:mlit:37-5f97e89f",
+  "name": "ながお",
+  "lat": 34.2210853,
+  "lon": 134.1742822,
+  "osm": "https://www.openstreetmap.org/way/301209386"
+ },
+ {
+  "id": "michinoeki:mlit:37-688085e6",
+  "name": "小豆島オリーブ公園",
+  "lat": 34.472824,
+  "lon": 134.2736506,
+  "osm": "https://www.openstreetmap.org/way/251111311"
+ },
+ {
+  "id": "michinoeki:mlit:37-70f524c2",
+  "name": "みろく",
+  "lat": 34.2585011,
+  "lon": 134.2422619,
+  "osm": "https://www.openstreetmap.org/way/301206882"
+ },
+ {
+  "id": "michinoeki:mlit:37-7d863d48",
+  "name": "たからだの里さいた",
+  "lat": 34.110358,
+  "lon": 133.7982289,
+  "osm": "https://www.openstreetmap.org/way/1174259430"
+ },
+ {
+  "id": "michinoeki:mlit:37-931a2b21",
+  "name": "滝宮",
+  "lat": 34.2504685,
+  "lon": 133.9165809,
+  "osm": "https://www.openstreetmap.org/way/158687294"
+ },
+ {
+  "id": "michinoeki:mlit:37-94f12634",
+  "name": "ふれあいパークみの",
+  "lat": 34.2263871,
+  "lon": 133.7222031,
+  "osm": "https://www.openstreetmap.org/way/624778417"
+ },
+ {
+  "id": "michinoeki:mlit:37-ad70ef0e",
+  "name": "香南楽湯",
+  "lat": 34.2396162,
+  "lon": 134.0070565,
+  "osm": "https://www.openstreetmap.org/way/44120885"
+ },
+ {
+  "id": "michinoeki:mlit:37-af30ac74",
+  "name": "大坂城残石記念公園",
+  "lat": 34.5338923,
+  "lon": 134.2418608,
+  "osm": "https://www.openstreetmap.org/way/251110674"
+ },
+ {
+  "id": "michinoeki:mlit:37-b61f96d8",
+  "name": "ことひき",
+  "lat": 34.1315356,
+  "lon": 133.643352,
+  "osm": "https://www.openstreetmap.org/way/660693317"
+ },
+ {
+  "id": "michinoeki:mlit:37-e8e5b327",
+  "name": "津田の松原",
+  "lat": 34.2854933,
+  "lon": 134.2531649,
+  "osm": "https://www.openstreetmap.org/way/1429960578"
+ },
+ {
+  "id": "michinoeki:mlit:37-e941ae3c",
+  "name": "ことなみ",
+  "lat": 34.0950347,
+  "lon": 134.0079936,
+  "osm": "https://www.openstreetmap.org/node/765636967"
+ },
+ {
+  "id": "michinoeki:mlit:37-f1435ca3",
+  "name": "空の夢もみの木パーク",
+  "lat": 34.1550338,
+  "lon": 133.8219762,
+  "osm": "https://www.openstreetmap.org/node/4903751259"
+ },
+ {
+  "id": "michinoeki:mlit:37-f46f602d",
+  "name": "源平の里むれ",
+  "lat": 34.3335061,
+  "lon": 134.157046,
+  "osm": "https://www.openstreetmap.org/node/2006133535"
+ },
+ {
+  "id": "michinoeki:mlit:38-06857a87",
+  "name": "天空の郷さんさん",
+  "lat": 33.6614689,
+  "lon": 132.898398,
+  "osm": "https://www.openstreetmap.org/way/625531091"
+ },
+ {
+  "id": "michinoeki:mlit:38-0b135c82",
+  "name": "虹の森公園まつの",
+  "lat": 33.2295335,
+  "lon": 132.7100647,
+  "osm": "https://www.openstreetmap.org/way/1014591545"
+ },
+ {
+  "id": "michinoeki:mlit:38-160388f9",
+  "name": "みま",
+  "lat": 33.2861454,
+  "lon": 132.5958812,
+  "osm": "https://www.openstreetmap.org/way/441716678"
+ },
+ {
+  "id": "michinoeki:mlit:38-1e33c23d",
+  "name": "どんぶり館",
+  "lat": 33.3552605,
+  "lon": 132.5274658,
+  "osm": "https://www.openstreetmap.org/way/987595670"
+ },
+ {
+  "id": "michinoeki:mlit:38-2284b741",
+  "name": "今治市多々羅しまなみ公園",
+  "lat": 34.2543266,
+  "lon": 133.0542913,
+  "osm": "https://www.openstreetmap.org/way/162341341"
+ },
+ {
+  "id": "michinoeki:mlit:38-29230121",
+  "name": "小田の郷せせらぎ",
+  "lat": 33.5685022,
+  "lon": 132.8007212,
+  "osm": "https://www.openstreetmap.org/way/1135081904"
+ },
+ {
+  "id": "michinoeki:mlit:38-29ee1b66",
+  "name": "津島熱田温泉",
+  "lat": 33.1395046,
+  "lon": 132.5210562,
+  "osm": null
+ },
+ {
+  "id": "michinoeki:mlit:38-30961900",
+  "name": "清流の里ひじかわ",
+  "lat": 33.4608677,
+  "lon": 132.6772513,
+  "osm": "https://www.openstreetmap.org/way/1134744565"
+ },
+ {
+  "id": "michinoeki:mlit:38-490955f8",
+  "name": "霧の森",
+  "lat": 33.9239545,
+  "lon": 133.6408732,
+  "osm": "https://www.openstreetmap.org/way/631660762"
+ },
+ {
+  "id": "michinoeki:mlit:38-7233d8a4",
+  "name": "伊方きらら館",
+  "lat": 33.4808624,
+  "lon": 132.3075414,
+  "osm": "https://www.openstreetmap.org/way/437562715"
+ },
+ {
+  "id": "michinoeki:mlit:38-7454a094",
+  "name": "みかわ",
+  "lat": 33.6143038,
+  "lon": 132.9697964,
+  "osm": "https://www.openstreetmap.org/way/1134737167"
+ },
+ {
+  "id": "michinoeki:mlit:38-8100c940",
+  "name": "きなはい屋しろかわ",
+  "lat": 33.3798485,
+  "lon": 132.7494875,
+  "osm": "https://www.openstreetmap.org/way/1205855490"
+ },
+ {
+  "id": "michinoeki:mlit:38-85fcbcb7",
+  "name": "ふたみ",
+  "lat": 33.6853313,
+  "lon": 132.6341958,
+  "osm": "https://www.openstreetmap.org/node/5537507321"
+ },
+ {
+  "id": "michinoeki:mlit:38-87cd6a91",
+  "name": "ひろた",
+  "lat": 33.6408014,
+  "lon": 132.799686,
+  "osm": "https://www.openstreetmap.org/way/1135080714"
+ },
+ {
+  "id": "michinoeki:mlit:38-8fa49551",
+  "name": "よしうみいきいき館",
+  "lat": 34.1277784,
+  "lon": 133.0214642,
+  "osm": "https://www.openstreetmap.org/way/625736144"
+ },
+ {
+  "id": "michinoeki:mlit:38-936d7f4e",
+  "name": "しまなみの駅御島",
+  "lat": 34.2490764,
+  "lon": 133.0054937,
+  "osm": "https://www.openstreetmap.org/way/1211902631"
+ },
+ {
+  "id": "michinoeki:mlit:38-a97ed856",
+  "name": "佐田岬半島ミュージアム",
+  "lat": 33.4475426,
+  "lon": 132.2581163,
+  "osm": null
+ },
+ {
+  "id": "michinoeki:mlit:38-acee7d9d",
+  "name": "風早の郷風和里",
+  "lat": 33.9967218,
+  "lon": 132.7719847,
+  "osm": "https://www.openstreetmap.org/node/2210736689"
+ },
+ {
+  "id": "michinoeki:mlit:38-d7809b73",
+  "name": "今治湯ノ浦温泉",
+  "lat": 33.9928671,
+  "lon": 133.0487342,
+  "osm": "https://www.openstreetmap.org/way/436969893"
+ },
+ {
+  "id": "michinoeki:mlit:38-f1394e11",
+  "name": "伯方Ｓ・Ｃパーク",
+  "lat": 34.2027824,
+  "lon": 133.0754968,
+  "osm": "https://www.openstreetmap.org/way/714387569"
+ },
+ {
+  "id": "michinoeki:mlit:38-f24ae311",
+  "name": "広見森の三角ぼうし",
+  "lat": 33.2537971,
+  "lon": 132.6870393,
+  "osm": "https://www.openstreetmap.org/way/1332418032"
+ },
+ {
+  "id": "michinoeki:mlit:38-f26a15b0",
+  "name": "みしょうＭＩＣ",
+  "lat": 32.9589072,
+  "lon": 132.5616594,
+  "osm": "https://www.openstreetmap.org/way/437439671"
+ },
+ {
+  "id": "michinoeki:mlit:38-f8dd6964",
+  "name": "なかやま",
+  "lat": 33.6699875,
+  "lon": 132.6947641,
+  "osm": "https://www.openstreetmap.org/way/1135079864"
+ },
+ {
+  "id": "michinoeki:mlit:38-fc57a3db",
+  "name": "うわじま きさいや広場",
+  "lat": 33.2223964,
+  "lon": 132.5582805,
+  "osm": "https://www.openstreetmap.org/way/440436800"
+ },
+ {
+  "id": "michinoeki:mlit:39-17558913",
+  "name": "かわうその里すさき",
+  "lat": 33.3876172,
+  "lon": 133.2747443,
+  "osm": "https://www.openstreetmap.org/way/442742906"
+ },
+ {
+  "id": "michinoeki:mlit:39-17cc1785",
+  "name": "四万十とおわ",
+  "lat": 33.2236348,
+  "lon": 132.835222,
+  "osm": "https://www.openstreetmap.org/way/1324114227"
+ },
+ {
+  "id": "michinoeki:mlit:39-1d3b07e8",
+  "name": "まきのさんの道の駅・佐川",
+  "lat": 33.503076,
+  "lon": 133.3173807,
+  "osm": "https://www.openstreetmap.org/way/1190094426"
+ },
+ {
+  "id": "michinoeki:mlit:39-1eb61cac",
+  "name": "キラメッセ室戸",
+  "lat": 33.3067548,
+  "lon": 134.1100845,
+  "osm": "https://www.openstreetmap.org/way/442740599"
+ },
+ {
+  "id": "michinoeki:mlit:39-20d32c8c",
+  "name": "めじかの里土佐清水",
+  "lat": 32.7934758,
+  "lon": 132.8834571,
+  "osm": "https://www.openstreetmap.org/way/441711916"
+ },
+ {
+  "id": "michinoeki:mlit:39-2713588d",
+  "name": "布施ヶ坂",
+  "lat": 33.426748,
+  "lon": 133.099893,
+  "osm": "https://www.openstreetmap.org/node/329980801"
+ },
+ {
+  "id": "michinoeki:mlit:39-2d70aeb7",
+  "name": "田野駅屋",
+  "lat": 33.4300657,
+  "lon": 134.0078802,
+  "osm": "https://www.openstreetmap.org/way/437435819"
+ },
+ {
+  "id": "michinoeki:mlit:39-3cf11fac",
+  "name": "四万十大正",
+  "lat": 33.1821017,
+  "lon": 132.9716257,
+  "osm": "https://www.openstreetmap.org/way/1321817369"
+ },
+ {
+  "id": "michinoeki:mlit:39-4db0f681",
+  "name": "なぶら土佐佐賀",
+  "lat": 33.0872109,
+  "lon": 133.1016651,
+  "osm": "https://www.openstreetmap.org/way/442745238"
+ },
+ {
+  "id": "michinoeki:mlit:39-53d115f1",
+  "name": "６３３美の里",
+  "lat": 33.6435072,
+  "lon": 133.328399,
+  "osm": "https://www.openstreetmap.org/node/4782034918"
+ },
+ {
+  "id": "michinoeki:mlit:39-5e38b7a9",
+  "name": "土佐和紙工芸村",
+  "lat": 33.5735144,
+  "lon": 133.3660546,
+  "osm": "https://www.openstreetmap.org/node/4782034642"
+ },
+ {
+  "id": "michinoeki:mlit:39-68acbbc7",
+  "name": "南国風良里",
+  "lat": 33.6111627,
+  "lon": 133.6419284,
+  "osm": "https://www.openstreetmap.org/node/262311995"
+ },
+ {
+  "id": "michinoeki:mlit:39-736d51e9",
+  "name": "すくも",
+  "lat": 32.916,
+  "lon": 132.712605,
+  "osm": "https://www.openstreetmap.org/way/441713656"
+ },
+ {
+  "id": "michinoeki:mlit:39-77b5bab6",
+  "name": "なかとさ",
+  "lat": 33.3222739,
+  "lon": 133.2347326,
+  "osm": "https://www.openstreetmap.org/way/1168510071"
+ },
+ {
+  "id": "michinoeki:mlit:39-81f6dad9",
+  "name": "よって西土佐",
+  "lat": 33.1731714,
+  "lon": 132.7890665,
+  "osm": "https://www.openstreetmap.org/way/1327834051"
+ },
+ {
+  "id": "michinoeki:mlit:39-9580bda9",
+  "name": "あぐり窪川",
+  "lat": 33.2312534,
+  "lon": 133.1495719,
+  "osm": "https://www.openstreetmap.org/way/442744177"
+ },
+ {
+  "id": "michinoeki:mlit:39-9968db09",
+  "name": "大月",
+  "lat": 32.8291338,
+  "lon": 132.7094607,
+  "osm": "https://www.openstreetmap.org/way/441712504"
+ },
+ {
+  "id": "michinoeki:mlit:39-ab7b75ed",
+  "name": "大杉",
+  "lat": 33.7510315,
+  "lon": 133.6633179,
+  "osm": "https://www.openstreetmap.org/node/262309907"
+ },
+ {
+  "id": "michinoeki:mlit:39-b3e65888",
+  "name": "美良布",
+  "lat": 33.6485007,
+  "lon": 133.7828459,
+  "osm": "https://www.openstreetmap.org/node/262319247"
+ },
+ {
+  "id": "michinoeki:mlit:39-b4c8d79a",
+  "name": "土佐さめうら",
+  "lat": 33.7425039,
+  "lon": 133.5445252,
+  "osm": "https://www.openstreetmap.org/node/975758166"
+ },
+ {
+  "id": "michinoeki:mlit:39-bb4b26da",
+  "name": "大山",
+  "lat": 33.4705923,
+  "lon": 133.9442957,
+  "osm": "https://www.openstreetmap.org/way/442741063"
+ },
+ {
+  "id": "michinoeki:mlit:39-cbf04f7a",
+  "name": "やす",
+  "lat": 33.534006,
+  "lon": 133.7541791,
+  "osm": "https://www.openstreetmap.org/way/442741606"
+ },
+ {
+  "id": "michinoeki:mlit:39-d6d6b78f",
+  "name": "ゆすはら",
+  "lat": 33.3882422,
+  "lon": 132.9451612,
+  "osm": "https://www.openstreetmap.org/node/8179662717"
+ },
+ {
+  "id": "michinoeki:mlit:39-dd5259fe",
+  "name": "木の香",
+  "lat": 33.7794237,
+  "lon": 133.3074862,
+  "osm": "https://www.openstreetmap.org/node/412334544"
+ },
+ {
+  "id": "michinoeki:mlit:39-ebf7fa0f",
+  "name": "ビオスおおがた",
+  "lat": 33.0342392,
+  "lon": 133.0277737,
+  "osm": "https://www.openstreetmap.org/way/442748244"
+ },
+ {
+  "id": "michinoeki:mlit:40-0b466288",
+  "name": "うきは",
+  "lat": 33.3341892,
+  "lon": 130.8182437,
+  "osm": "https://www.openstreetmap.org/way/921172063"
+ },
+ {
+  "id": "michinoeki:mlit:40-204060dd",
+  "name": "歓遊舎ひこさん",
+  "lat": 33.5496293,
+  "lon": 130.8600536,
+  "osm": "https://www.openstreetmap.org/way/1027254229"
+ },
+ {
+  "id": "michinoeki:mlit:40-2ecd7a2e",
+  "name": "くるめ",
+  "lat": 33.3194501,
+  "lon": 130.5937234,
+  "osm": "https://www.openstreetmap.org/relation/15488621"
+ },
+ {
+  "id": "michinoeki:mlit:40-385bd0fe",
+  "name": "原鶴",
+  "lat": 33.3537014,
+  "lon": 130.7848756,
+  "osm": "https://www.openstreetmap.org/way/1080050780"
+ },
+ {
+  "id": "michinoeki:mlit:40-522536b5",
+  "name": "むなかた",
+  "lat": 33.8483854,
+  "lon": 130.5038914,
+  "osm": "https://www.openstreetmap.org/way/436863042"
+ },
+ {
+  "id": "michinoeki:mlit:40-7523e416",
+  "name": "いとだ",
+  "lat": 33.6420837,
+  "lon": 130.7652185,
+  "osm": "https://www.openstreetmap.org/way/436908948"
+ },
+ {
+  "id": "michinoeki:mlit:40-86b2ff9c",
+  "name": "しんよしとみ",
+  "lat": 33.5886822,
+  "lon": 131.1542246,
+  "osm": "https://www.openstreetmap.org/way/675372295"
+ },
+ {
+  "id": "michinoeki:mlit:40-9646654f",
+  "name": "豊前おこしかけ",
+  "lat": 33.6139959,
+  "lon": 131.1009064,
+  "osm": "https://www.openstreetmap.org/way/675373069"
+ },
+ {
+  "id": "michinoeki:mlit:40-9c92a89c",
+  "name": "うすい",
+  "lat": 33.5638967,
+  "lon": 130.713195,
+  "osm": "https://www.openstreetmap.org/way/411023736"
+ },
+ {
+  "id": "michinoeki:mlit:40-a9fa65ef",
+  "name": "筑前みなみの里",
+  "lat": 33.4673165,
+  "lon": 130.6237959,
+  "osm": "https://www.openstreetmap.org/way/1002886642"
+ },
+ {
+  "id": "michinoeki:mlit:40-b19a0c89",
+  "name": "おおとう桜街道",
+  "lat": 33.6262931,
+  "lon": 130.8451837,
+  "osm": "https://www.openstreetmap.org/way/693994985"
+ },
+ {
+  "id": "michinoeki:mlit:40-b422154c",
+  "name": "香春",
+  "lat": 33.6768236,
+  "lon": 130.8603046,
+  "osm": "https://www.openstreetmap.org/way/441581684"
+ },
+ {
+  "id": "michinoeki:mlit:40-bc065eb6",
+  "name": "おおき",
+  "lat": 33.2179953,
+  "lon": 130.4380144,
+  "osm": "https://www.openstreetmap.org/node/2275142205"
+ },
+ {
+  "id": "michinoeki:mlit:40-f8991ffb",
+  "name": "小石原",
+  "lat": 33.4652032,
+  "lon": 130.8259898,
+  "osm": "https://www.openstreetmap.org/way/441580189"
+ },
+ {
+  "id": "michinoeki:mlit:41-0bd4fa4c",
+  "name": "うれしの まるく",
+  "lat": 33.1063758,
+  "lon": 129.997863,
+  "osm": "https://www.openstreetmap.org/way/1041092977"
+ },
+ {
+  "id": "michinoeki:mlit:41-16d1f228",
+  "name": "山内",
+  "lat": 33.1916811,
+  "lon": 129.95593,
+  "osm": "https://www.openstreetmap.org/way/476875754"
+ },
+ {
+  "id": "michinoeki:mlit:41-30664ea4",
+  "name": "太良",
+  "lat": 33.0472299,
+  "lon": 130.1692861,
+  "osm": "https://www.openstreetmap.org/way/1229504115"
+ },
+ {
+  "id": "michinoeki:mlit:41-60bf7ed9",
+  "name": "伊万里",
+  "lat": 33.3135983,
+  "lon": 129.9291774,
+  "osm": "https://www.openstreetmap.org/way/704274843"
+ },
+ {
+  "id": "michinoeki:mlit:41-8f0dbcaa",
+  "name": "吉野ヶ里",
+  "lat": 33.3808579,
+  "lon": 130.3971521,
+  "osm": "https://www.openstreetmap.org/way/709186174"
+ },
+ {
+  "id": "michinoeki:mlit:41-94a49d2a",
+  "name": "厳木",
+  "lat": 33.3111199,
+  "lon": 130.0723395,
+  "osm": "https://www.openstreetmap.org/way/1402981628"
+ },
+ {
+  "id": "michinoeki:mlit:41-a84d029d",
+  "name": "しろいし",
+  "lat": 33.1772312,
+  "lon": 130.1957166,
+  "osm": "https://www.openstreetmap.org/way/975312323"
+ },
+ {
+  "id": "michinoeki:mlit:41-acf60946",
+  "name": "大和",
+  "lat": 33.3392847,
+  "lon": 130.257687,
+  "osm": "https://www.openstreetmap.org/node/5538286821"
+ },
+ {
+  "id": "michinoeki:mlit:41-de51d9e7",
+  "name": "鹿島",
+  "lat": 33.0747224,
+  "lon": 130.1454926,
+  "osm": "https://www.openstreetmap.org/way/441600111"
+ },
+ {
+  "id": "michinoeki:mlit:41-f33fc27d",
+  "name": "桃山天下市",
+  "lat": 33.5283191,
+  "lon": 129.8737622,
+  "osm": "https://www.openstreetmap.org/way/407222687"
+ },
+ {
+  "id": "michinoeki:mlit:42-14c82d4e",
+  "name": "さいかい",
+  "lat": 33.0428313,
+  "lon": 129.6960547,
+  "osm": "https://www.openstreetmap.org/way/436873493"
+ },
+ {
+  "id": "michinoeki:mlit:42-1d8b2833",
+  "name": "させぼっくす ９９",
+  "lat": 33.2014365,
+  "lon": 129.6719399,
+  "osm": "https://www.openstreetmap.org/way/1199351701"
+ },
+ {
+  "id": "michinoeki:mlit:42-285a18aa",
+  "name": "長崎街道鈴田峠",
+  "lat": 32.8852635,
+  "lon": 130.0073117,
+  "osm": "https://www.openstreetmap.org/way/1516229395"
+ },
+ {
+  "id": "michinoeki:mlit:42-648056bf",
+  "name": "松浦海のふるさと館",
+  "lat": 33.3482948,
+  "lon": 129.701848,
+  "osm": "https://www.openstreetmap.org/way/441598921"
+ },
+ {
+  "id": "michinoeki:mlit:42-92182676",
+  "name": "夕陽が丘そとめ",
+  "lat": 32.835785,
+  "lon": 129.7041198,
+  "osm": "https://www.openstreetmap.org/way/1286581717"
+ },
+ {
+  "id": "michinoeki:mlit:42-94313f6c",
+  "name": "鷹ら島",
+  "lat": 33.4336192,
+  "lon": 129.7824162,
+  "osm": "https://www.openstreetmap.org/way/434704361"
+ },
+ {
+  "id": "michinoeki:mlit:42-9e3d022b",
+  "name": "生月大橋",
+  "lat": 33.3552629,
+  "lon": 129.4337158,
+  "osm": "https://www.openstreetmap.org/way/434705041"
+ },
+ {
+  "id": "michinoeki:mlit:42-dbc63a37",
+  "name": "遣唐使ふるさと館",
+  "lat": 32.738361,
+  "lon": 128.6900284,
+  "osm": "https://www.openstreetmap.org/way/460817783"
+ },
+ {
+  "id": "michinoeki:mlit:42-ef001d85",
+  "name": "昆虫の里たびら",
+  "lat": 33.3180612,
+  "lon": 129.6026835,
+  "osm": "https://www.openstreetmap.org/way/434705275"
+ },
+ {
+  "id": "michinoeki:mlit:42-ffad8caa",
+  "name": "２５１いいもりじゃがーロード",
+  "lat": 32.7853688,
+  "lon": 130.046011,
+  "osm": "https://www.openstreetmap.org/way/1516216831"
+ },
+ {
+  "id": "michinoeki:mlit:43-0dc9c707",
+  "name": "清和文楽邑",
+  "lat": 32.6906417,
+  "lon": 131.091587,
+  "osm": "https://www.openstreetmap.org/way/160867598"
+ },
+ {
+  "id": "michinoeki:mlit:43-1bb11594",
+  "name": "小国",
+  "lat": 33.1231066,
+  "lon": 131.0647393,
+  "osm": "https://www.openstreetmap.org/way/1148771135"
+ },
+ {
+  "id": "michinoeki:mlit:43-291e87e6",
+  "name": "人吉",
+  "lat": 32.1934059,
+  "lon": 130.7893343,
+  "osm": "https://www.openstreetmap.org/way/1004372743"
+ },
+ {
+  "id": "michinoeki:mlit:43-2f266ac0",
+  "name": "七城メロンドーム",
+  "lat": 32.9803716,
+  "lon": 130.7701958,
+  "osm": "https://www.openstreetmap.org/node/13131432440"
+ },
+ {
+  "id": "michinoeki:mlit:43-39796b26",
+  "name": "有明",
+  "lat": 32.5043324,
+  "lon": 130.3054786,
+  "osm": "https://www.openstreetmap.org/way/459282747"
+ },
+ {
+  "id": "michinoeki:mlit:43-4861e285",
+  "name": "上天草さんぱーる",
+  "lat": 32.5772801,
+  "lon": 130.4202319,
+  "osm": "https://www.openstreetmap.org/node/5603040086"
+ },
+ {
+  "id": "michinoeki:mlit:43-579a97af",
+  "name": "たのうら",
+  "lat": 32.3645893,
+  "lon": 130.5127369,
+  "osm": "https://www.openstreetmap.org/way/336674254"
+ },
+ {
+  "id": "michinoeki:mlit:43-62addbbf",
+  "name": "きくすい",
+  "lat": 32.9734893,
+  "lon": 130.6022572,
+  "osm": "https://www.openstreetmap.org/node/3816488157"
+ },
+ {
+  "id": "michinoeki:mlit:43-661f2c82",
+  "name": "阿蘇",
+  "lat": 32.9370123,
+  "lon": 131.080879,
+  "osm": "https://www.openstreetmap.org/node/2276928200"
+ },
+ {
+  "id": "michinoeki:mlit:43-6a0da49d",
+  "name": "みなまた",
+  "lat": 32.199332,
+  "lon": 130.3821133,
+  "osm": "https://www.openstreetmap.org/way/209293308"
+ },
+ {
+  "id": "michinoeki:mlit:43-6ecc3687",
+  "name": "不知火",
+  "lat": 32.6335401,
+  "lon": 130.6292309,
+  "osm": "https://www.openstreetmap.org/way/770619615"
+ },
+ {
+  "id": "michinoeki:mlit:43-753f9d66",
+  "name": "ウェルネスあらお",
+  "lat": 32.9911526,
+  "lon": 130.4279146,
+  "osm": "https://www.openstreetmap.org/way/1526904051"
+ },
+ {
+  "id": "michinoeki:mlit:43-7df1e691",
+  "name": "旭志",
+  "lat": 32.9311838,
+  "lon": 130.830203,
+  "osm": "https://www.openstreetmap.org/node/8582801407"
+ },
+ {
+  "id": "michinoeki:mlit:43-9b1155ce",
+  "name": "芦北でこぽん",
+  "lat": 32.3031752,
+  "lon": 130.5081375,
+  "osm": "https://www.openstreetmap.org/way/798280272"
+ },
+ {
+  "id": "michinoeki:mlit:43-9edfee09",
+  "name": "大津",
+  "lat": 32.8810535,
+  "lon": 130.8906923,
+  "osm": "https://www.openstreetmap.org/node/4160431422"
+ },
+ {
+  "id": "michinoeki:mlit:43-aa2c131c",
+  "name": "宮地岳かかしの里",
+  "lat": 32.384887,
+  "lon": 130.1264493,
+  "osm": "https://www.openstreetmap.org/way/1516208301"
+ },
+ {
+  "id": "michinoeki:mlit:43-aca74bd6",
+  "name": "錦",
+  "lat": 32.2056144,
+  "lon": 130.8448958,
+  "osm": "https://www.openstreetmap.org/way/441560261"
+ },
+ {
+  "id": "michinoeki:mlit:43-b81f0fb3",
+  "name": "宇土マリーナ",
+  "lat": 32.662287,
+  "lon": 130.522806,
+  "osm": "https://www.openstreetmap.org/node/5603043152"
+ },
+ {
+  "id": "michinoeki:mlit:43-be813073",
+  "name": "あそ望の郷くぎの",
+  "lat": 32.8184631,
+  "lon": 131.041157,
+  "osm": "https://www.openstreetmap.org/node/3967472660"
+ },
+ {
+  "id": "michinoeki:mlit:43-c582823a",
+  "name": "竜北",
+  "lat": 32.5771778,
+  "lon": 130.6951299,
+  "osm": "https://www.openstreetmap.org/node/12404284025"
+ },
+ {
+  "id": "michinoeki:mlit:43-d46dbe73",
+  "name": "うしぶか海彩館",
+  "lat": 32.1939955,
+  "lon": 130.0273398,
+  "osm": "https://www.openstreetmap.org/way/585063708"
+ },
+ {
+  "id": "michinoeki:mlit:43-e7f7310d",
+  "name": "波野",
+  "lat": 32.9596528,
+  "lon": 131.197311,
+  "osm": "https://www.openstreetmap.org/way/413671616"
+ },
+ {
+  "id": "michinoeki:mlit:43-edbd2734",
+  "name": "泗水",
+  "lat": 32.9250472,
+  "lon": 130.7714574,
+  "osm": "https://www.openstreetmap.org/node/13110059884"
+ },
+ {
+  "id": "michinoeki:mlit:43-f4db4272",
+  "name": "天草市イルカセンター",
+  "lat": 32.5455211,
+  "lon": 130.1312477,
+  "osm": "https://www.openstreetmap.org/relation/12595766"
+ },
+ {
+  "id": "michinoeki:mlit:43-f5332040",
+  "name": "﨑津",
+  "lat": 32.3168024,
+  "lon": 130.0253929,
+  "osm": "https://www.openstreetmap.org/way/924413803"
+ },
+ {
+  "id": "michinoeki:mlit:43-f8275d81",
+  "name": "通潤橋",
+  "lat": 32.6884751,
+  "lon": 130.9905978,
+  "osm": "https://www.openstreetmap.org/way/1249369808"
+ },
+ {
+  "id": "michinoeki:mlit:43-ff725166",
+  "name": "すいかの里植木",
+  "lat": 32.9081852,
+  "lon": 130.6933995,
+  "osm": "https://www.openstreetmap.org/way/1103037355"
+ },
+ {
+  "id": "michinoeki:mlit:44-092fa930",
+  "name": "くにさき",
+  "lat": 33.5454839,
+  "lon": 131.7396639,
+  "osm": "https://www.openstreetmap.org/way/436899889"
+ },
+ {
+  "id": "michinoeki:mlit:44-0bfb0079",
+  "name": "童話の里 くす",
+  "lat": 33.2895202,
+  "lon": 131.1569684,
+  "osm": "https://www.openstreetmap.org/node/2279519005"
+ },
+ {
+  "id": "michinoeki:mlit:44-183187a6",
+  "name": "耶馬トピア",
+  "lat": 33.4895235,
+  "lon": 131.1748165,
+  "osm": "https://www.openstreetmap.org/relation/16100527"
+ },
+ {
+  "id": "michinoeki:mlit:44-197c5ffe",
+  "name": "ゆふいん",
+  "lat": 33.2606342,
+  "lon": 131.327305,
+  "osm": null
+ },
+ {
+  "id": "michinoeki:mlit:44-2119ed1e",
+  "name": "なかつ",
+  "lat": 33.5511429,
+  "lon": 131.2131629,
+  "osm": "https://www.openstreetmap.org/relation/15505077"
+ },
+ {
+  "id": "michinoeki:mlit:44-30948614",
+  "name": "たのうらら",
+  "lat": 33.2559281,
+  "lon": 131.5556555,
+  "osm": "https://www.openstreetmap.org/way/1308758324"
+ },
+ {
+  "id": "michinoeki:mlit:44-37e326b8",
+  "name": "かまえ",
+  "lat": 32.8018968,
+  "lon": 131.9243327,
+  "osm": "https://www.openstreetmap.org/way/436895120"
+ },
+ {
+  "id": "michinoeki:mlit:44-4e94c7a4",
+  "name": "すごう",
+  "lat": 32.9564023,
+  "lon": 131.2941743,
+  "osm": "https://www.openstreetmap.org/node/2275159176"
+ },
+ {
+  "id": "michinoeki:mlit:44-695c4cc5",
+  "name": "ながゆ温泉",
+  "lat": 33.071474,
+  "lon": 131.3842671,
+  "osm": "https://www.openstreetmap.org/way/198125273"
+ },
+ {
+  "id": "michinoeki:mlit:44-7b64c4ad",
+  "name": "水辺の郷おおやま",
+  "lat": 33.2481719,
+  "lon": 130.9719766,
+  "osm": "https://www.openstreetmap.org/node/772444831"
+ },
+ {
+  "id": "michinoeki:mlit:44-8e6d25ef",
+  "name": "宇目",
+  "lat": 32.8038058,
+  "lon": 131.610654,
+  "osm": "https://www.openstreetmap.org/way/1148516813"
+ },
+ {
+  "id": "michinoeki:mlit:44-a28f901e",
+  "name": "原尻の滝",
+  "lat": 32.9656949,
+  "lon": 131.4523697,
+  "osm": "https://www.openstreetmap.org/way/181398259"
+ },
+ {
+  "id": "michinoeki:mlit:44-a34b77e3",
+  "name": "おおの",
+  "lat": 33.0364646,
+  "lon": 131.5028474,
+  "osm": "https://www.openstreetmap.org/node/9752477017"
+ },
+ {
+  "id": "michinoeki:mlit:44-a84a9a42",
+  "name": "きよかわ",
+  "lat": 32.9714113,
+  "lon": 131.5176091,
+  "osm": "https://www.openstreetmap.org/way/1148785276"
+ },
+ {
+  "id": "michinoeki:mlit:44-ab2dc31d",
+  "name": "せせらぎ郷かみつえ",
+  "lat": 33.1123259,
+  "lon": 130.961591,
+  "osm": "https://www.openstreetmap.org/way/924800943"
+ },
+ {
+  "id": "michinoeki:mlit:44-bb3a0995",
+  "name": "くにみ",
+  "lat": 33.6802941,
+  "lon": 131.6053885,
+  "osm": "https://www.openstreetmap.org/way/436900851"
+ },
+ {
+  "id": "michinoeki:mlit:44-bc3a8607",
+  "name": "やまくに",
+  "lat": 33.406565,
+  "lon": 131.0618816,
+  "osm": "https://www.openstreetmap.org/way/675371631"
+ },
+ {
+  "id": "michinoeki:mlit:44-bf1d58dc",
+  "name": "あさじ",
+  "lat": 33.0026173,
+  "lon": 131.448133,
+  "osm": "https://www.openstreetmap.org/node/5719492821"
+ },
+ {
+  "id": "michinoeki:mlit:44-c4763cd9",
+  "name": "佐賀関",
+  "lat": 33.2471095,
+  "lon": 131.8277571,
+  "osm": "https://www.openstreetmap.org/way/436897356"
+ },
+ {
+  "id": "michinoeki:mlit:44-d0e6615a",
+  "name": "鯛生金山",
+  "lat": 33.1287817,
+  "lon": 130.8823266,
+  "osm": "https://www.openstreetmap.org/way/1148542589"
+ },
+ {
+  "id": "michinoeki:mlit:44-d1eab4cb",
+  "name": "竹田",
+  "lat": 32.9854584,
+  "lon": 131.3407193,
+  "osm": "https://www.openstreetmap.org/way/1167517544"
+ },
+ {
+  "id": "michinoeki:mlit:44-de12924d",
+  "name": "やよい",
+  "lat": 32.9645779,
+  "lon": 131.8384858,
+  "osm": "https://www.openstreetmap.org/way/441572413"
+ },
+ {
+  "id": "michinoeki:mlit:44-e82ba6f9",
+  "name": "みえ",
+  "lat": 33.0286461,
+  "lon": 131.6217443,
+  "osm": "https://www.openstreetmap.org/way/1019650370"
+ },
+ {
+  "id": "michinoeki:mlit:44-f837d685",
+  "name": "慈恩の滝 くす",
+  "lat": 33.2658742,
+  "lon": 131.0683845,
+  "osm": "https://www.openstreetmap.org/node/10188649429"
+ },
+ {
+  "id": "michinoeki:mlit:44-f9a12c59",
+  "name": "いんない",
+  "lat": 33.4239939,
+  "lon": 131.320143,
+  "osm": "https://www.openstreetmap.org/way/675370140"
+ },
+ {
+  "id": "michinoeki:mlit:45-00785e15",
+  "name": "ゆ～ぱるのじり",
+  "lat": 31.9647291,
+  "lon": 131.0817373,
+  "osm": "https://www.openstreetmap.org/way/694408128"
+ },
+ {
+  "id": "michinoeki:mlit:45-0401aee8",
+  "name": "つの",
+  "lat": 32.2602584,
+  "lon": 131.5576535,
+  "osm": "https://www.openstreetmap.org/way/441569062"
+ },
+ {
+  "id": "michinoeki:mlit:45-09529150",
+  "name": "山之口",
+  "lat": 31.7943918,
+  "lon": 131.2026535,
+  "osm": "https://www.openstreetmap.org/node/4757562647"
+ },
+ {
+  "id": "michinoeki:mlit:45-15d768ad",
+  "name": "都城NiQLL",
+  "lat": 31.7688118,
+  "lon": 131.0952545,
+  "osm": "https://www.openstreetmap.org/way/736792345"
+ },
+ {
+  "id": "michinoeki:mlit:45-26bc17cb",
+  "name": "とうごう",
+  "lat": 32.3911688,
+  "lon": 131.5129902,
+  "osm": "https://www.openstreetmap.org/way/755171147"
+ },
+ {
+  "id": "michinoeki:mlit:45-3301523e",
+  "name": "くしま",
+  "lat": 31.4626501,
+  "lon": 131.2280613,
+  "osm": "https://www.openstreetmap.org/way/915136279"
+ },
+ {
+  "id": "michinoeki:mlit:45-51a0714e",
+  "name": "酒谷",
+  "lat": 31.6418686,
+  "lon": 131.2663847,
+  "osm": "https://www.openstreetmap.org/way/436889356"
+ },
+ {
+  "id": "michinoeki:mlit:45-5d6983de",
+  "name": "北浦",
+  "lat": 32.6849741,
+  "lon": 131.8008819,
+  "osm": "https://www.openstreetmap.org/way/1111558696"
+ },
+ {
+  "id": "michinoeki:mlit:45-63ab6c5f",
+  "name": "フェニックス",
+  "lat": 31.7689105,
+  "lon": 131.4785117,
+  "osm": "https://www.openstreetmap.org/way/436887076"
+ },
+ {
+  "id": "michinoeki:mlit:45-8103cfbf",
+  "name": "高岡",
+  "lat": 31.9458061,
+  "lon": 131.3406261,
+  "osm": "https://www.openstreetmap.org/way/287038662"
+ },
+ {
+  "id": "michinoeki:mlit:45-8c440288",
+  "name": "青雲橋",
+  "lat": 32.6606447,
+  "lon": 131.3884099,
+  "osm": "https://www.openstreetmap.org/way/975311341"
+ },
+ {
+  "id": "michinoeki:mlit:45-8ca22e27",
+  "name": "高千穂",
+  "lat": 32.7085635,
+  "lon": 131.3008352,
+  "osm": "https://www.openstreetmap.org/way/522251814"
+ },
+ {
+  "id": "michinoeki:mlit:45-8ccbc7c9",
+  "name": "えびの",
+  "lat": 32.0501837,
+  "lon": 130.8055754,
+  "osm": "https://www.openstreetmap.org/way/441558896"
+ },
+ {
+  "id": "michinoeki:mlit:45-a808f716",
+  "name": "北川はゆま",
+  "lat": 32.6663825,
+  "lon": 131.7044147,
+  "osm": "https://www.openstreetmap.org/way/441570801"
+ },
+ {
+  "id": "michinoeki:mlit:45-acddd559",
+  "name": "なんごう",
+  "lat": 31.5029756,
+  "lon": 131.3783765,
+  "osm": "https://www.openstreetmap.org/way/436646833"
+ },
+ {
+  "id": "michinoeki:mlit:45-b330cd2b",
+  "name": "北方よっちみろ屋",
+  "lat": 32.5953975,
+  "lon": 131.4916658,
+  "osm": "https://www.openstreetmap.org/way/969656405"
+ },
+ {
+  "id": "michinoeki:mlit:45-d7f95a62",
+  "name": "日向",
+  "lat": 32.3432165,
+  "lon": 131.6241203,
+  "osm": "https://www.openstreetmap.org/way/441569547"
+ },
+ {
+  "id": "michinoeki:mlit:45-d9411869",
+  "name": "田野",
+  "lat": 31.7966474,
+  "lon": 131.3073702,
+  "osm": "https://www.openstreetmap.org/way/405025199"
+ },
+ {
+  "id": "michinoeki:mlit:46-04a6e73b",
+  "name": "長島",
+  "lat": 32.1619702,
+  "lon": 130.1092658,
+  "osm": "https://www.openstreetmap.org/way/921305801"
+ },
+ {
+  "id": "michinoeki:mlit:46-057d9ff1",
+  "name": "樋脇",
+  "lat": 31.7964235,
+  "lon": 130.407495,
+  "osm": "https://www.openstreetmap.org/way/209104214"
+ },
+ {
+  "id": "michinoeki:mlit:46-093eb9f8",
+  "name": "松山",
+  "lat": 31.5817337,
+  "lon": 131.0424217,
+  "osm": "https://www.openstreetmap.org/node/4143798875"
+ },
+ {
+  "id": "michinoeki:mlit:46-0b8c813d",
+  "name": "くにの松原おおさき",
+  "lat": 31.4381088,
+  "lon": 131.0307816,
+  "osm": "https://www.openstreetmap.org/node/951063257"
+ },
+ {
+  "id": "michinoeki:mlit:46-126ecbac",
+  "name": "いぶすき",
+  "lat": 31.3020745,
+  "lon": 130.5895839,
+  "osm": "https://www.openstreetmap.org/way/436884039"
+ },
+ {
+  "id": "michinoeki:mlit:46-15dc2768",
+  "name": "阿久根",
+  "lat": 31.9459837,
+  "lon": 130.2164552,
+  "osm": "https://www.openstreetmap.org/node/3377727784"
+ },
+ {
+  "id": "michinoeki:mlit:46-19b68851",
+  "name": "たるみずはまびら",
+  "lat": 31.4684285,
+  "lon": 130.6982759,
+  "osm": "https://www.openstreetmap.org/way/969234489"
+ },
+ {
+  "id": "michinoeki:mlit:46-3ccffb40",
+  "name": "たるみず",
+  "lat": 31.5587428,
+  "lon": 130.7454373,
+  "osm": "https://www.openstreetmap.org/way/441553531"
+ },
+ {
+  "id": "michinoeki:mlit:46-45f4650a",
+  "name": "川辺やすらぎの郷",
+  "lat": 31.4126189,
+  "lon": 130.4328018,
+  "osm": "https://www.openstreetmap.org/way/436882564"
+ },
+ {
+  "id": "michinoeki:mlit:46-4e704a46",
+  "name": "喜入",
+  "lat": 31.3792311,
+  "lon": 130.5452624,
+  "osm": "https://www.openstreetmap.org/way/387047036"
+ },
+ {
+  "id": "michinoeki:mlit:46-581c3fb1",
+  "name": "とくのしま",
+  "lat": 27.8265255,
+  "lon": 128.9544075,
+  "osm": "https://www.openstreetmap.org/way/1539365830"
+ },
+ {
+  "id": "michinoeki:mlit:46-5b6dec22",
+  "name": "すえよし",
+  "lat": 31.6883541,
+  "lon": 130.9702712,
+  "osm": "https://www.openstreetmap.org/node/2391094974"
+ },
+ {
+  "id": "michinoeki:mlit:46-5c498996",
+  "name": "黒之瀬戸だんだん市場",
+  "lat": 32.1084512,
+  "lon": 130.1703776,
+  "osm": "https://www.openstreetmap.org/relation/12500068"
+ },
+ {
+  "id": "michinoeki:mlit:46-5f2cb9b5",
+  "name": "霧島",
+  "lat": 31.8635484,
+  "lon": 130.8521331,
+  "osm": "https://www.openstreetmap.org/way/441554414"
+ },
+ {
+  "id": "michinoeki:mlit:46-84a5ec6d",
+  "name": "きんぽう木花館",
+  "lat": 31.464895,
+  "lon": 130.3454344,
+  "osm": "https://www.openstreetmap.org/way/436878985"
+ },
+ {
+  "id": "michinoeki:mlit:46-86eb7b02",
+  "name": "根占",
+  "lat": 31.1856386,
+  "lon": 130.7672686,
+  "osm": "https://www.openstreetmap.org/relation/10369171"
+ },
+ {
+  "id": "michinoeki:mlit:46-9e6eac74",
+  "name": "錦江にしきの里",
+  "lat": 31.2746762,
+  "lon": 130.7929759,
+  "osm": "https://www.openstreetmap.org/way/441553006"
+ },
+ {
+  "id": "michinoeki:mlit:46-a5f85ca3",
+  "name": "山川港活お海道",
+  "lat": 31.2028872,
+  "lon": 130.6348754,
+  "osm": "https://www.openstreetmap.org/way/436886455"
+ },
+ {
+  "id": "michinoeki:mlit:46-cde99c69",
+  "name": "奄美大島住用",
+  "lat": 28.2592918,
+  "lon": 129.4093572,
+  "osm": "https://www.openstreetmap.org/way/458823655"
+ },
+ {
+  "id": "michinoeki:mlit:46-dcda6cfb",
+  "name": "おおすみ弥五郎伝説の里",
+  "lat": 31.5902578,
+  "lon": 130.9904181,
+  "osm": "https://www.openstreetmap.org/way/1414009877"
+ },
+ {
+  "id": "michinoeki:mlit:46-ea26ae9c",
+  "name": "野方あらさの",
+  "lat": 31.5001307,
+  "lon": 130.9241077,
+  "osm": "https://www.openstreetmap.org/way/908576364"
+ },
+ {
+  "id": "michinoeki:mlit:46-f2fe2bfc",
+  "name": "桜島",
+  "lat": 31.5893516,
+  "lon": 130.5988675,
+  "osm": "https://www.openstreetmap.org/node/4489003040"
+ },
+ {
+  "id": "michinoeki:mlit:47-28873666",
+  "name": "喜名番所",
+  "lat": 26.398537,
+  "lon": 127.7579528,
+  "osm": "https://www.openstreetmap.org/way/189192553"
+ },
+ {
+  "id": "michinoeki:mlit:47-3345cc80",
+  "name": "豊崎",
+  "lat": 26.15742,
+  "lon": 127.6555518,
+  "osm": "https://www.openstreetmap.org/way/460205398"
+ },
+ {
+  "id": "michinoeki:mlit:47-4f3d2a82",
+  "name": "サンライズひがし",
+  "lat": 26.6310208,
+  "lon": 128.1535557,
+  "osm": "https://www.openstreetmap.org/relation/6176719"
+ },
+ {
+  "id": "michinoeki:mlit:47-563d0fac",
+  "name": "おおぎみ",
+  "lat": 26.6610005,
+  "lon": 128.1020651,
+  "osm": "https://www.openstreetmap.org/way/1027241153"
+ },
+ {
+  "id": "michinoeki:mlit:47-82c69f8e",
+  "name": "ゆいゆい国頭",
+  "lat": 26.7319211,
+  "lon": 128.1694511,
+  "osm": "https://www.openstreetmap.org/way/412912391"
+ },
+ {
+  "id": "michinoeki:mlit:47-8d1c376b",
+  "name": "いとまん",
+  "lat": 26.1382877,
+  "lon": 127.6615492,
+  "osm": "https://www.openstreetmap.org/way/460202138"
+ },
+ {
+  "id": "michinoeki:mlit:47-a4d4b71d",
+  "name": "やんばるパイナップルの丘安波",
+  "lat": 26.7050031,
+  "lon": 128.2807461,
+  "osm": "https://www.openstreetmap.org/way/1037499481"
+ },
+ {
+  "id": "michinoeki:mlit:47-b4000c6a",
+  "name": "許田",
+  "lat": 26.5521414,
+  "lon": 127.9692817,
+  "osm": "https://www.openstreetmap.org/way/459571092"
+ },
+ {
+  "id": "michinoeki:mlit:47-d532cc6b",
+  "name": "かでな",
+  "lat": 26.3679377,
+  "lon": 127.7741937,
+  "osm": "https://www.openstreetmap.org/way/460200287"
+ },
+ {
+  "id": "michinoeki:mlit:47-f99f7679",
+  "name": "ぎのざ",
+  "lat": 26.4736164,
+  "lon": 127.9519655,
+  "osm": "https://www.openstreetmap.org/way/460196055"
+ }
+]
