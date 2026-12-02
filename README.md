@@ -9,11 +9,11 @@ Open Database License (ODbL) 1.0: https://opendatacommons.org/licenses/odbl/1-0/
 
 ## Files
 
-- `onsen.json`: 5306 records
+- `onsen.json`: 5307 records
 - `sapa.json`: 989 records
 - `dumpstation.json`: 13 records
 - `michinoeki-osm-locations.json`: 1141 records
-- `surroundings.json`: 7543 records
+- `surroundings.json`: 7544 records
 
 ## Notes
 

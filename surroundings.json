@@ -8142,8 +8142,8 @@
  },
  {
   "id": "michinoeki:mlit:43-e7f7310d",
-  "motorwayM": null,
-  "motorwayName": null,
+  "motorwayM": 180,
+  "motorwayName": "中九州横断道路;滝室坂道路",
   "railwayM": null,
   "trunkM": 30
  },
@@ -11366,6 +11366,13 @@
   "motorwayName": null,
   "railwayM": 460,
   "trunkM": null
+ },
+ {
+  "id": "onsen:osm:node-14428129289",
+  "motorwayM": null,
+  "motorwayName": null,
+  "railwayM": null,
+  "trunkM": 1650
  },
  {
   "id": "onsen:osm:node-1459985951",
@@ -28255,7 +28262,7 @@
   "id": "onsen:osm:way-412925637",
   "motorwayM": null,
   "motorwayName": null,
-  "railwayM": 960,
+  "railwayM": 950,
   "trunkM": 1040
  },
  {
@@ -40107,7 +40114,7 @@
   "motorwayM": null,
   "motorwayName": null,
   "railwayM": null,
-  "trunkM": 610
+  "trunkM": 600
  },
  {
   "id": "onsen:osm:way-693551887",
@@ -40904,7 +40911,7 @@
   "id": "onsen:osm:way-694442673",
   "motorwayM": null,
   "motorwayName": null,
-  "railwayM": 1240,
+  "railwayM": 1250,
   "trunkM": null
  },
  {
