@@ -853,28 +853,6 @@
   }
  },
  {
-  "id": "onsen:osm:node-10290681604",
-  "category": "onsen",
-  "name": "加古川温泉みとろ荘",
-  "lat": 34.8040526,
-  "lon": 134.9034122,
-  "prefecture": "兵庫県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "possible",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "official": "http://www.mitoro.co.jp/mitoroso.htm",
-   "detail": "https://www.openstreetmap.org/node/10290681604"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
   "id": "onsen:osm:node-10293467006",
   "category": "onsen",
   "name": "江戸情話与市",
@@ -1940,7 +1918,6 @@
   "status": "open",
   "attributes": {
    "bath": "onsite",
-   "openingHours": "We-Mo 15:00-23:00; Th-Su off",
    "dayUse": "confirmed",
    "bathKind": "sento"
   },
@@ -2492,51 +2469,6 @@
   }
  },
  {
-  "id": "onsen:osm:node-11276698757",
-  "category": "onsen",
-  "name": "Foot Bath",
-  "lat": 34.7469785,
-  "lon": 138.996409,
-  "prefecture": "静岡県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "onsen",
-   "amenities": [
-    "openAirBath"
-   ]
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/11276698757"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:node-11276719380",
-  "category": "onsen",
-  "name": "露天風呂",
-  "lat": 34.7524685,
-  "lon": 139.0078225,
-  "prefecture": "静岡県",
-  "status": "closed",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/11276719380"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
-  }
- },
- {
   "id": "onsen:osm:node-11279571401",
   "category": "onsen",
   "name": "赤ビル温泉",
@@ -2572,27 +2504,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/node/11281303170"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:node-11288167488",
-  "category": "onsen",
-  "name": "Foot path",
-  "lat": 35.0965767,
-  "lon": 139.0746875,
-  "prefecture": "静岡県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/11288167488"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -3240,7 +3151,6 @@
   "attributes": {
    "bath": "onsite",
    "priceFromJPY": 490,
-   "openingHours": "Fr off",
    "dayUse": "confirmed",
    "bathKind": "onsen"
   },
@@ -5050,27 +4960,6 @@
   }
  },
  {
-  "id": "onsen:osm:node-12740392101",
-  "category": "onsen",
-  "name": "Foot onsen",
-  "lat": 33.0771034,
-  "lon": 131.1452889,
-  "prefecture": "熊本県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/12740392101"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
   "id": "onsen:osm:node-1279212900",
   "category": "onsen",
   "name": "そしがや温泉21",
@@ -5699,6 +5588,9 @@
   "lat": 33.9718759,
   "lon": 134.3702239,
   "prefecture": "徳島県",
+  "municipality": "神山町",
+  "address": "徳島県神山町神領字本上角神領字本上角80-2",
+  "phone": "088-676-1117",
   "status": "open",
   "attributes": {
    "bath": "onsite",
@@ -5707,6 +5599,7 @@
    "bathKind": "onsen"
   },
   "links": {
+   "official": "http://kamiyama-spa.com",
    "detail": "https://www.openstreetmap.org/node/13149445001"
   },
   "source": {
@@ -5900,6 +5793,9 @@
   "lat": 37.7289843,
   "lon": 140.2929004,
   "prefecture": "福島県",
+  "municipality": "福島市",
+  "address": "福島県福島市桜本温湯11",
+  "phone": "024-591-3173",
   "status": "open",
   "attributes": {
    "bath": "onsite",
@@ -5907,6 +5803,7 @@
    "bathKind": "onsen"
   },
   "links": {
+   "official": "http://www.takayuonsen.jp/nikaidou/",
    "detail": "https://www.openstreetmap.org/node/13201180472"
   },
   "source": {
@@ -7558,32 +7455,6 @@
   }
  },
  {
-  "id": "onsen:osm:node-14057778445",
-  "category": "onsen",
-  "name": "Station Front Omotenashi Foot Bath",
-  "lat": 40.521347,
-  "lon": 140.5671293,
-  "prefecture": "青森県",
-  "address": "青森県JR大鰐温泉駅前〒038-0211",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "openingHours": "07:00-18:00",
-   "dayUse": "confirmed",
-   "bathKind": "onsen",
-   "amenities": [
-    "openAirBath"
-   ]
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/14057778445"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
   "id": "onsen:osm:node-14060886650",
   "category": "onsen",
   "name": "交流促進センター幽泉閣",
@@ -8939,27 +8810,6 @@
   }
  },
  {
-  "id": "onsen:osm:node-1834371978",
-  "category": "onsen",
-  "name": "日帰り湯",
-  "lat": 35.2184167,
-  "lon": 136.2852977,
-  "prefecture": "滋賀県",
-  "status": "closed",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/1834371978"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
-  }
- },
- {
   "id": "onsen:osm:node-1865212801",
   "category": "onsen",
   "name": "寿湯",
@@ -9281,7 +9131,7 @@
    "bathKind": "onsen"
   },
   "links": {
-   "official": "https://ito-marinetown.co.jp/seasidespa\t,https://ito-marinetown.co.jp/english",
+   "official": "https://ito-marinetown.co.jp/seasidespa",
    "detail": "https://www.openstreetmap.org/node/2012226376"
   },
   "source": {
@@ -11403,6 +11253,7 @@
   "prefecture": "北海道",
   "municipality": "新ひだか町",
   "address": "北海道新ひだか町三石鳧舞162",
+  "phone": "0146-34-2300",
   "status": "open",
   "attributes": {
    "bath": "onsite",
@@ -11987,6 +11838,7 @@
    "bathKind": "onsen"
   },
   "links": {
+   "official": "https://nikkoutei.amebaownd.com/",
    "detail": "https://www.openstreetmap.org/node/3593919160"
   },
   "source": {
@@ -13689,28 +13541,6 @@
   }
  },
  {
-  "id": "onsen:osm:node-4381641686",
-  "category": "onsen",
-  "name": "温泉",
-  "lat": 34.7083354,
-  "lon": 135.1151405,
-  "prefecture": "兵庫県",
-  "status": "closed",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "official": "https://shiawasenomura.org/relax/hotspring.html",
-   "detail": "https://www.openstreetmap.org/node/4381641686"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
-  }
- },
- {
   "id": "onsen:osm:node-4383043606",
   "category": "onsen",
   "name": "谷地温泉",
@@ -15264,7 +15094,7 @@
   "attributes": {
    "bath": "onsite",
    "dayUse": "confirmed",
-   "bathKind": "sento"
+   "bathKind": "onsen"
   },
   "links": {
    "detail": "https://www.openstreetmap.org/node/4757562649"
@@ -16718,28 +16548,6 @@
   }
  },
  {
-  "id": "onsen:osm:node-5036489823",
-  "category": "onsen",
-  "name": "湯野浜温泉 源泉付客室 浜泉荘",
-  "lat": 38.7834758,
-  "lon": 139.7540263,
-  "prefecture": "山形県",
-  "phone": "0235-75-2418",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "possible",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/5036489823"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
   "id": "onsen:osm:node-5038260828",
   "category": "onsen",
   "name": "湯野浜温泉 はまあかり潮音閣",
@@ -17306,7 +17114,7 @@
   "lat": 34.9840963,
   "lon": 136.9920516,
   "prefecture": "愛知県",
-  "status": "open",
+  "status": "closed",
   "attributes": {
    "bath": "onsite",
    "dayUse": "confirmed",
@@ -17352,7 +17160,7 @@
   "lat": 43.0150896,
   "lon": 141.3658425,
   "prefecture": "北海道",
-  "status": "open",
+  "status": "closed",
   "attributes": {
    "bath": "onsite",
    "dayUse": "confirmed",
@@ -19665,27 +19473,6 @@
   }
  },
  {
-  "id": "onsen:osm:node-5468458333",
-  "category": "onsen",
-  "name": "スーパー銭湯コール宇都宮",
-  "lat": 36.5419988,
-  "lon": 139.8855067,
-  "prefecture": "栃木県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/5468458333"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
   "id": "onsen:osm:node-5472500514",
   "category": "onsen",
   "name": "清風館",
@@ -19942,27 +19729,6 @@
   "source": {
    "name": "OpenStreetMap",
    "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:node-5505636022",
-  "category": "onsen",
-  "name": "Sento",
-  "lat": 34.6677581,
-  "lon": 135.4871462,
-  "prefecture": "大阪府",
-  "status": "closed",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/5505636022"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
   }
  },
  {
@@ -21597,6 +21363,7 @@
   "status": "open",
   "attributes": {
    "bath": "onsite",
+   "openingHours": "We-Mo 15:00-10:00",
    "dayUse": "confirmed",
    "bathKind": "onsen",
    "amenities": [
@@ -21604,6 +21371,7 @@
    ]
   },
   "links": {
+   "official": "https://www.daikokuyu.com",
    "detail": "https://www.openstreetmap.org/node/5808630975"
   },
   "source": {
@@ -21786,32 +21554,6 @@
   }
  },
  {
-  "id": "onsen:osm:node-5842961446",
-  "category": "onsen",
-  "name": "ヘルシーパーク裾野",
-  "lat": 35.2478444,
-  "lon": 138.871979,
-  "prefecture": "静岡県",
-  "municipality": "裾野市",
-  "address": "静岡県裾野市須山3408",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "onsen",
-   "amenities": [
-    "openAirBath"
-   ]
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/5842961446"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
   "id": "onsen:osm:node-5847479988",
   "category": "onsen",
   "name": "阿波温泉やすらぎ館",
@@ -21892,28 +21634,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/node/5862946989"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:node-5864532122",
-  "category": "onsen",
-  "name": "岩盤浴&ボディエステサロン ちいさな木",
-  "lat": 34.7010313,
-  "lon": 135.5056127,
-  "prefecture": "大阪府",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "official": "https://www.tiisanaki.info/",
-   "detail": "https://www.openstreetmap.org/node/5864532122"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -22049,11 +21769,11 @@
  {
   "id": "onsen:osm:node-5899383737",
   "category": "onsen",
-  "name": "浜村温泉館 気多の湯(休館中)",
+  "name": "浜村温泉館 気多の湯",
   "lat": 35.5115943,
   "lon": 134.0551622,
   "prefecture": "鳥取県",
-  "status": "closed",
+  "status": "suspended",
   "attributes": {
    "bath": "onsite",
    "dayUse": "possible",
@@ -22062,27 +21782,6 @@
   "links": {
    "official": "http://www.hal.ne.jp/onsenkan/",
    "detail": "https://www.openstreetmap.org/node/5899383737"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
-  }
- },
- {
-  "id": "onsen:osm:node-5901299589",
-  "category": "onsen",
-  "name": "岩盤浴Sapa",
-  "lat": 34.4260474,
-  "lon": 132.7411816,
-  "prefecture": "広島県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/5901299589"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -23540,7 +23239,6 @@
   "status": "open",
   "attributes": {
    "bath": "onsite",
-   "openingHours": "close every 17 of month",
    "dayUse": "confirmed",
    "bathKind": "sento"
   },
@@ -23745,27 +23443,6 @@
   }
  },
  {
-  "id": "onsen:osm:node-6173486420",
-  "category": "onsen",
-  "name": "Kintarou Onsen 金太郎温泉 カルナの館",
-  "lat": 36.8394591,
-  "lon": 137.4367231,
-  "prefecture": "富山県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "possible",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/6173486420"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
   "id": "onsen:osm:node-6173486421",
   "category": "onsen",
   "name": "金太郎温泉 光風閣",
@@ -23914,7 +23591,6 @@
   "lon": 134.788794,
   "prefecture": "兵庫県",
   "address": "兵庫県南あわじ市神代社家2332",
-  "phone": "07999433939",
   "status": "open",
   "attributes": {
    "bath": "onsite",
@@ -24654,27 +24330,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/node/6326956125"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:node-6329012159",
-  "category": "onsen",
-  "name": "満天の湯倉敷店",
-  "lat": 34.5620401,
-  "lon": 133.6854687,
-  "prefecture": "岡山県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/6329012159"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -26013,27 +25668,6 @@
   }
  },
  {
-  "id": "onsen:osm:node-6402119565",
-  "category": "onsen",
-  "name": "榛名湖温泉 ゆうすげ",
-  "lat": 36.4808502,
-  "lon": 138.8733835,
-  "prefecture": "群馬県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "possible",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/6402119565"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
   "id": "onsen:osm:node-6402120687",
   "category": "onsen",
   "name": "榛名湖温泉",
@@ -26043,7 +25677,6 @@
   "status": "open",
   "attributes": {
    "bath": "onsite",
-   "openingHours": "10:30-08:30",
    "dayUse": "confirmed",
    "bathKind": "onsen"
   },
@@ -27337,27 +26970,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/node/6448914615"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:node-6449240083",
-  "category": "onsen",
-  "name": "光が丘公園プール",
-  "lat": 38.9350229,
-  "lon": 139.829185,
-  "prefecture": "山形県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/6449240083"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -28959,27 +28571,6 @@
   }
  },
  {
-  "id": "onsen:osm:node-6480736327",
-  "category": "onsen",
-  "name": "萩の湯",
-  "lat": 34.0837244,
-  "lon": 133.658868,
-  "prefecture": "香川県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/6480736327"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
   "id": "onsen:osm:node-6480823864",
   "category": "onsen",
   "name": "御所の郷",
@@ -29917,7 +29508,7 @@
  {
   "id": "onsen:osm:node-6510459912",
   "category": "onsen",
-  "name": "家族風呂 重久温泉(座標不明瞭)",
+  "name": "家族風呂 重久温泉",
   "lat": 31.7680397,
   "lon": 130.777249,
   "prefecture": "鹿児島県",
@@ -29980,7 +29571,7 @@
  {
   "id": "onsen:osm:node-6510899598",
   "category": "onsen",
-  "name": "癒しの湯 昇龍温泉(座標不明瞭)",
+  "name": "癒しの湯 昇龍温泉",
   "lat": 31.7635491,
   "lon": 130.7555869,
   "prefecture": "鹿児島県",
@@ -30151,7 +29742,7 @@
  {
   "id": "onsen:osm:node-6512664785",
   "category": "onsen",
-  "name": "入来温泉センター(座標誤差あり)",
+  "name": "入来温泉センター",
   "lat": 31.7919705,
   "lon": 130.4735289,
   "prefecture": "鹿児島県",
@@ -30184,27 +29775,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/node/6512700812"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:node-6513375433",
-  "category": "onsen",
-  "name": "錦町温泉センター(座標不明瞭)",
-  "lat": 32.2013172,
-  "lon": 130.8418617,
-  "prefecture": "熊本県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/6513375433"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -30281,7 +29851,7 @@
  {
   "id": "onsen:osm:node-6514774067",
   "category": "onsen",
-  "name": "高塚温泉 命の湯 鏡華(座標誤差あり)",
+  "name": "高塚温泉 命の湯 鏡華",
   "lat": 33.2699469,
   "lon": 131.0541796,
   "prefecture": "大分県",
@@ -30302,7 +29872,7 @@
  {
   "id": "onsen:osm:node-6514890616",
   "category": "onsen",
-  "name": "琴ひら温泉 ゆめ山水(座標誤差あり)",
+  "name": "琴ひら温泉 ゆめ山水",
   "lat": 33.2960501,
   "lon": 130.9348082,
   "prefecture": "大分県",
@@ -30558,7 +30128,7 @@
  {
   "id": "onsen:osm:node-6520110594",
   "category": "onsen",
-  "name": "こばやし温泉 美人の湯(座標誤差あり)",
+  "name": "こばやし温泉 美人の湯",
   "lat": 31.9623176,
   "lon": 131.010213,
   "prefecture": "宮崎県",
@@ -30979,7 +30549,7 @@
  {
   "id": "onsen:osm:node-6537545245",
   "category": "onsen",
-  "name": "松之山温泉スキー場(座標誤差あり)",
+  "name": "松之山温泉スキー場",
   "lat": 37.0527011,
   "lon": 138.5970451,
   "prefecture": "新潟県",
@@ -31697,7 +31267,7 @@
  {
   "id": "onsen:osm:node-6570465597",
   "category": "onsen",
-  "name": "アウトドアヴィレッジ本山 れいほくの湯(座標誤差あり)",
+  "name": "アウトドアヴィレッジ本山 れいほくの湯",
   "lat": 33.7586643,
   "lon": 133.5942945,
   "prefecture": "高知県",
@@ -32062,7 +31632,7 @@
  {
   "id": "onsen:osm:node-6640260657",
   "category": "onsen",
-  "name": "四季の郷温泉(座標誤差有り)",
+  "name": "四季の郷温泉",
   "lat": 33.6179428,
   "lon": 135.9203446,
   "prefecture": "和歌山県",
@@ -32594,7 +32164,7 @@
  {
   "id": "onsen:osm:node-6680034026",
   "category": "onsen",
-  "name": "マリンスパあたみ(P無)",
+  "name": "マリンスパあたみ",
   "lat": 35.0907715,
   "lon": 139.0748406,
   "prefecture": "静岡県",
@@ -32791,27 +32361,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/node/6681186188"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:node-6681186189",
-  "category": "onsen",
-  "name": "駿河健康ランド(屋上P)",
-  "lat": 35.056457,
-  "lon": 138.5328964,
-  "prefecture": "静岡県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/6681186189"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -33772,7 +33321,7 @@
  {
   "id": "onsen:osm:node-6714907774",
   "category": "onsen",
-  "name": "横浜天然温泉 SPA EAS(P無)",
+  "name": "横浜天然温泉 SPA EAS",
   "lat": 35.465789,
   "lon": 139.6171664,
   "prefecture": "神奈川県",
@@ -33826,27 +33375,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/node/6715013904"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:node-6715031953",
-  "category": "onsen",
-  "name": "おふろの王様高座渋谷店(P無)",
-  "lat": 35.4328445,
-  "lon": 139.4641058,
-  "prefecture": "神奈川県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/6715031953"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -34081,7 +33609,7 @@
  {
   "id": "onsen:osm:node-6738166368",
   "category": "onsen",
-  "name": "美健SPA 湯櫻(座標誤差有り)",
+  "name": "美健SPA 湯櫻",
   "lat": 34.8367681,
   "lon": 135.4195093,
   "prefecture": "兵庫県",
@@ -34360,27 +33888,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/node/6815141101"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:node-6815358199",
-  "category": "onsen",
-  "name": "Footbath",
-  "lat": 37.482054,
-  "lon": 140.2695371,
-  "prefecture": "福島県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/6815358199"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -35350,27 +34857,6 @@
   }
  },
  {
-  "id": "onsen:osm:node-7111497985",
-  "category": "onsen",
-  "name": "あしや温泉",
-  "lat": 34.7243629,
-  "lon": 135.3123582,
-  "prefecture": "兵庫県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/7111497985"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
   "id": "onsen:osm:node-7126045286",
   "category": "onsen",
   "name": "富士の湯",
@@ -35429,27 +34915,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/node/7135076257"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:node-7140685814",
-  "category": "onsen",
-  "name": "ふくずみ温泉",
-  "lat": 34.7401554,
-  "lon": 135.3957372,
-  "prefecture": "兵庫県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/7140685814"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -35682,7 +35147,7 @@
  {
   "id": "onsen:osm:node-7247164856",
   "category": "onsen",
-  "name": "鶴亀の湯(男湯)",
+  "name": "鶴亀の湯",
   "lat": 38.8990703,
   "lon": 141.5805647,
   "prefecture": "宮城県",
@@ -35694,27 +35159,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/node/7247164856"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:node-7247164857",
-  "category": "onsen",
-  "name": "鶴亀の湯(女湯)",
-  "lat": 38.8991037,
-  "lon": 141.5804145,
-  "prefecture": "宮城県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/7247164857"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -36522,30 +35966,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/node/7615169937"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:node-7615424234",
-  "category": "onsen",
-  "name": "岩盤浴",
-  "lat": 39.9621057,
-  "lon": 140.728898,
-  "prefecture": "秋田県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "onsen",
-   "amenities": [
-    "openAirBath"
-   ]
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/7615424234"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -37495,29 +36915,6 @@
   }
  },
  {
-  "id": "onsen:osm:node-8345699417",
-  "category": "onsen",
-  "name": "押上温泉 大黒湯",
-  "lat": 35.7050084,
-  "lon": 139.8136454,
-  "prefecture": "東京都",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "openingHours": "We-Mo 15:00-10:00",
-   "dayUse": "confirmed",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "official": "https://www.daikokuyu.com",
-   "detail": "https://www.openstreetmap.org/node/8345699417"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
   "id": "onsen:osm:node-8353772785",
   "category": "onsen",
   "name": "大玉温泉 金泉閣",
@@ -37661,30 +37058,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/node/8407079382"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:node-8427791256",
-  "category": "onsen",
-  "name": "ピリカの湯 宿泊客専用貸切露天風呂",
-  "lat": 42.5596328,
-  "lon": 141.368743,
-  "prefecture": "北海道",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "onsen",
-   "amenities": [
-    "openAirBath"
-   ]
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/8427791256"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -38749,33 +38122,6 @@
   }
  },
  {
-  "id": "onsen:osm:node-9166321860",
-  "category": "onsen",
-  "name": "ソラリア西鉄ホテル札幌宿泊客専用大浴場",
-  "lat": 43.0655045,
-  "lon": 141.3485546,
-  "prefecture": "北海道",
-  "municipality": "札幌市",
-  "address": "北海道札幌市中央区北4条西5丁目1-2",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "openingHours": "06:00-09:00,15:00-25:00",
-   "dayUse": "confirmed",
-   "bathKind": "onsen",
-   "amenities": [
-    "openAirBath"
-   ]
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/9166321860"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
   "id": "onsen:osm:node-9196955795",
   "category": "onsen",
   "name": "黒磯温泉かんすい苑 覚楽",
@@ -39313,7 +38659,6 @@
   "status": "open",
   "attributes": {
    "bath": "onsite",
-   "openingHours": "Sa-Th",
    "dayUse": "confirmed",
    "bathKind": "sento"
   },
@@ -44461,27 +43806,6 @@
   }
  },
  {
-  "id": "onsen:osm:way-1064365492",
-  "category": "onsen",
-  "name": "岩盤浴さくら",
-  "lat": 33.1927686,
-  "lon": 130.3148562,
-  "prefecture": "佐賀県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/1064365492"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
   "id": "onsen:osm:way-1065790642",
   "category": "onsen",
   "name": "土佐望月温泉 姫若子の湯",
@@ -45222,27 +44546,6 @@
   "links": {
    "official": "https://www.nankishirahama.jp/spot/detail.php?spot_id=15",
    "detail": "https://www.openstreetmap.org/way/1111850313"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:way-1119287809",
-  "category": "onsen",
-  "name": "久美浜温泉 湯元館",
-  "lat": 35.6405307,
-  "lon": 134.9448062,
-  "prefecture": "京都府",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "possible",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/1119287809"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -46962,27 +46265,6 @@
   }
  },
  {
-  "id": "onsen:osm:way-1271882701",
-  "category": "onsen",
-  "name": "青井岳温泉",
-  "lat": 31.8294923,
-  "lon": 131.2251261,
-  "prefecture": "宮崎県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/1271882701"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
   "id": "onsen:osm:way-1271894515",
   "category": "onsen",
   "name": "西条温泉とくら",
@@ -47154,27 +46436,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/1294628595"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:way-1294712864",
-  "category": "onsen",
-  "name": "寮風呂",
-  "lat": 35.1380665,
-  "lon": 138.8855454,
-  "prefecture": "静岡県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/1294712864"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -49120,27 +48381,6 @@
   "source": {
    "name": "OpenStreetMap",
    "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:way-1498421438",
-  "category": "onsen",
-  "name": "Onsen",
-  "lat": 33.025636,
-  "lon": 130.7791395,
-  "prefecture": "熊本県",
-  "status": "closed",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/1498421438"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
   }
  },
  {
@@ -52113,7 +51353,7 @@
   "status": "open",
   "attributes": {
    "bath": "onsite",
-   "openingHours": "11:30-00:00; 00:00-01:30",
+   "openingHours": "11:30-01:30",
    "dayUse": "confirmed",
    "bathKind": "sento",
    "amenities": [
@@ -52844,7 +52084,7 @@
   "lat": 36.0560474,
   "lon": 138.2616088,
   "prefecture": "長野県",
-  "status": "open",
+  "status": "closed",
   "attributes": {
    "bath": "onsite",
    "dayUse": "confirmed",
@@ -56586,32 +55826,6 @@
   }
  },
  {
-  "id": "onsen:osm:way-312368478",
-  "category": "onsen",
-  "name": "ホテル祖谷温泉",
-  "nameKana": "ほてる そたに おんせん",
-  "lat": 33.9213376,
-  "lon": 133.8174409,
-  "prefecture": "徳島県",
-  "municipality": "三好市",
-  "address": "徳島県三好市池田町松尾松本367-2",
-  "phone": "0883-75-2311",
-  "status": "closed",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "possible",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "official": "https://www.iyaonsen.co.jp",
-   "detail": "https://www.openstreetmap.org/way/312368478"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
-  }
- },
- {
   "id": "onsen:osm:way-312373632",
   "category": "onsen",
   "name": "大歩危祖谷阿波温泉 あわの抄",
@@ -56705,31 +55919,6 @@
   "links": {
    "official": "http://www.e-kamikatsu.jp/",
    "detail": "https://www.openstreetmap.org/way/312688303"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:way-312705164",
-  "category": "onsen",
-  "name": "神山温泉 ホテル四季の里&いやしの湯",
-  "lat": 33.9717331,
-  "lon": 134.3700025,
-  "prefecture": "徳島県",
-  "municipality": "神山町",
-  "address": "徳島県神山町神領字本上角神領字本上角80-2",
-  "phone": "088-676-1117",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "possible",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "official": "http://kamiyama-spa.com",
-   "detail": "https://www.openstreetmap.org/way/312705164"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -58220,28 +57409,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/351025470"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:way-351989502",
-  "category": "onsen",
-  "name": "日航亭・大湯",
-  "lat": 35.0981886,
-  "lon": 139.0710473,
-  "prefecture": "静岡県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "official": "https://nikkoutei.amebaownd.com/",
-   "detail": "https://www.openstreetmap.org/way/351989502"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -60019,7 +59186,6 @@
   "status": "open",
   "attributes": {
    "bath": "onsite",
-   "openingHours": "We off",
    "dayUse": "confirmed",
    "bathKind": "onsen"
   },
@@ -63234,27 +62400,6 @@
   }
  },
  {
-  "id": "onsen:osm:way-428565171",
-  "category": "onsen",
-  "name": "モエレ天然温泉 たまゆらの杜",
-  "lat": 43.1260898,
-  "lon": 141.4158592,
-  "prefecture": "北海道",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/428565171"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
   "id": "onsen:osm:way-429021686",
   "category": "onsen",
   "name": "二股らぢうむ温泉",
@@ -63292,27 +62437,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/429089183"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:way-429226845",
-  "category": "onsen",
-  "name": "定山渓温泉 湯の花定山渓殿",
-  "lat": 42.9630123,
-  "lon": 141.1582585,
-  "prefecture": "北海道",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/429226845"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -63648,7 +62772,7 @@
  {
   "id": "onsen:osm:way-431427745",
   "category": "onsen",
-  "name": "黒松内温泉 ぶなの森 (営業再開)",
+  "name": "黒松内温泉 ぶなの森",
   "lat": 42.657094,
   "lon": 140.3093679,
   "prefecture": "北海道",
@@ -64194,31 +63318,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/437386269"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:way-437443691",
-  "category": "onsen",
-  "name": "みついし昆布温泉 蔵三",
-  "lat": 42.2200926,
-  "lon": 142.6352142,
-  "prefecture": "北海道",
-  "municipality": "新ひだか町",
-  "address": "北海道新ひだか町三石鳧舞162",
-  "phone": "0146-34-2300",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "possible",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "official": "https://kurazo.jp/",
-   "detail": "https://www.openstreetmap.org/way/437443691"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -67680,27 +66779,6 @@
   }
  },
  {
-  "id": "onsen:osm:way-486049332",
-  "category": "onsen",
-  "name": "みのり",
-  "lat": 34.723696,
-  "lon": 135.3924018,
-  "prefecture": "兵庫県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/486049332"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
   "id": "onsen:osm:way-487453114",
   "category": "onsen",
   "name": "津別町公衆浴場",
@@ -69159,7 +68237,6 @@
   "status": "open",
   "attributes": {
    "bath": "onsite",
-   "openingHours": "Tu off",
    "dayUse": "confirmed",
    "bathKind": "onsen"
   },
@@ -71706,27 +70783,6 @@
   }
  },
  {
-  "id": "onsen:osm:way-553132608",
-  "category": "onsen",
-  "name": "宇奈月温泉総湯 湯めどころ宇奈月",
-  "lat": 36.8778876,
-  "lon": 137.559409,
-  "prefecture": "富山県",
-  "status": "closed",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/553132608"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
-  }
- },
- {
   "id": "onsen:osm:way-553132616",
   "category": "onsen",
   "name": "手足ぬくもり ひばり野湯",
@@ -73008,27 +72064,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/568077060"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:way-568202013",
-  "category": "onsen",
-  "name": "岩盤浴 丸亀天照の癒",
-  "lat": 34.2777435,
-  "lon": 133.7992625,
-  "prefecture": "香川県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/568202013"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -75035,31 +74070,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/615286800"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:way-615858867",
-  "category": "onsen",
-  "name": "岩盤浴なごみsalasala",
-  "lat": 34.5671167,
-  "lon": 133.770521,
-  "prefecture": "岡山県",
-  "address": "岡山県倉敷市吉岡293-1",
-  "phone": "086-430-3500",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "openingHours": "10:00-21:00",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "official": "https://www.salasala-k.com/index.php?FrontPage",
-   "detail": "https://www.openstreetmap.org/way/615858867"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -78285,31 +77295,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/669253922"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:way-669620007",
-  "category": "onsen",
-  "name": "微温湯温泉 旅館 二階堂",
-  "lat": 37.7289507,
-  "lon": 140.2931398,
-  "prefecture": "福島県",
-  "municipality": "福島市",
-  "address": "福島県福島市桜本温湯11",
-  "phone": "024-591-3173",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "possible",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "official": "http://www.takayuonsen.jp/nikaidou/",
-   "detail": "https://www.openstreetmap.org/way/669620007"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -82796,7 +81781,7 @@
   "lat": 36.4033053,
   "lon": 138.2720567,
   "prefecture": "長野県",
-  "status": "open",
+  "status": "closed",
   "attributes": {
    "bath": "onsite",
    "dayUse": "confirmed",
@@ -83440,27 +82425,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/682412336"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:way-682418015",
-  "category": "onsen",
-  "name": "新穂高ビジターセンター 神宝乃湯",
-  "lat": 36.2818221,
-  "lon": 137.5806023,
-  "prefecture": "岐阜県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/682418015"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -102986,27 +101950,6 @@
   }
  },
  {
-  "id": "onsen:osm:way-696709993",
-  "category": "onsen",
-  "name": "そうま温泉 天宝の湯",
-  "lat": 37.8084117,
-  "lon": 140.9188216,
-  "prefecture": "福島県",
-  "status": "closed",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/696709993"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
-  }
- },
- {
   "id": "onsen:osm:way-696718322",
   "category": "onsen",
   "name": "かわうちの湯",
@@ -108358,7 +107301,7 @@
  {
   "id": "onsen:osm:way-713542940",
   "category": "onsen",
-  "name": "高齢者憩いの家 松寿荘(座標誤差あり)",
+  "name": "高齢者憩いの家 松寿荘",
   "lat": 37.0596199,
   "lon": 138.6004415,
   "prefecture": "新潟県",
@@ -108883,27 +107826,6 @@
   "source": {
    "name": "OpenStreetMap",
    "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:way-713921525",
-  "category": "onsen",
-  "name": "小平天然温泉 テルメ小川",
-  "lat": 35.7320383,
-  "lon": 139.4517794,
-  "prefecture": "東京都",
-  "status": "closed",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/713921525"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
   }
  },
  {
@@ -110482,7 +109404,7 @@
   "lat": 34.7893913,
   "lon": 135.2105965,
   "prefecture": "兵庫県",
-  "status": "open",
+  "status": "closed",
   "attributes": {
    "bath": "onsite",
    "dayUse": "confirmed",
@@ -111319,27 +110241,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/754259278"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:way-754275836",
-  "category": "onsen",
-  "name": "えんの湯",
-  "lat": 40.5028302,
-  "lon": 141.50846,
-  "prefecture": "青森県",
-  "status": "open",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "confirmed",
-   "bathKind": "sento"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/754275836"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -112190,27 +111091,6 @@
   "source": {
    "name": "OpenStreetMap",
    "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "onsen:osm:way-797047639",
-  "category": "onsen",
-  "name": "かくのだて温泉",
-  "lat": 39.5942161,
-  "lon": 140.5626797,
-  "prefecture": "秋田県",
-  "status": "closed",
-  "attributes": {
-   "bath": "onsite",
-   "dayUse": "possible",
-   "bathKind": "onsen"
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/797047639"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
   }
  },
  {

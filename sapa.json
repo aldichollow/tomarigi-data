@@ -1,25 +1,5 @@
 [
  {
-  "id": "sapa:osm:node-1069300439",
-  "category": "sapa",
-  "name": "池田PA",
-  "lat": 34.0052299,
-  "lon": 133.7067772,
-  "prefecture": "徳島県",
-  "status": "closed",
-  "attributes": {
-   "sapaKind": "pa",
-   "expresswayOnly": true
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/1069300439"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
-  }
- },
- {
   "id": "sapa:osm:node-13176493598",
   "category": "sapa",
   "name": "真亀PA",
@@ -41,126 +21,6 @@
   "source": {
    "name": "OpenStreetMap",
    "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "sapa:osm:node-1539126594",
-  "category": "sapa",
-  "name": "鞍手PA",
-  "lat": 33.7746244,
-  "lon": 130.6900919,
-  "prefecture": "福岡県",
-  "status": "closed",
-  "attributes": {
-   "sapaKind": "pa",
-   "expresswayOnly": true
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/1539126594"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
-  }
- },
- {
-  "id": "sapa:osm:node-1560506762",
-  "category": "sapa",
-  "name": "井上PA",
-  "lat": 33.4008215,
-  "lon": 130.5741326,
-  "prefecture": "福岡県",
-  "status": "closed",
-  "attributes": {
-   "sapaKind": "pa",
-   "expresswayOnly": true
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/1560506762"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
-  }
- },
- {
-  "id": "sapa:osm:node-2450324814",
-  "category": "sapa",
-  "name": "安濃サービスエリア",
-  "lat": 34.7791337,
-  "lon": 136.4679712,
-  "prefecture": "三重県",
-  "status": "closed",
-  "attributes": {
-   "sapaKind": "sa",
-   "expresswayOnly": true
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/2450324814"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
-  }
- },
- {
-  "id": "sapa:osm:node-2523256747",
-  "category": "sapa",
-  "name": "津田の松原SA",
-  "lat": 34.2768986,
-  "lon": 134.2641722,
-  "prefecture": "香川県",
-  "status": "closed",
-  "attributes": {
-   "sapaKind": "sa",
-   "expresswayOnly": true
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/2523256747"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
-  }
- },
- {
-  "id": "sapa:osm:node-2605666505",
-  "category": "sapa",
-  "name": "土山サービスエリア",
-  "lat": 34.91451,
-  "lon": 136.2936184,
-  "prefecture": "滋賀県",
-  "status": "closed",
-  "attributes": {
-   "sapaKind": "sa",
-   "expresswayOnly": true
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/2605666505"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
-  }
- },
- {
-  "id": "sapa:osm:node-289386566",
-  "category": "sapa",
-  "name": "富士川サービスエリア",
-  "lat": 35.1610278,
-  "lon": 138.6174546,
-  "prefecture": "静岡県",
-  "status": "closed",
-  "attributes": {
-   "sapaKind": "sa",
-   "expresswayOnly": true
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/289386566"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
   }
  },
  {
@@ -205,26 +65,6 @@
   },
   "links": {
    "detail": "https://www.openstreetmap.org/node/3378467552"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
-  }
- },
- {
-  "id": "sapa:osm:node-368151053",
-  "category": "sapa",
-  "name": "池田PA",
-  "lat": 34.0065988,
-  "lon": 133.7065452,
-  "prefecture": "徳島県",
-  "status": "closed",
-  "attributes": {
-   "sapaKind": "pa",
-   "expresswayOnly": true
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/node/368151053"
   },
   "source": {
    "name": "OpenStreetMap",
@@ -796,8 +636,7 @@
     "toilets"
    ],
    "sapaKind": "pa",
-   "direction": "下り",
-   "expresswayOnly": true
+   "direction": "下り"
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/1079021027"
@@ -1816,29 +1655,6 @@
   "source": {
    "name": "OpenStreetMap",
    "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "sapa:osm:way-1337375699",
-  "category": "sapa",
-  "name": "臨時PA",
-  "lat": 34.9116355,
-  "lon": 136.4761021,
-  "prefecture": "三重県",
-  "status": "closed",
-  "attributes": {
-   "amenities": [
-    "toilets"
-   ],
-   "sapaKind": "pa",
-   "expresswayOnly": true
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/1337375699"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
   }
  },
  {
@@ -3478,8 +3294,7 @@
     "toilets"
    ],
    "sapaKind": "pa",
-   "direction": "上り",
-   "expresswayOnly": true
+   "direction": "上り"
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/245822342"
@@ -4786,8 +4601,7 @@
     "toilets"
    ],
    "sapaKind": "pa",
-   "direction": "下り",
-   "expresswayOnly": true
+   "direction": "下り"
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/256303305"
@@ -4814,7 +4628,6 @@
    ],
    "sapaKind": "pa",
    "direction": "上り",
-   "expresswayOnly": true,
    "smartIC": true
   },
   "links": {
@@ -5007,7 +4820,6 @@
     "toilets"
    ],
    "sapaKind": "pa",
-   "expresswayOnly": true,
    "highwayOasis": true
   },
   "links": {
@@ -5505,26 +5317,6 @@
   }
  },
  {
-  "id": "sapa:osm:way-268253381",
-  "category": "sapa",
-  "name": "錦秋湖サービスエリア",
-  "lat": 39.2986887,
-  "lon": 140.8440231,
-  "prefecture": "岩手県",
-  "status": "closed",
-  "attributes": {
-   "sapaKind": "sa",
-   "expresswayOnly": true
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/268253381"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
-  }
- },
- {
   "id": "sapa:osm:way-274917932",
   "category": "sapa",
   "name": "山内PA (上り)",
@@ -5732,8 +5524,7 @@
    "amenities": [
     "toilets"
    ],
-   "sapaKind": "pa",
-   "expresswayOnly": true
+   "sapaKind": "pa"
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/286297617"
@@ -5919,8 +5710,7 @@
     "toilets"
    ],
    "sapaKind": "sa",
-   "direction": "下り",
-   "expresswayOnly": true
+   "direction": "下り"
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/288638391"
@@ -5945,8 +5735,7 @@
     "toilets"
    ],
    "sapaKind": "sa",
-   "direction": "上り",
-   "expresswayOnly": true
+   "direction": "上り"
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/288638392"
@@ -5954,66 +5743,6 @@
   "source": {
    "name": "OpenStreetMap",
    "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "sapa:osm:way-288642432",
-  "category": "sapa",
-  "name": "別所岳SA",
-  "lat": 37.1795251,
-  "lon": 136.8555299,
-  "prefecture": "石川県",
-  "status": "closed",
-  "attributes": {
-   "sapaKind": "sa",
-   "expresswayOnly": true
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/288642432"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
-  }
- },
- {
-  "id": "sapa:osm:way-288781333",
-  "category": "sapa",
-  "name": "パーキングエリア",
-  "lat": 36.9060743,
-  "lon": 136.7699018,
-  "prefecture": "石川県",
-  "status": "closed",
-  "attributes": {
-   "sapaKind": "pa",
-   "expresswayOnly": true
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/288781333"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
-  }
- },
- {
-  "id": "sapa:osm:way-288782433",
-  "category": "sapa",
-  "name": "パーキングエリア",
-  "lat": 36.8999456,
-  "lon": 136.7680868,
-  "prefecture": "石川県",
-  "status": "closed",
-  "attributes": {
-   "sapaKind": "pa",
-   "expresswayOnly": true
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/288782433"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
   }
  },
  {
@@ -6313,34 +6042,6 @@
   "source": {
    "name": "OpenStreetMap",
    "fetchedAt": "2026-12-02"
-  }
- },
- {
-  "id": "sapa:osm:way-312085863",
-  "category": "sapa",
-  "name": "佐野サービスエリア",
-  "lat": 36.3177848,
-  "lon": 139.6188399,
-  "prefecture": "栃木県",
-  "status": "closed",
-  "attributes": {
-   "amenities": [
-    "cafe",
-    "evCharging",
-    "fuel",
-    "restaurant",
-    "shop",
-    "toilets"
-   ],
-   "sapaKind": "sa",
-   "expresswayOnly": true
-  },
-  "links": {
-   "detail": "https://www.openstreetmap.org/way/312085863"
-  },
-  "source": {
-   "name": "OpenStreetMap",
-   "fetchedAt": "2026-10-28"
   }
  },
  {
@@ -16472,8 +16173,7 @@
     "toilets"
    ],
    "sapaKind": "sa",
-   "direction": "上り",
-   "expresswayOnly": true
+   "direction": "上り"
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/444079809"
@@ -21278,8 +20978,7 @@
     "toilets"
    ],
    "sapaKind": "sa",
-   "direction": "上り",
-   "expresswayOnly": true
+   "direction": "上り"
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/452679128"
@@ -23288,8 +22987,7 @@
     "toilets"
    ],
    "sapaKind": "pa",
-   "direction": "下り",
-   "expresswayOnly": true
+   "direction": "下り"
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/485352695"
@@ -23313,8 +23011,7 @@
     "toilets"
    ],
    "sapaKind": "pa",
-   "direction": "上り",
-   "expresswayOnly": true
+   "direction": "上り"
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/485352696"
@@ -23364,8 +23061,7 @@
    "amenities": [
     "toilets"
    ],
-   "sapaKind": "pa",
-   "expresswayOnly": true
+   "sapaKind": "pa"
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/487638654"
@@ -23541,8 +23237,7 @@
     "toilets"
    ],
    "sapaKind": "sa",
-   "direction": "上り",
-   "expresswayOnly": true
+   "direction": "上り"
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/500200986"
@@ -24084,8 +23779,7 @@
    "amenities": [
     "toilets"
    ],
-   "sapaKind": "pa",
-   "expresswayOnly": true
+   "sapaKind": "pa"
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/561148834"
@@ -24212,8 +23906,7 @@
     "toilets"
    ],
    "sapaKind": "pa",
-   "direction": "下り",
-   "expresswayOnly": true
+   "direction": "下り"
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/569785156"
@@ -24548,8 +24241,7 @@
     "toilets"
    ],
    "sapaKind": "sa",
-   "direction": "下り",
-   "expresswayOnly": true
+   "direction": "下り"
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/628782455"
@@ -25175,8 +24867,7 @@
     "shop",
     "toilets"
    ],
-   "sapaKind": "pa",
-   "expresswayOnly": true
+   "sapaKind": "pa"
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/678401610"
@@ -25375,8 +25066,7 @@
     "toilets"
    ],
    "sapaKind": "pa",
-   "direction": "上り",
-   "expresswayOnly": true
+   "direction": "上り"
   },
   "links": {
    "detail": "https://www.openstreetmap.org/way/678627971"

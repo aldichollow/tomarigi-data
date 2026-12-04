@@ -225,14 +225,14 @@
  },
  {
   "id": "michinoeki:mlit:01-45058195",
-  "name": "そうべつ情報館ｉ（アイ）",
+  "name": "そうべつ情報館i（アイ）",
   "lat": 42.5587033,
   "lon": 140.898993,
   "osm": "https://www.openstreetmap.org/way/971819234"
  },
  {
   "id": "michinoeki:mlit:01-45577415",
-  "name": "スワン４４ねむろ",
+  "name": "スワン44ねむろ",
   "lat": 43.261697,
   "lon": 145.4384362,
   "osm": "https://www.openstreetmap.org/way/561667620"
@@ -337,14 +337,14 @@
  },
  {
   "id": "michinoeki:mlit:01-698ab549",
-  "name": "オーロラタウン９３りくべつ",
+  "name": "オーロラタウン93りくべつ",
   "lat": 43.4676475,
   "lon": 143.7425726,
   "osm": "https://www.openstreetmap.org/way/1111270923"
  },
  {
   "id": "michinoeki:mlit:01-6a9d0615",
-  "name": "風Ｗとままえ",
+  "name": "風Wとままえ",
   "lat": 44.3128456,
   "lon": 141.6564326,
   "osm": "https://www.openstreetmap.org/way/682797820"
@@ -365,7 +365,7 @@
  },
  {
   "id": "michinoeki:mlit:01-6ea0ead5",
-  "name": "あしょろ銀河ホール２１",
+  "name": "あしょろ銀河ホール21",
   "lat": 43.2444814,
   "lon": 143.5466012,
   "osm": "https://www.openstreetmap.org/way/674676856"
@@ -379,7 +379,7 @@
  },
  {
   "id": "michinoeki:mlit:01-74c5bba6",
-  "name": "２７５つきがた",
+  "name": "275つきがた",
   "lat": 43.3419222,
   "lon": 141.6801529,
   "osm": "https://www.openstreetmap.org/way/1350668611"
@@ -596,7 +596,7 @@
  },
  {
   "id": "michinoeki:mlit:01-b040c469",
-  "name": "ルート２２９元和台",
+  "name": "ルート229元和台",
   "lat": 42.0114732,
   "lon": 140.1067059,
   "osm": "https://www.openstreetmap.org/way/562211798"
@@ -876,14 +876,14 @@
  },
  {
   "id": "michinoeki:mlit:01-ffeab8e6",
-  "name": "２３０ルスツ",
+  "name": "230ルスツ",
   "lat": 42.7403588,
   "lon": 140.8846747,
   "osm": "https://www.openstreetmap.org/way/562731649"
  },
  {
   "id": "michinoeki:mlit:01-ffef7c78",
-  "name": "ピア２１しほろ",
+  "name": "ピア21しほろ",
   "lat": 43.1442774,
   "lon": 143.2394748,
   "osm": "https://www.openstreetmap.org/way/562015197"
@@ -893,7 +893,7 @@
   "name": "奥入瀬",
   "lat": 40.5859863,
   "lon": 141.1183465,
-  "osm": null
+  "osm": "https://www.openstreetmap.org/way/558458095"
  },
  {
   "id": "michinoeki:mlit:02-0e2562d6",
@@ -1257,7 +1257,7 @@
   "name": "やまだ",
   "lat": 39.4782162,
   "lon": 141.9531528,
-  "osm": null
+  "osm": "https://www.openstreetmap.org/way/1196261998"
  },
  {
   "id": "michinoeki:mlit:03-c5f2a14c",
@@ -1446,7 +1446,7 @@
   "name": "七ヶ宿",
   "lat": 37.9819087,
   "lon": 140.4668759,
-  "osm": null
+  "osm": "https://www.openstreetmap.org/way/169068682"
  },
  {
   "id": "michinoeki:mlit:04-ef2639af",
@@ -1873,7 +1873,7 @@
   "name": "安達",
   "lat": 37.6360788,
   "lon": 140.483616,
-  "osm": "https://www.openstreetmap.org/node/1803597390"
+  "osm": "https://www.openstreetmap.org/way/387536345"
  },
  {
   "id": "michinoeki:mlit:07-1e0ab249",
@@ -2052,7 +2052,7 @@
  },
  {
   "id": "michinoeki:mlit:07-e929721e",
-  "name": "きらら２８９",
+  "name": "きらら289",
   "lat": 37.2217316,
   "lon": 139.5427186,
   "osm": "https://www.openstreetmap.org/way/550632492"
@@ -3102,7 +3102,7 @@
  },
  {
   "id": "michinoeki:mlit:15-54636eed",
-  "name": "Ｒ２９０とちお",
+  "name": "R290とちお",
   "lat": 37.4596447,
   "lon": 139.007262,
   "osm": "https://www.openstreetmap.org/way/362076902"
@@ -4208,7 +4208,7 @@
  },
  {
   "id": "michinoeki:mlit:21-37e983f1",
-  "name": "可児ッテ「ＣＡＮＩＴＴＥ」",
+  "name": "可児ッテ「CANITTE」",
   "lat": 35.430166,
   "lon": 137.1012801,
   "osm": "https://www.openstreetmap.org/relation/3302482"
@@ -4289,13 +4289,6 @@
   "lat": 36.2490463,
   "lon": 137.4999058,
   "osm": "https://www.openstreetmap.org/node/448044696"
- },
- {
-  "id": "michinoeki:mlit:21-7630271f",
-  "name": "清流白川 クオーレの里",
-  "lat": 35.5956633,
-  "lon": 137.2189291,
-  "osm": null
  },
  {
   "id": "michinoeki:mlit:21-7b641449",
@@ -4435,7 +4428,7 @@
   "name": "土岐美濃焼街道",
   "lat": 35.336157,
   "lon": 137.2232687,
-  "osm": null
+  "osm": "https://www.openstreetmap.org/way/564540584"
  },
  {
   "id": "michinoeki:mlit:21-e5f980f5",
@@ -4638,7 +4631,7 @@
   "name": "宇津ノ谷峠（静岡側）",
   "lat": 34.9373924,
   "lon": 138.3095783,
-  "osm": null
+  "osm": "https://www.openstreetmap.org/node/13698340632"
  },
  {
   "id": "michinoeki:mlit:22-f0783f0a",
@@ -5065,7 +5058,7 @@
   "name": "京丹波 味夢の里",
   "lat": 35.1563026,
   "lon": 135.4166222,
-  "osm": null
+  "osm": "https://www.openstreetmap.org/way/826102287"
  },
  {
   "id": "michinoeki:mlit:26-ad8c9d65",
@@ -5454,7 +5447,7 @@
  },
  {
   "id": "michinoeki:mlit:29-89366656",
-  "name": "針Ｔ・Ｒ・Ｓ",
+  "name": "針T・R・S",
   "lat": 34.6101265,
   "lon": 135.9631104,
   "osm": "https://www.openstreetmap.org/way/376782611"
@@ -5510,7 +5503,7 @@
  },
  {
   "id": "michinoeki:mlit:29-e9ac4a31",
-  "name": "吉野路 大淀ｉセンター",
+  "name": "吉野路 大淀iセンター",
   "lat": 34.4123716,
   "lon": 135.7973363,
   "osm": "https://www.openstreetmap.org/way/998325443"
@@ -5569,7 +5562,7 @@
   "name": "田辺市龍神ごまさんスカイタワー",
   "lat": 34.0612988,
   "lon": 135.5643822,
-  "osm": null
+  "osm": "https://www.openstreetmap.org/node/6387010483"
  },
  {
   "id": "michinoeki:mlit:30-39546a3a",
@@ -5885,13 +5878,6 @@
   "lat": 34.9680533,
   "lon": 132.6416622,
   "osm": "https://www.openstreetmap.org/way/442982801"
- },
- {
-  "id": "michinoeki:mlit:32-37719ca4",
-  "name": "邑南の里",
-  "lat": 34.8533185,
-  "lon": 132.517581,
-  "osm": null
  },
  {
   "id": "michinoeki:mlit:32-39648c21",
@@ -6217,7 +6203,7 @@
  },
  {
   "id": "michinoeki:mlit:34-a8381cfb",
-  "name": "遊ＹＯＵさろん東城",
+  "name": "遊YOUさろん東城",
   "lat": 34.8896588,
   "lon": 133.2757765,
   "osm": "https://www.openstreetmap.org/node/3846433676"
@@ -6273,7 +6259,7 @@
  },
  {
   "id": "michinoeki:mlit:34-edcaa261",
-  "name": "舞ロードＩＣ千代田",
+  "name": "舞ロードIC千代田",
   "lat": 34.6743233,
   "lon": 132.5417598,
   "osm": "https://www.openstreetmap.org/way/442981223"
@@ -6406,7 +6392,7 @@
  },
  {
   "id": "michinoeki:mlit:35-916a0a7e",
-  "name": "うり坊の郷ｋａｔａｍａｔａ",
+  "name": "うり坊の郷katamata",
   "lat": 34.4834213,
   "lon": 131.6322174,
   "osm": "https://www.openstreetmap.org/node/5513602143"
@@ -6738,7 +6724,7 @@
   "name": "津島熱田温泉",
   "lat": 33.1395046,
   "lon": 132.5210562,
-  "osm": null
+  "osm": "https://www.openstreetmap.org/way/440437750"
  },
  {
   "id": "michinoeki:mlit:38-30961900",
@@ -6808,7 +6794,7 @@
   "name": "佐田岬半島ミュージアム",
   "lat": 33.4475426,
   "lon": 132.2581163,
-  "osm": null
+  "osm": "https://www.openstreetmap.org/way/437563632"
  },
  {
   "id": "michinoeki:mlit:38-acee7d9d",
@@ -6826,7 +6812,7 @@
  },
  {
   "id": "michinoeki:mlit:38-f1394e11",
-  "name": "伯方Ｓ・Ｃパーク",
+  "name": "伯方S・Cパーク",
   "lat": 34.2027824,
   "lon": 133.0754968,
   "osm": "https://www.openstreetmap.org/way/714387569"
@@ -6840,7 +6826,7 @@
  },
  {
   "id": "michinoeki:mlit:38-f26a15b0",
-  "name": "みしょうＭＩＣ",
+  "name": "みしょうMIC",
   "lat": 32.9589072,
   "lon": 132.5616594,
   "osm": "https://www.openstreetmap.org/way/437439671"
@@ -6924,7 +6910,7 @@
  },
  {
   "id": "michinoeki:mlit:39-53d115f1",
-  "name": "６３３美の里",
+  "name": "633美の里",
   "lat": 33.6435072,
   "lon": 133.328399,
   "osm": "https://www.openstreetmap.org/node/4782034918"
@@ -7211,7 +7197,7 @@
  },
  {
   "id": "michinoeki:mlit:42-1d8b2833",
-  "name": "させぼっくす ９９",
+  "name": "させぼっくす 99",
   "lat": 33.2014365,
   "lon": 129.6719399,
   "osm": "https://www.openstreetmap.org/way/1199351701"
@@ -7267,7 +7253,7 @@
  },
  {
   "id": "michinoeki:mlit:42-ffad8caa",
-  "name": "２５１いいもりじゃがーロード",
+  "name": "251いいもりじゃがーロード",
   "lat": 32.7853688,
   "lon": 130.046011,
   "osm": "https://www.openstreetmap.org/way/1516216831"
@@ -7487,7 +7473,7 @@
   "name": "ゆふいん",
   "lat": 33.2606342,
   "lon": 131.327305,
-  "osm": null
+  "osm": "https://www.openstreetmap.org/node/3127938636"
  },
  {
   "id": "michinoeki:mlit:44-2119ed1e",

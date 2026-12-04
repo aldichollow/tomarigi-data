@@ -926,7 +926,7 @@
  {
   "id": "michinoeki:mlit:01-ee76cb77",
   "motorwayM": 70,
-  "motorwayName": "旭川紋別自動車道;上越白滝道路",
+  "motorwayName": "旭川紋別自動車道・上越白滝道路",
   "railwayM": 340,
   "trunkM": 420
  },
@@ -947,7 +947,7 @@
  {
   "id": "michinoeki:mlit:01-f26dbc5c",
   "motorwayM": 170,
-  "motorwayName": "旭川紋別自動車道;丸瀬布遠軽道路",
+  "motorwayName": "旭川紋別自動車道・丸瀬布遠軽道路",
   "railwayM": 1260,
   "trunkM": 190
  },
@@ -1059,7 +1059,7 @@
  {
   "id": "michinoeki:mlit:02-8237fad8",
   "motorwayM": 180,
-  "motorwayName": "下北半島縦貫道路;横浜南バイパス",
+  "motorwayName": "下北半島縦貫道路・横浜南バイパス",
   "railwayM": 600,
   "trunkM": 60
  },
@@ -1185,14 +1185,14 @@
  {
   "id": "michinoeki:mlit:03-07391d5f",
   "motorwayM": 250,
-  "motorwayName": "三陸沿岸道路;田野畑道路",
+  "motorwayName": "三陸沿岸道路・田野畑道路",
   "railwayM": null,
   "trunkM": 70
  },
  {
   "id": "michinoeki:mlit:03-141c7d85",
   "motorwayM": 140,
-  "motorwayName": "三陸沿岸道路;普代道路",
+  "motorwayName": "三陸沿岸道路・普代道路",
   "railwayM": 50,
   "trunkM": 240
  },
@@ -1227,7 +1227,7 @@
  {
   "id": "michinoeki:mlit:03-29ff364b",
   "motorwayM": 440,
-  "motorwayName": "三陸沿岸道路;山田道路",
+  "motorwayName": "三陸沿岸道路・山田道路",
   "railwayM": 140,
   "trunkM": 40
  },
@@ -1262,7 +1262,7 @@
  {
   "id": "michinoeki:mlit:03-411a37d5",
   "motorwayM": 450,
-  "motorwayName": "三陸沿岸道路;吉浜道路",
+  "motorwayName": "三陸沿岸道路・吉浜道路",
   "railwayM": 920,
   "trunkM": 20
  },
@@ -1339,7 +1339,7 @@
  {
   "id": "michinoeki:mlit:03-931036a0",
   "motorwayM": 130,
-  "motorwayName": "三陸沿岸道路;久慈北道路",
+  "motorwayName": "三陸沿岸道路・久慈北道路",
   "railwayM": 440,
   "trunkM": 100
  },
@@ -1381,7 +1381,7 @@
  {
   "id": "michinoeki:mlit:03-ba4feffd",
   "motorwayM": 450,
-  "motorwayName": "三陸沿岸道路;山田宮古道路",
+  "motorwayName": "三陸沿岸道路・山田宮古道路",
   "railwayM": 670,
   "trunkM": 200
  },
@@ -1409,7 +1409,7 @@
  {
   "id": "michinoeki:mlit:03-e05e9c46",
   "motorwayM": 220,
-  "motorwayName": "釜石自動車道;釜石道路",
+  "motorwayName": "釜石自動車道・釜石道路",
   "railwayM": 180,
   "trunkM": 20
  },
@@ -1507,7 +1507,7 @@
  {
   "id": "michinoeki:mlit:04-6bec780b",
   "motorwayM": 100,
-  "motorwayName": "三陸沿岸道路;登米志津川道路",
+  "motorwayName": "三陸沿岸道路・登米志津川道路",
   "railwayM": null,
   "trunkM": 110
  },
@@ -1528,7 +1528,7 @@
  {
   "id": "michinoeki:mlit:04-a6516842",
   "motorwayM": 120,
-  "motorwayName": "三陸沿岸道路;矢本石巻道路",
+  "motorwayName": "三陸沿岸道路・矢本石巻道路",
   "railwayM": 1980,
   "trunkM": 2000
  },
@@ -1752,7 +1752,7 @@
  {
   "id": "michinoeki:mlit:05-d66b8d51",
   "motorwayM": 410,
-  "motorwayName": "東北中央自動車道;湯沢横手道路",
+  "motorwayName": "東北中央自動車道・湯沢横手道路",
   "railwayM": 530,
   "trunkM": 70
  },
@@ -1794,7 +1794,7 @@
  {
   "id": "michinoeki:mlit:05-e9856cd2",
   "motorwayM": 120,
-  "motorwayName": "秋田自動車道;鷹巣大館道路",
+  "motorwayName": "秋田自動車道・鷹巣大館道路",
   "railwayM": null,
   "trunkM": 50
  },
@@ -1808,7 +1808,7 @@
  {
   "id": "michinoeki:mlit:05-f81e2a2d",
   "motorwayM": 400,
-  "motorwayName": "東北中央自動車道;湯沢横手道路",
+  "motorwayName": "東北中央自動車道・湯沢横手道路",
   "railwayM": 630,
   "trunkM": 50
  },
@@ -1955,7 +1955,7 @@
  {
   "id": "michinoeki:mlit:06-bff468f3",
   "motorwayM": 100,
-  "motorwayName": "東北中央自動車道;尾花沢新庄道路",
+  "motorwayName": "東北中央自動車道・尾花沢新庄道路",
   "railwayM": 290,
   "trunkM": 190
  },
@@ -2221,7 +2221,7 @@
  {
   "id": "michinoeki:mlit:07-ec40070e",
   "motorwayM": 90,
-  "motorwayName": "東北中央自動車道;相馬福島道路",
+  "motorwayName": "東北中央自動車道・相馬福島道路",
   "railwayM": null,
   "trunkM": 60
  },
@@ -2998,7 +2998,7 @@
  {
   "id": "michinoeki:mlit:12-684f748f",
   "motorwayM": 90,
-  "motorwayName": "首都圏中央連絡自動車道;東京湾横断・木更津東金道路",
+  "motorwayName": "首都圏中央連絡自動車道・東京湾横断・木更津東金道路",
   "railwayM": 410,
   "trunkM": 60
  },
@@ -3887,7 +3887,7 @@
  {
   "id": "michinoeki:mlit:18-ee1fcf4c",
   "motorwayM": 210,
-  "motorwayName": "中部縦貫自動車道;大野油坂道路",
+  "motorwayName": "中部縦貫自動車道・大野油坂道路",
   "railwayM": 620,
   "trunkM": 150
  },
@@ -4811,7 +4811,7 @@
  {
   "id": "michinoeki:mlit:21-f091f712",
   "motorwayM": 360,
-  "motorwayName": "中部縦貫自動車道;油坂峠道路",
+  "motorwayName": "中部縦貫自動車道・油坂峠道路",
   "railwayM": 590,
   "trunkM": 40
  },
@@ -4972,7 +4972,7 @@
  {
   "id": "michinoeki:mlit:22-c731688d",
   "motorwayM": 40,
-  "motorwayName": "伊豆縦貫自動車道;天城北道路",
+  "motorwayName": "伊豆縦貫自動車道・天城北道路",
   "railwayM": null,
   "trunkM": 170
  },
@@ -5497,7 +5497,7 @@
  {
   "id": "michinoeki:mlit:26-9a0c0975",
   "motorwayM": 200,
-  "motorwayName": "京都縦貫自動車道;丹波綾部道路",
+  "motorwayName": "京都縦貫自動車道・丹波綾部道路",
   "railwayM": null,
   "trunkM": 890
  },
@@ -5539,7 +5539,7 @@
  {
   "id": "michinoeki:mlit:26-edac7928",
   "motorwayM": 310,
-  "motorwayName": "京都縦貫自動車道;京都丹波道路",
+  "motorwayName": "京都縦貫自動車道・京都丹波道路",
   "railwayM": 20,
   "trunkM": 1780
  },
@@ -5679,7 +5679,7 @@
  {
   "id": "michinoeki:mlit:28-5eb5d6bf",
   "motorwayM": 180,
-  "motorwayName": "北近畿豊岡自動車道;春日和田山道路",
+  "motorwayName": "北近畿豊岡自動車道・春日和田山道路",
   "railwayM": 1520,
   "trunkM": 1270
  },
@@ -5700,7 +5700,7 @@
  {
   "id": "michinoeki:mlit:28-7236d27c",
   "motorwayM": 370,
-  "motorwayName": "北近畿豊岡自動車道;春日和田山道路",
+  "motorwayName": "北近畿豊岡自動車道・春日和田山道路",
   "railwayM": null,
   "trunkM": 1400
  },
@@ -5784,7 +5784,7 @@
  {
   "id": "michinoeki:mlit:28-d59e290b",
   "motorwayM": 410,
-  "motorwayName": "山陰近畿自動車道;浜坂道路",
+  "motorwayName": "山陰近畿自動車道・浜坂道路",
   "railwayM": 1020,
   "trunkM": 120
  },
@@ -5854,7 +5854,7 @@
  {
   "id": "michinoeki:mlit:28-ff3e58d9",
   "motorwayM": 160,
-  "motorwayName": "北近畿豊岡自動車道;八鹿日高道路",
+  "motorwayName": "北近畿豊岡自動車道・八鹿日高道路",
   "railwayM": null,
   "trunkM": 100
  },
@@ -6071,7 +6071,7 @@
  {
   "id": "michinoeki:mlit:30-45a50fcb",
   "motorwayM": 180,
-  "motorwayName": "京奈和自動車道;紀北西道路",
+  "motorwayName": "京奈和自動車道・紀北西道路",
   "railwayM": null,
   "trunkM": null
  },
@@ -6190,7 +6190,7 @@
  {
   "id": "michinoeki:mlit:30-d2d51a34",
   "motorwayM": 80,
-  "motorwayName": "京奈和自動車道;紀北東道路",
+  "motorwayName": "京奈和自動車道・紀北東道路",
   "railwayM": 820,
   "trunkM": 1110
  },
@@ -6260,7 +6260,7 @@
  {
   "id": "michinoeki:mlit:31-246fb605",
   "motorwayM": 130,
-  "motorwayName": "山陰自動車道;青谷・羽合道路",
+  "motorwayName": "山陰自動車道・青谷・羽合道路",
   "railwayM": null,
   "trunkM": 1310
  },
@@ -6288,7 +6288,7 @@
  {
   "id": "michinoeki:mlit:31-4d2a0b5d",
   "motorwayM": 60,
-  "motorwayName": "山陰自動車道;東伯・中山道路",
+  "motorwayName": "山陰自動車道・東伯・中山道路",
   "railwayM": 620,
   "trunkM": 630
  },
@@ -6316,7 +6316,7 @@
  {
   "id": "michinoeki:mlit:31-8080de73",
   "motorwayM": 140,
-  "motorwayName": "山陰自動車道;鳥取西道路",
+  "motorwayName": "山陰自動車道・鳥取西道路",
   "railwayM": 1350,
   "trunkM": null
  },
@@ -6379,7 +6379,7 @@
  {
   "id": "michinoeki:mlit:32-06bd82fe",
   "motorwayM": 370,
-  "motorwayName": "山陰自動車道;静間・仁摩道路",
+  "motorwayName": "山陰自動車道・静間・仁摩道路",
   "railwayM": 960,
   "trunkM": 760
  },
@@ -6477,7 +6477,7 @@
  {
   "id": "michinoeki:mlit:32-81763221",
   "motorwayM": 390,
-  "motorwayName": "山陰自動車道;浜田・三隅道路",
+  "motorwayName": "山陰自動車道・浜田・三隅道路",
   "railwayM": 120,
   "trunkM": 30
  },
@@ -6533,14 +6533,14 @@
  {
   "id": "michinoeki:mlit:32-d6419503",
   "motorwayM": 30,
-  "motorwayName": "山陰自動車道;浜田道路",
+  "motorwayName": "山陰自動車道・浜田道路",
   "railwayM": 140,
   "trunkM": 250
  },
  {
   "id": "michinoeki:mlit:32-dcfe7f28",
   "motorwayM": 410,
-  "motorwayName": "山陰自動車道;朝山・大田道路",
+  "motorwayName": "山陰自動車道・朝山・大田道路",
   "railwayM": 810,
   "trunkM": 40
  },
@@ -6617,7 +6617,7 @@
  {
   "id": "michinoeki:mlit:33-38348277",
   "motorwayM": 60,
-  "motorwayName": "鳥取自動車道;志戸坂峠道路",
+  "motorwayName": "鳥取自動車道・志戸坂峠道路",
   "railwayM": 140,
   "trunkM": 20
  },
@@ -6890,7 +6890,7 @@
  {
   "id": "michinoeki:mlit:35-2aa2fe08",
   "motorwayM": 90,
-  "motorwayName": "山陰自動車道;萩・三隅道路",
+  "motorwayName": "山陰自動車道・萩・三隅道路",
   "railwayM": 160,
   "trunkM": null
  },
@@ -7303,7 +7303,7 @@
  {
   "id": "michinoeki:mlit:38-2284b741",
   "motorwayM": 310,
-  "motorwayName": "西瀬戸自動車道;瀬戸内しまなみ海道",
+  "motorwayName": "西瀬戸自動車道・瀬戸内しまなみ海道",
   "railwayM": null,
   "trunkM": 60
  },
@@ -7317,7 +7317,7 @@
  {
   "id": "michinoeki:mlit:38-29ee1b66",
   "motorwayM": 230,
-  "motorwayName": "松山自動車道;宇和島道路",
+  "motorwayName": "松山自動車道・宇和島道路",
   "railwayM": null,
   "trunkM": 400
  },
@@ -7394,7 +7394,7 @@
  {
   "id": "michinoeki:mlit:38-8fa49551",
   "motorwayM": 180,
-  "motorwayName": "西瀬戸自動車道;瀬戸内しまなみ海道",
+  "motorwayName": "西瀬戸自動車道・瀬戸内しまなみ海道",
   "railwayM": null,
   "trunkM": 40
  },
@@ -7422,14 +7422,14 @@
  {
   "id": "michinoeki:mlit:38-d7809b73",
   "motorwayM": 180,
-  "motorwayName": "今治小松自動車道;今治小松道路",
+  "motorwayName": "今治小松自動車道・今治小松道路",
   "railwayM": 50,
   "trunkM": 20
  },
  {
   "id": "michinoeki:mlit:38-f1394e11",
   "motorwayM": 320,
-  "motorwayName": "西瀬戸自動車道;瀬戸内しまなみ海道",
+  "motorwayName": "西瀬戸自動車道・瀬戸内しまなみ海道",
   "railwayM": null,
   "trunkM": 40
  },
@@ -7457,14 +7457,14 @@
  {
   "id": "michinoeki:mlit:38-fc57a3db",
   "motorwayM": 80,
-  "motorwayName": "松山自動車道;宇和島道路",
+  "motorwayName": "松山自動車道・宇和島道路",
   "railwayM": 910,
   "trunkM": 100
  },
  {
   "id": "michinoeki:mlit:39-17558913",
   "motorwayM": 40,
-  "motorwayName": "高知自動車道;須崎道路",
+  "motorwayName": "高知自動車道・須崎道路",
   "railwayM": 290,
   "trunkM": 40
  },
@@ -7814,7 +7814,7 @@
  {
   "id": "michinoeki:mlit:41-a84d029d",
   "motorwayM": 480,
-  "motorwayName": "有明海沿岸道路;佐賀福富道路",
+  "motorwayName": "有明海沿岸道路・佐賀福富道路",
   "railwayM": null,
   "trunkM": 750
  },
@@ -7849,7 +7849,7 @@
  {
   "id": "michinoeki:mlit:42-1d8b2833",
   "motorwayM": 110,
-  "motorwayName": "西九州自動車道;佐々佐世保道路",
+  "motorwayName": "西九州自動車道・佐々佐世保道路",
   "railwayM": 150,
   "trunkM": 540
  },
@@ -7863,7 +7863,7 @@
  {
   "id": "michinoeki:mlit:42-648056bf",
   "motorwayM": 150,
-  "motorwayName": "西九州自動車道;松浦佐々道路",
+  "motorwayName": "西九州自動車道・松浦佐々道路",
   "railwayM": 150,
   "trunkM": 80
  },
@@ -7884,7 +7884,7 @@
  {
   "id": "michinoeki:mlit:42-99263558",
   "motorwayM": 340,
-  "motorwayName": "がまだすロード;島原深江道路",
+  "motorwayName": "がまだすロード・島原深江道路",
   "railwayM": null,
   "trunkM": 130
  },
@@ -7996,7 +7996,7 @@
  {
   "id": "michinoeki:mlit:43-579a97af",
   "motorwayM": 0,
-  "motorwayName": "南九州自動車道;日奈久芦北道路",
+  "motorwayName": "南九州自動車道・日奈久芦北道路",
   "railwayM": 590,
   "trunkM": 70
  },
@@ -8059,7 +8059,7 @@
  {
   "id": "michinoeki:mlit:43-9b1155ce",
   "motorwayM": 270,
-  "motorwayName": "南九州自動車道;日奈久芦北道路",
+  "motorwayName": "南九州自動車道・日奈久芦北道路",
   "railwayM": 880,
   "trunkM": 940
  },
@@ -8143,7 +8143,7 @@
  {
   "id": "michinoeki:mlit:43-e7f7310d",
   "motorwayM": 180,
-  "motorwayName": "中九州横断道路;滝室坂道路",
+  "motorwayName": "中九州横断道路・滝室坂道路",
   "railwayM": null,
   "trunkM": 30
  },
@@ -8206,7 +8206,7 @@
  {
   "id": "michinoeki:mlit:44-183187a6",
   "motorwayM": 270,
-  "motorwayName": "中津日田道路;三光本耶馬渓道路",
+  "motorwayName": "中津日田道路・三光本耶馬渓道路",
   "railwayM": null,
   "trunkM": 60
  },
@@ -8283,7 +8283,7 @@
  {
   "id": "michinoeki:mlit:44-a34b77e3",
   "motorwayM": 220,
-  "motorwayName": "中九州横断道路;千歳大野道路",
+  "motorwayName": "中九州横断道路・千歳大野道路",
   "railwayM": null,
   "trunkM": null
  },
@@ -8318,7 +8318,7 @@
  {
   "id": "michinoeki:mlit:44-bf1d58dc",
   "motorwayM": 160,
-  "motorwayName": "中九州横断道路;大野竹田道路",
+  "motorwayName": "中九州横断道路・大野竹田道路",
   "railwayM": 90,
   "trunkM": 1630
  },
@@ -10404,7 +10404,7 @@
  {
   "id": "onsen:osm:node-12966456607",
   "motorwayM": 450,
-  "motorwayName": "鳥取自動車道;志戸坂峠道路",
+  "motorwayName": "鳥取自動車道・志戸坂峠道路",
   "railwayM": 740,
   "trunkM": 800
  },
@@ -10726,7 +10726,7 @@
  {
   "id": "onsen:osm:node-13441896796",
   "motorwayM": 460,
-  "motorwayName": "有明海沿岸道路;大川バイパス",
+  "motorwayName": "有明海沿岸道路・大川バイパス",
   "railwayM": 1120,
   "trunkM": 90
  },
@@ -11503,7 +11503,7 @@
  {
   "id": "onsen:osm:node-1762646861",
   "motorwayM": 330,
-  "motorwayName": "高知東部自動車道;南国安芸道路",
+  "motorwayName": "高知東部自動車道・南国安芸道路",
   "railwayM": 70,
   "trunkM": 30
  },
@@ -11531,7 +11531,7 @@
  {
   "id": "onsen:osm:node-1804881151",
   "motorwayM": 260,
-  "motorwayName": "伊豆縦貫自動車道;河津下田道路",
+  "motorwayName": "伊豆縦貫自動車道・河津下田道路",
   "railwayM": null,
   "trunkM": 20
  },
@@ -12847,7 +12847,7 @@
  {
   "id": "onsen:osm:node-4206712127",
   "motorwayM": 280,
-  "motorwayName": "伊豆縦貫自動車道;東駿河湾環状道路",
+  "motorwayName": "伊豆縦貫自動車道・東駿河湾環状道路",
   "railwayM": 1630,
   "trunkM": 820
  },
@@ -16270,7 +16270,7 @@
  {
   "id": "onsen:osm:node-6172370286",
   "motorwayM": 190,
-  "motorwayName": "中部縦貫自動車道;安房峠道路",
+  "motorwayName": "中部縦貫自動車道・安房峠道路",
   "railwayM": null,
   "trunkM": 100
  },
@@ -17418,7 +17418,7 @@
  {
   "id": "onsen:osm:node-6448914615",
   "motorwayM": 260,
-  "motorwayName": "東北中央自動車道;米沢南陽道路",
+  "motorwayName": "東北中央自動車道・米沢南陽道路",
   "railwayM": 10,
   "trunkM": 710
  },
@@ -17901,7 +17901,7 @@
  {
   "id": "onsen:osm:node-6479541833",
   "motorwayM": 170,
-  "motorwayName": "松山自動車道;宇和島道路",
+  "motorwayName": "松山自動車道・宇和島道路",
   "railwayM": null,
   "trunkM": 460
  },
@@ -17964,7 +17964,7 @@
  {
   "id": "onsen:osm:node-6482233816",
   "motorwayM": 170,
-  "motorwayName": "中津日田道路;三光本耶馬渓道路",
+  "motorwayName": "中津日田道路・三光本耶馬渓道路",
   "railwayM": null,
   "trunkM": null
  },
@@ -18062,7 +18062,7 @@
  {
   "id": "onsen:osm:node-6487651405",
   "motorwayM": 90,
-  "motorwayName": "東九州自動車道;隼人道路",
+  "motorwayName": "東九州自動車道・隼人道路",
   "railwayM": 1290,
   "trunkM": 220
  },
@@ -18832,7 +18832,7 @@
  {
   "id": "onsen:osm:node-6568198007",
   "motorwayM": 340,
-  "motorwayName": "中部縦貫自動車道;安房峠道路",
+  "motorwayName": "中部縦貫自動車道・安房峠道路",
   "railwayM": null,
   "trunkM": 60
  },
@@ -20162,7 +20162,7 @@
  {
   "id": "onsen:osm:node-7291354089",
   "motorwayM": 400,
-  "motorwayName": "三陸沿岸道路;高田道路",
+  "motorwayName": "三陸沿岸道路・高田道路",
   "railwayM": null,
   "trunkM": 210
  },
@@ -22038,7 +22038,7 @@
  {
   "id": "onsen:osm:node-9886227987",
   "motorwayM": 150,
-  "motorwayName": "山陰自動車道;米子道路",
+  "motorwayName": "山陰自動車道・米子道路",
   "railwayM": 320,
   "trunkM": 820
  },
@@ -22731,7 +22731,7 @@
  {
   "id": "onsen:osm:way-103832665",
   "motorwayM": 310,
-  "motorwayName": "三陸沿岸道路;仙塩道路",
+  "motorwayName": "三陸沿岸道路・仙塩道路",
   "railwayM": 270,
   "trunkM": 50
  },
@@ -25251,7 +25251,7 @@
  {
   "id": "onsen:osm:way-227483017",
   "motorwayM": 430,
-  "motorwayName": "京奈和自動車道;大和御所道路",
+  "motorwayName": "京奈和自動車道・大和御所道路",
   "railwayM": 1060,
   "trunkM": 170
  },
@@ -25307,7 +25307,7 @@
  {
   "id": "onsen:osm:way-231297989",
   "motorwayM": 360,
-  "motorwayName": "松山外環状道路;インター線",
+  "motorwayName": "松山外環状道路・インター線",
   "railwayM": 810,
   "trunkM": 1330
  },
@@ -25321,7 +25321,7 @@
  {
   "id": "onsen:osm:way-232208900",
   "motorwayM": 230,
-  "motorwayName": "三陸沿岸道路;野田久慈道路",
+  "motorwayName": "三陸沿岸道路・野田久慈道路",
   "railwayM": 1240,
   "trunkM": 660
  },
@@ -25769,7 +25769,7 @@
  {
   "id": "onsen:osm:way-264394520",
   "motorwayM": 360,
-  "motorwayName": "広島高速1号;安芸府中道路",
+  "motorwayName": "広島高速1号・安芸府中道路",
   "railwayM": 1390,
   "trunkM": null
  },
@@ -26224,7 +26224,7 @@
  {
   "id": "onsen:osm:way-292716102",
   "motorwayM": 490,
-  "motorwayName": "東北中央自動車道;米沢南陽道路",
+  "motorwayName": "東北中央自動車道・米沢南陽道路",
   "railwayM": 780,
   "trunkM": 1310
  },
@@ -26266,14 +26266,14 @@
  {
   "id": "onsen:osm:way-294787260",
   "motorwayM": 390,
-  "motorwayName": "京奈和自動車道;橋本道路",
+  "motorwayName": "京奈和自動車道・橋本道路",
   "railwayM": 1120,
   "trunkM": 900
  },
  {
   "id": "onsen:osm:way-295246579",
   "motorwayM": 70,
-  "motorwayName": "秋田自動車道;大館西道路",
+  "motorwayName": "秋田自動車道・大館西道路",
   "railwayM": 30,
   "trunkM": 1300
  },
@@ -29178,7 +29178,7 @@
  {
   "id": "onsen:osm:way-439267657",
   "motorwayM": 340,
-  "motorwayName": "東北中央自動車道;院内道路",
+  "motorwayName": "東北中央自動車道・院内道路",
   "railwayM": 30,
   "trunkM": 100
  },
@@ -30186,7 +30186,7 @@
  {
   "id": "onsen:osm:way-485073727",
   "motorwayM": 460,
-  "motorwayName": "函館江差自動車道;函館茂辺地道路",
+  "motorwayName": "函館江差自動車道・函館茂辺地道路",
   "railwayM": 920,
   "trunkM": 80
  },
@@ -32566,7 +32566,7 @@
  {
   "id": "onsen:osm:way-615286800",
   "motorwayM": 370,
-  "motorwayName": "函館江差自動車道;函館茂辺地道路",
+  "motorwayName": "函館江差自動車道・函館茂辺地道路",
   "railwayM": 900,
   "trunkM": 130
  },
@@ -32615,7 +32615,7 @@
  {
   "id": "onsen:osm:way-617479509",
   "motorwayM": 410,
-  "motorwayName": "松山自動車道;大洲道路",
+  "motorwayName": "松山自動車道・大洲道路",
   "railwayM": 1450,
   "trunkM": 70
  },
@@ -33245,7 +33245,7 @@
  {
   "id": "onsen:osm:way-652859357",
   "motorwayM": 350,
-  "motorwayName": "津軽自動車道;五所川原西バイパス",
+  "motorwayName": "津軽自動車道・五所川原西バイパス",
   "railwayM": 380,
   "trunkM": 30
  },
@@ -33511,7 +33511,7 @@
  {
   "id": "onsen:osm:way-663196882",
   "motorwayM": 320,
-  "motorwayName": "山陰自動車道;鳥取西道路",
+  "motorwayName": "山陰自動車道・鳥取西道路",
   "railwayM": 1570,
   "trunkM": null
  },
@@ -33602,7 +33602,7 @@
  {
   "id": "onsen:osm:way-668051554",
   "motorwayM": 410,
-  "motorwayName": "山陰自動車道;萩・三隅道路",
+  "motorwayName": "山陰自動車道・萩・三隅道路",
   "railwayM": 1100,
   "trunkM": 310
  },
@@ -35310,7 +35310,7 @@
  {
   "id": "onsen:osm:way-682421370",
   "motorwayM": 130,
-  "motorwayName": "中部縦貫自動車道;安房峠道路",
+  "motorwayName": "中部縦貫自動車道・安房峠道路",
   "railwayM": null,
   "trunkM": 80
  },
@@ -35772,7 +35772,7 @@
  {
   "id": "onsen:osm:way-683732705",
   "motorwayM": 340,
-  "motorwayName": "日本海東北自動車道;仁賀保本荘道路",
+  "motorwayName": "日本海東北自動車道・仁賀保本荘道路",
   "railwayM": null,
   "trunkM": null
  },
@@ -35849,7 +35849,7 @@
  {
   "id": "onsen:osm:way-683888442",
   "motorwayM": 490,
-  "motorwayName": "津軽自動車道;鰺ヶ沢道路",
+  "motorwayName": "津軽自動車道・鰺ヶ沢道路",
   "railwayM": 880,
   "trunkM": 40
  },
@@ -38040,7 +38040,7 @@
  {
   "id": "onsen:osm:way-689139365",
   "motorwayM": 150,
-  "motorwayName": "山陰自動車道;湖陵・多伎道路",
+  "motorwayName": "山陰自動車道・湖陵・多伎道路",
   "railwayM": 120,
   "trunkM": 300
  },
@@ -39027,7 +39027,7 @@
  {
   "id": "onsen:osm:way-691395379",
   "motorwayM": 400,
-  "motorwayName": "東九州自動車道;隼人道路",
+  "motorwayName": "東九州自動車道・隼人道路",
   "railwayM": 1500,
   "trunkM": 50
  },
@@ -39160,7 +39160,7 @@
  {
   "id": "onsen:osm:way-691567473",
   "motorwayM": 490,
-  "motorwayName": "南九州自動車道;鹿児島道路",
+  "motorwayName": "南九州自動車道・鹿児島道路",
   "railwayM": 1410,
   "trunkM": null
  },
@@ -39265,7 +39265,7 @@
  {
   "id": "onsen:osm:way-691936658",
   "motorwayM": 220,
-  "motorwayName": "南九州自動車道;芦北出水道路",
+  "motorwayName": "南九州自動車道・芦北出水道路",
   "railwayM": 220,
   "trunkM": 100
  },
@@ -39279,7 +39279,7 @@
  {
   "id": "onsen:osm:way-691945693",
   "motorwayM": 430,
-  "motorwayName": "南九州自動車道;芦北出水道路",
+  "motorwayName": "南九州自動車道・芦北出水道路",
   "railwayM": 190,
   "trunkM": 30
  },
@@ -39321,7 +39321,7 @@
  {
   "id": "onsen:osm:way-691976618",
   "motorwayM": 420,
-  "motorwayName": "南九州自動車道;八代日奈久道路",
+  "motorwayName": "南九州自動車道・八代日奈久道路",
   "railwayM": 90,
   "trunkM": 180
  },
@@ -39699,7 +39699,7 @@
  {
   "id": "onsen:osm:way-692770210",
   "motorwayM": 380,
-  "motorwayName": "西海パールライン;指方バイパス",
+  "motorwayName": "西海パールライン・指方バイパス",
   "railwayM": 1390,
   "trunkM": 1420
  },
@@ -39713,7 +39713,7 @@
  {
   "id": "onsen:osm:way-692787821",
   "motorwayM": 320,
-  "motorwayName": "西九州自動車道;佐世保道路",
+  "motorwayName": "西九州自動車道・佐世保道路",
   "railwayM": 670,
   "trunkM": 150
  },
@@ -39762,14 +39762,14 @@
  {
   "id": "onsen:osm:way-692955865",
   "motorwayM": 290,
-  "motorwayName": "西九州自動車道;唐津道路",
+  "motorwayName": "西九州自動車道・唐津道路",
   "railwayM": null,
   "trunkM": 1630
  },
  {
   "id": "onsen:osm:way-692956358",
   "motorwayM": 280,
-  "motorwayName": "西九州自動車道;唐津道路",
+  "motorwayName": "西九州自動車道・唐津道路",
   "railwayM": null,
   "trunkM": 1650
  },
@@ -41232,7 +41232,7 @@
  {
   "id": "onsen:osm:way-695760436",
   "motorwayM": 190,
-  "motorwayName": "秋田自動車道;大館西道路",
+  "motorwayName": "秋田自動車道・大館西道路",
   "railwayM": 100,
   "trunkM": 130
  },
@@ -42338,7 +42338,7 @@
  {
   "id": "onsen:osm:way-706335834",
   "motorwayM": 240,
-  "motorwayName": "能越自動車道;高岡砺波道路",
+  "motorwayName": "能越自動車道・高岡砺波道路",
   "railwayM": 720,
   "trunkM": 200
  },
@@ -43108,7 +43108,7 @@
  {
   "id": "onsen:osm:way-710620453",
   "motorwayM": 460,
-  "motorwayName": "伊豆縦貫自動車道;東駿河湾環状道路",
+  "motorwayName": "伊豆縦貫自動車道・東駿河湾環状道路",
   "railwayM": 290,
   "trunkM": 1240
  },
@@ -43983,7 +43983,7 @@
  {
   "id": "onsen:osm:way-715063347",
   "motorwayM": 210,
-  "motorwayName": "北近畿豊岡自動車道;八鹿日高道路",
+  "motorwayName": "北近畿豊岡自動車道・八鹿日高道路",
   "railwayM": null,
   "trunkM": 200
  },
@@ -44284,7 +44284,7 @@
  {
   "id": "onsen:osm:way-721158298",
   "motorwayM": 250,
-  "motorwayName": "中部縦貫自動車道;安房峠道路",
+  "motorwayName": "中部縦貫自動車道・安房峠道路",
   "railwayM": null,
   "trunkM": 60
  },
@@ -44438,7 +44438,7 @@
  {
   "id": "onsen:osm:way-746313117",
   "motorwayM": 400,
-  "motorwayName": "第二京阪道路;油小路線",
+  "motorwayName": "第二京阪道路・油小路線",
   "railwayM": 90,
   "trunkM": 190
  },
@@ -45628,7 +45628,7 @@
  {
   "id": "onsen:osm:way-948308333",
   "motorwayM": 90,
-  "motorwayName": "セントレアライン;知多横断道路",
+  "motorwayName": "セントレアライン・知多横断道路",
   "railwayM": 760,
   "trunkM": 1770
  },
@@ -45642,7 +45642,7 @@
  {
   "id": "onsen:osm:way-949599854",
   "motorwayM": 110,
-  "motorwayName": "三遠南信自動車道;飯喬道路",
+  "motorwayName": "三遠南信自動車道・飯喬道路",
   "railwayM": 570,
   "trunkM": 290
  },
@@ -46209,21 +46209,21 @@
  {
   "id": "sapa:osm:way-1137832430",
   "motorwayM": 20,
-  "motorwayName": "能越自動車道;七尾氷見道路",
+  "motorwayName": "能越自動車道・七尾氷見道路",
   "railwayM": null,
   "trunkM": 350
  },
  {
   "id": "sapa:osm:way-1137832670",
   "motorwayM": 20,
-  "motorwayName": "能越自動車道;七尾氷見道路",
+  "motorwayName": "能越自動車道・七尾氷見道路",
   "railwayM": null,
   "trunkM": 380
  },
  {
   "id": "sapa:osm:way-1137974985",
   "motorwayM": 30,
-  "motorwayName": "西九州自動車道;今宿道路",
+  "motorwayName": "西九州自動車道・今宿道路",
   "railwayM": 1150,
   "trunkM": 20
  },
@@ -46377,7 +46377,7 @@
  {
   "id": "sapa:osm:way-130932852",
   "motorwayM": 40,
-  "motorwayName": "東京湾アクアライン;東京湾横断・木更津東金道路",
+  "motorwayName": "東京湾アクアライン・東京湾横断・木更津東金道路",
   "railwayM": null,
   "trunkM": null
  },
@@ -48106,14 +48106,14 @@
  {
   "id": "sapa:osm:way-417627622",
   "motorwayM": 0,
-  "motorwayName": "首都圏中央連絡自動車道;さがみ縦貫道路",
+  "motorwayName": "首都圏中央連絡自動車道・さがみ縦貫道路",
   "railwayM": 1580,
   "trunkM": 420
  },
  {
   "id": "sapa:osm:way-417627627",
   "motorwayM": 60,
-  "motorwayName": "首都圏中央連絡自動車道;さがみ縦貫道路",
+  "motorwayName": "首都圏中央連絡自動車道・さがみ縦貫道路",
   "railwayM": 1530,
   "trunkM": 470
  },
@@ -48400,14 +48400,14 @@
  {
   "id": "sapa:osm:way-436972332",
   "motorwayM": 30,
-  "motorwayName": "西瀬戸自動車道;瀬戸内しまなみ海道",
+  "motorwayName": "西瀬戸自動車道・瀬戸内しまなみ海道",
   "railwayM": null,
   "trunkM": 170
  },
  {
   "id": "sapa:osm:way-436972473",
   "motorwayM": 30,
-  "motorwayName": "西瀬戸自動車道;瀬戸内しまなみ海道",
+  "motorwayName": "西瀬戸自動車道・瀬戸内しまなみ海道",
   "railwayM": null,
   "trunkM": 210
  },
@@ -48890,7 +48890,7 @@
  {
   "id": "sapa:osm:way-443336965",
   "motorwayM": 40,
-  "motorwayName": "三陸沿岸道路;仙台松島道路",
+  "motorwayName": "三陸沿岸道路・仙台松島道路",
   "railwayM": null,
   "trunkM": null
  },
@@ -49940,28 +49940,28 @@
  {
   "id": "sapa:osm:way-443765792",
   "motorwayM": 30,
-  "motorwayName": "西海パールライン;江上バイパス",
+  "motorwayName": "西海パールライン・江上バイパス",
   "railwayM": null,
   "trunkM": 380
  },
  {
   "id": "sapa:osm:way-443766442",
   "motorwayM": 10,
-  "motorwayName": "西海パールライン;江上バイパス",
+  "motorwayName": "西海パールライン・江上バイパス",
   "railwayM": null,
   "trunkM": 470
  },
  {
   "id": "sapa:osm:way-443770808",
   "motorwayM": 30,
-  "motorwayName": "南九州自動車道;鹿児島道路",
+  "motorwayName": "南九州自動車道・鹿児島道路",
   "railwayM": 1000,
   "trunkM": 1190
  },
  {
   "id": "sapa:osm:way-443772794",
   "motorwayM": 20,
-  "motorwayName": "南九州自動車道;鹿児島道路",
+  "motorwayName": "南九州自動車道・鹿児島道路",
   "railwayM": 940,
   "trunkM": 1130
  },
@@ -50129,14 +50129,14 @@
  {
   "id": "sapa:osm:way-444073455",
   "motorwayM": 30,
-  "motorwayName": "能越自動車道;高岡砺波道路",
+  "motorwayName": "能越自動車道・高岡砺波道路",
   "railwayM": 70,
   "trunkM": 1150
  },
  {
   "id": "sapa:osm:way-444073617",
   "motorwayM": 20,
-  "motorwayName": "能越自動車道;高岡砺波道路",
+  "motorwayName": "能越自動車道・高岡砺波道路",
   "railwayM": 140,
   "trunkM": 1080
  },
@@ -50479,7 +50479,7 @@
  {
   "id": "sapa:osm:way-444126696",
   "motorwayM": 60,
-  "motorwayName": "京都縦貫自動車道;綾部宮津道路",
+  "motorwayName": "京都縦貫自動車道・綾部宮津道路",
   "railwayM": null,
   "trunkM": 390
  },
@@ -50528,14 +50528,14 @@
  {
   "id": "sapa:osm:way-444131592",
   "motorwayM": 50,
-  "motorwayName": "京都縦貫自動車道;京都丹波道路",
+  "motorwayName": "京都縦貫自動車道・京都丹波道路",
   "railwayM": 230,
   "trunkM": 250
  },
  {
   "id": "sapa:osm:way-444131821",
   "motorwayM": 40,
-  "motorwayName": "京都縦貫自動車道;京都丹波道路",
+  "motorwayName": "京都縦貫自動車道・京都丹波道路",
   "railwayM": 160,
   "trunkM": 180
  },
@@ -50640,7 +50640,7 @@
  {
   "id": "sapa:osm:way-444492731",
   "motorwayM": 40,
-  "motorwayName": "深川留萌自動車道;深川沼田道路",
+  "motorwayName": "深川留萌自動車道・深川沼田道路",
   "railwayM": null,
   "trunkM": 980
  },
@@ -50682,7 +50682,7 @@
  {
   "id": "sapa:osm:way-444696359",
   "motorwayM": 100,
-  "motorwayName": "首都圏中央連絡自動車道;東京湾横断・木更津東金道路",
+  "motorwayName": "首都圏中央連絡自動車道・東京湾横断・木更津東金道路",
   "railwayM": 790,
   "trunkM": null
  },
@@ -50703,7 +50703,7 @@
  {
   "id": "sapa:osm:way-444734559",
   "motorwayM": 30,
-  "motorwayName": "阪和自動車道;湯浅御坊道路",
+  "motorwayName": "阪和自動車道・湯浅御坊道路",
   "railwayM": 1240,
   "trunkM": 1280
  },
@@ -51102,28 +51102,28 @@
  {
   "id": "sapa:osm:way-445008411",
   "motorwayM": 40,
-  "motorwayName": "道東自動車道;十勝スカイロード",
+  "motorwayName": "道東自動車道・十勝スカイロード",
   "railwayM": null,
   "trunkM": null
  },
  {
   "id": "sapa:osm:way-445015153",
   "motorwayM": 50,
-  "motorwayName": "道東自動車道;十勝スカイロード",
+  "motorwayName": "道東自動車道・十勝スカイロード",
   "railwayM": null,
   "trunkM": null
  },
  {
   "id": "sapa:osm:way-445015793",
   "motorwayM": 30,
-  "motorwayName": "道東自動車道;十勝スカイロード",
+  "motorwayName": "道東自動車道・十勝スカイロード",
   "railwayM": null,
   "trunkM": null
  },
  {
   "id": "sapa:osm:way-445016277",
   "motorwayM": 50,
-  "motorwayName": "道東自動車道;十勝スカイロード",
+  "motorwayName": "道東自動車道・十勝スカイロード",
   "railwayM": null,
   "trunkM": null
  },
@@ -51347,28 +51347,28 @@
  {
   "id": "sapa:osm:way-445166562",
   "motorwayM": 100,
-  "motorwayName": "西瀬戸自動車道;瀬戸内しまなみ海道",
+  "motorwayName": "西瀬戸自動車道・瀬戸内しまなみ海道",
   "railwayM": 740,
   "trunkM": 630
  },
  {
   "id": "sapa:osm:way-445172054",
   "motorwayM": 30,
-  "motorwayName": "西瀬戸自動車道;瀬戸内しまなみ海道",
+  "motorwayName": "西瀬戸自動車道・瀬戸内しまなみ海道",
   "railwayM": null,
   "trunkM": 420
  },
  {
   "id": "sapa:osm:way-445175447",
   "motorwayM": 60,
-  "motorwayName": "西瀬戸自動車道;瀬戸内しまなみ海道",
+  "motorwayName": "西瀬戸自動車道・瀬戸内しまなみ海道",
   "railwayM": null,
   "trunkM": 280
  },
  {
   "id": "sapa:osm:way-445175701",
   "motorwayM": 30,
-  "motorwayName": "西瀬戸自動車道;瀬戸内しまなみ海道",
+  "motorwayName": "西瀬戸自動車道・瀬戸内しまなみ海道",
   "railwayM": null,
   "trunkM": 240
  },
@@ -51445,14 +51445,14 @@
  {
   "id": "sapa:osm:way-446316207",
   "motorwayM": 20,
-  "motorwayName": "日本海東北自動車道;仁賀保本荘道路",
+  "motorwayName": "日本海東北自動車道・仁賀保本荘道路",
   "railwayM": null,
   "trunkM": null
  },
  {
   "id": "sapa:osm:way-446316998",
   "motorwayM": 20,
-  "motorwayName": "日本海東北自動車道;仁賀保本荘道路",
+  "motorwayName": "日本海東北自動車道・仁賀保本荘道路",
   "railwayM": null,
   "trunkM": null
  },
@@ -51830,7 +51830,7 @@
  {
   "id": "sapa:osm:way-457107350",
   "motorwayM": 70,
-  "motorwayName": "鳥取自動車道;志戸坂峠道路",
+  "motorwayName": "鳥取自動車道・志戸坂峠道路",
   "railwayM": 770,
   "trunkM": 90
  },
@@ -52026,7 +52026,7 @@
  {
   "id": "sapa:osm:way-479542457",
   "motorwayM": 20,
-  "motorwayName": "西九州自動車道;今宿道路",
+  "motorwayName": "西九州自動車道・今宿道路",
   "railwayM": 1110,
   "trunkM": 10
  },
@@ -52040,21 +52040,21 @@
  {
   "id": "sapa:osm:way-485236486",
   "motorwayM": 50,
-  "motorwayName": "三陸沿岸道路;高田道路",
+  "motorwayName": "三陸沿岸道路・高田道路",
   "railwayM": null,
   "trunkM": 40
  },
  {
   "id": "sapa:osm:way-485352695",
   "motorwayM": 40,
-  "motorwayName": "三陸沿岸道路;矢本石巻道路",
+  "motorwayName": "三陸沿岸道路・矢本石巻道路",
   "railwayM": null,
   "trunkM": null
  },
  {
   "id": "sapa:osm:way-485352696",
   "motorwayM": 30,
-  "motorwayName": "三陸沿岸道路;矢本石巻道路",
+  "motorwayName": "三陸沿岸道路・矢本石巻道路",
   "railwayM": null,
   "trunkM": null
  },
@@ -52068,7 +52068,7 @@
  {
   "id": "sapa:osm:way-487638654",
   "motorwayM": 80,
-  "motorwayName": "山陰自動車道;萩・三隅道路",
+  "motorwayName": "山陰自動車道・萩・三隅道路",
   "railwayM": 160,
   "trunkM": null
  },
@@ -52264,14 +52264,14 @@
  {
   "id": "sapa:osm:way-561148834",
   "motorwayM": 60,
-  "motorwayName": "旭川紋別自動車道;上越白滝道路",
+  "motorwayName": "旭川紋別自動車道・上越白滝道路",
   "railwayM": 320,
   "trunkM": 400
  },
  {
   "id": "sapa:osm:way-564851184",
   "motorwayM": 100,
-  "motorwayName": "京奈和自動車道;大和御所道路",
+  "motorwayName": "京奈和自動車道・大和御所道路",
   "railwayM": 1270,
   "trunkM": 280
  },
@@ -52299,7 +52299,7 @@
  {
   "id": "sapa:osm:way-569785156",
   "motorwayM": 50,
-  "motorwayName": "京奈和自動車道;紀北東道路",
+  "motorwayName": "京奈和自動車道・紀北東道路",
   "railwayM": 690,
   "trunkM": 990
  },
@@ -52313,14 +52313,14 @@
  {
   "id": "sapa:osm:way-572496604",
   "motorwayM": 50,
-  "motorwayName": "道東自動車道;十勝スカイロード（無料区間）",
+  "motorwayName": "道東自動車道・十勝スカイロード（無料区間）",
   "railwayM": null,
   "trunkM": 510
  },
  {
   "id": "sapa:osm:way-572496845",
   "motorwayM": 40,
-  "motorwayName": "道東自動車道;十勝スカイロード（無料区間）",
+  "motorwayName": "道東自動車道・十勝スカイロード（無料区間）",
   "railwayM": null,
   "trunkM": 410
  },
@@ -52558,7 +52558,7 @@
  {
   "id": "sapa:osm:way-678401610",
   "motorwayM": 80,
-  "motorwayName": "京都縦貫自動車道;丹波綾部道路",
+  "motorwayName": "京都縦貫自動車道・丹波綾部道路",
   "railwayM": null,
   "trunkM": 1050
  },
@@ -52600,7 +52600,7 @@
  {
   "id": "sapa:osm:way-678574779",
   "motorwayM": 20,
-  "motorwayName": "広島高速1号;安芸府中道路",
+  "motorwayName": "広島高速1号・安芸府中道路",
   "railwayM": null,
   "trunkM": null
  },
@@ -52614,14 +52614,14 @@
  {
   "id": "sapa:osm:way-678627971",
   "motorwayM": 40,
-  "motorwayName": "京奈和自動車道;紀北東道路",
+  "motorwayName": "京奈和自動車道・紀北東道路",
   "railwayM": 790,
   "trunkM": 1080
  },
  {
   "id": "sapa:osm:way-678633110",
   "motorwayM": 40,
-  "motorwayName": "北近畿豊岡自動車道;春日和田山道路",
+  "motorwayName": "北近畿豊岡自動車道・春日和田山道路",
   "railwayM": 1670,
   "trunkM": 940
  },
@@ -52782,7 +52782,7 @@
  {
   "id": "sapa:osm:way-952811417",
   "motorwayM": 60,
-  "motorwayName": "三陸沿岸道路;仙台松島道路",
+  "motorwayName": "三陸沿岸道路・仙台松島道路",
   "railwayM": null,
   "trunkM": null
  },
@@ -52803,7 +52803,7 @@
  {
   "id": "sapa:osm:way-998325439",
   "motorwayM": 20,
-  "motorwayName": "阪和自動車道;湯浅御坊道路",
+  "motorwayName": "阪和自動車道・湯浅御坊道路",
   "railwayM": 1170,
   "trunkM": 1220
  }
